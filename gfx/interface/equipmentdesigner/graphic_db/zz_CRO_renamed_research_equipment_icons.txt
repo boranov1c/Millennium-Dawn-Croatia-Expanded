@@ -1,0 +1,204 @@
+CRO = {
+	medium_tank_destroyer_chassis_1 = {
+		pool = {
+			weight = 0.5
+			icons = { "gfx/interface/technologies/CRO/LAND/POV_M95_Cobra.dds" }
+		}
+	}
+	Heavy_Anti_tank_2 = {
+		pool = {
+			weight = 0.5
+			icons = { "gfx/interface/technologies/CRO/LAND/POV_M95_Cobra.dds" }
+		}
+	}
+	MBT_1 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/T-55A.dds"
+			}
+		}
+	}
+	MBT_5 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/MBT2_1.dds"
+			}
+		}
+	}
+	SP_R_arty_2 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/SPR2.dds"
+			}
+		}
+	}
+	infantry_weapons_7 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/INF/VHS_K2_CT.dds"
+			}
+		}
+	}
+	util_vehicle_4 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/Torpedo_TK130_T7.dds"
+			}
+		}
+	}
+	util_vehicle_5 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/LAND/U2.dds"
+			}
+		}
+	}
+	util_vehicle_6 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/Toyota_Land_Cruiser_105.dds"
+			}
+		}
+	}
+	L_Strike_fighter1 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "By Blood Alone" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/AIR/G_2.dds"
+			}
+		}
+	}
+	APC_4 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/APC1.dds"
+			}
+		}
+	}
+	IFV_3 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/IFV1_BVP98.dds"
+			}
+		}
+	}
+	SP_Anti_Air_0 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "No Step Back" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/BOV_20_3.dds"
+			}
+		}
+	}
+	Air_UAV1 = {
+		pool = {
+			limit = {
+				NOT = { has_dlc = "By Blood Alone" }
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/AIR/M99_Bojnik.dds"
+			}
+		}
+	}
+	Anti_tank_1 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/9M14.dds"
+			}
+		}
+	}
+	Anti_Air_0 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/9K32M.dds"
+			}
+		}
+	}
+	Heavy_Anti_tank_3 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/POLO_M80A.dds"
+			}
+		}
+	}
+	heavy_util_vehicle_4 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/IMV_MRAP_1995.dds"
+			}
+		}
+	}
+	heavy_util_vehicle_5 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/LAND/HU5.dds"
+			}
+		}
+	}
+	heavy_util_vehicle_6 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/LAND/HU6.dds"
+			}
+		}
+	}
+	heavy_util_vehicle_7 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/LAND/HU7.dds"
+			}
+		}
+	}
+	heavy_util_vehicle_8 = {
+		pool = {
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/LAND/HU8.dds"
+			}
+		}
+	}
+	Heavy_Anti_tank_2 = {
+		pool = {
+			weight = 2
+			icons = { "gfx/interface/technologies/CRO/LAND/M80A_LT.dds" }
+		}
+	}
+}

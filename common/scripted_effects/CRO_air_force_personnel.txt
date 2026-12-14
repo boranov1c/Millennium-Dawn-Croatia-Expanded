@@ -1,0 +1,258 @@
+CRO_recruit_historical_air_personnel = {
+	if = {
+		limit = {
+			tag = CRO
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_josip_culetic_air_recruitment_processed
+				}
+			}
+			set_country_flag = CRO_josip_culetic_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_imra_agotic_air_recruitment_processed
+				}
+			}
+			set_country_flag = CRO_imra_agotic_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_josip_stimac_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_josip_stimac
+				}
+				set_country_flag = CRO_josip_stimac_personnel_unlocked
+				set_country_flag = CRO_josip_stimac_personnel_unlocked
+			}
+			set_country_flag = CRO_josip_stimac_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_viktor_koprivnjak_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_viktor_koprivnjak
+				}
+				set_country_flag = CRO_viktor_koprivnjak_personnel_unlocked
+				set_country_flag = CRO_viktor_koprivnjak_personnel_unlocked
+			}
+			set_country_flag = CRO_viktor_koprivnjak_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_vlado_bagaric_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_vlado_bagaric
+				}
+				set_country_flag = CRO_vlado_bagaric_personnel_unlocked
+				set_country_flag = CRO_vlado_bagaric_personnel_unlocked
+			}
+			set_country_flag = CRO_vlado_bagaric_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_drazen_scuri_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_drazen_scuri
+				}
+				set_country_flag = CRO_drazen_scuri_personnel_unlocked
+				set_country_flag = CRO_drazen_scuri_personnel_unlocked
+			}
+			set_country_flag = CRO_drazen_scuri_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_boris_grenko_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_boris_grenko
+				}
+				set_country_flag = CRO_boris_grenko_personnel_unlocked
+			}
+			set_country_flag = CRO_boris_grenko_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_danijel_borovic_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_danijel_borovic
+					date < 2004.1.1
+				}
+				set_country_flag = CRO_danijel_borovic_personnel_unlocked
+			}
+			set_country_flag = CRO_danijel_borovic_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_mate_raos_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_mate_raos
+				}
+				set_country_flag = CRO_mate_raos_personnel_unlocked
+			}
+			set_country_flag = CRO_mate_raos_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2007.3.1
+				}
+				NOT = {
+					has_country_flag = CRO_miroslav_kovac_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_miroslav_kovac
+				}
+				set_country_flag = CRO_miroslav_kovac_personnel_unlocked
+				set_country_flag = CRO_miroslav_kovac_personnel_unlocked
+			}
+			set_country_flag = CRO_miroslav_kovac_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2008.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_mato_mikic_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_mato_mikic
+				}
+				set_country_flag = CRO_mato_mikic_personnel_unlocked
+				set_country_flag = CRO_mato_mikic_personnel_unlocked
+			}
+			set_country_flag = CRO_mato_mikic_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2009.7.1
+				}
+				NOT = {
+					has_country_flag = CRO_michael_krizanec_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_michael_krizanec
+				}
+				set_country_flag = CRO_michael_krizanec_personnel_unlocked
+				set_country_flag = CRO_michael_krizanec_personnel_unlocked
+			}
+			set_country_flag = CRO_michael_krizanec_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2012.5.1
+				}
+				NOT = {
+					has_country_flag = CRO_zeljko_ninic_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_zeljko_ninic
+				}
+				set_country_flag = CRO_zeljko_ninic_personnel_unlocked
+			}
+			set_country_flag = CRO_zeljko_ninic_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2012.7.1
+				}
+				NOT = {
+					has_country_flag = CRO_karol_lucan_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_karol_lucan
+				}
+				set_country_flag = CRO_karol_lucan_personnel_unlocked
+			}
+			set_country_flag = CRO_karol_lucan_air_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_marin_puh_air_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_marin_puh
+				}
+				set_country_flag = CRO_marin_puh_personnel_unlocked
+			}
+			set_country_flag = CRO_marin_puh_air_recruitment_processed
+		}
+	}
+}

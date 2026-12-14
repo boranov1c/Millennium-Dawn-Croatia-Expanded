@@ -1,0 +1,5 @@
+﻿l_english:
+ CRO_HIST_UNIT_GENERIC: "$NR$. $NAME$"
+ CRO_HIST_FLEET_NAME: "$NUMBER$. Flotila HRM"
+ CRO_HIST_TASK_FORCE_NAME: "$NUMBER$. Pomorska Skupina HRM"
+ CRO_HIST_AIR_WING_NAME: "$NUMBER$. Zrakoplovna Eskadrila"

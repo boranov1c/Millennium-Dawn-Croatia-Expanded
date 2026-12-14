@@ -1,0 +1,26 @@
+opinion_modifiers = {
+	CRO_postwar_tensions = {
+		value = -25
+	}
+	CRO_federation_cooperation = {
+		value = 10
+	}
+	CRO_regional_cooperation = {
+		value = 5
+	}
+	CRO_hungarian_friendship = {
+		value = 10
+	}
+	CRO_german_partnership = {
+		value = 15
+	}
+	CRO_economic_partnership = {
+		value = 10
+	}
+	CRO_us_diplomatic_engagement = {
+		value = 15
+	}
+	CRO_us_conditional_cooperation = {
+		value = 5
+	}
+}

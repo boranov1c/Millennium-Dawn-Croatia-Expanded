@@ -1,0 +1,23 @@
+equipment_modules = {
+	cro_mirna_40mm_20mm_battery = {
+		category = module_light_guns_category
+		add_stats = {
+			build_cost_ic = 350
+			fuel_consumption = 2.5
+			max_strength = 5
+			max_organisation = 0.07
+			surface_visibility = 0.25
+			lg_attack = 0.5
+			anti_air_attack = 0.75
+			supply_consumption = 0.01
+		}
+		manpower = 5
+		add_average_stats = {
+			lg_armor_piercing = 0
+		}
+		dismantle_cost_ic = 15
+		critical_parts = {
+			damaged_guns
+		}
+	}
+}

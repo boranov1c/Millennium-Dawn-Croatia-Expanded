@@ -1,0 +1,60 @@
+CRO = {
+	army = {
+		male = {
+			"GFX_portrait_CRO_generic_army_m_00"
+			"GFX_portrait_CRO_generic_army_m_01"
+			"GFX_portrait_CRO_generic_army_m_02"
+			"GFX_portrait_CRO_generic_army_m_03"
+			"GFX_portrait_CRO_generic_army_m_04"
+			"GFX_portrait_CRO_generic_army_m_05"
+			"GFX_portrait_CRO_generic_army_m_06"
+			"GFX_portrait_CRO_generic_army_m_07"
+			"GFX_portrait_CRO_generic_army_m_08"
+			"GFX_portrait_CRO_generic_army_m_09"
+			"GFX_portrait_CRO_generic_army_m_10"
+			"GFX_portrait_CRO_generic_army_m_11"
+			"GFX_portrait_CRO_generic_army_m_12"
+			"GFX_portrait_CRO_generic_army_m_13"
+			"GFX_portrait_CRO_generic_army_m_14"
+			"GFX_portrait_CRO_generic_army_m_15"
+			"GFX_portrait_CRO_generic_army_m_16"
+			"GFX_portrait_CRO_generic_army_m_17"
+			"GFX_portrait_CRO_generic_army_m_18"
+			"GFX_portrait_CRO_generic_army_m_19"
+			"GFX_portrait_CRO_generic_army_m_20"
+			"GFX_portrait_CRO_generic_army_m_21"
+			"GFX_portrait_CRO_generic_army_m_22"
+			"GFX_portrait_CRO_generic_army_m_23"
+		}
+		female = {
+			"GFX_portrait_CRO_generic_army_f_00"
+			"GFX_portrait_CRO_generic_army_f_01"
+			"GFX_portrait_CRO_generic_army_f_02"
+			"GFX_portrait_CRO_generic_army_f_03"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_CRO_generic_navy_m_00"
+			"GFX_portrait_CRO_generic_navy_m_01"
+			"GFX_portrait_CRO_generic_navy_m_02"
+			"GFX_portrait_CRO_generic_navy_m_03"
+			"GFX_portrait_CRO_generic_navy_m_04"
+			"GFX_portrait_CRO_generic_navy_m_05"
+			"GFX_portrait_CRO_generic_navy_m_06"
+			"GFX_portrait_CRO_generic_navy_m_07"
+			"GFX_portrait_CRO_generic_navy_m_08"
+			"GFX_portrait_CRO_generic_navy_m_09"
+			"GFX_portrait_CRO_generic_navy_m_10"
+			"GFX_portrait_CRO_generic_navy_m_11"
+			"GFX_portrait_CRO_generic_navy_m_12"
+			"GFX_portrait_CRO_generic_navy_m_13"
+			"GFX_portrait_CRO_generic_navy_m_14"
+			"GFX_portrait_CRO_generic_navy_m_15"
+		}
+		female = {
+			"GFX_portrait_CRO_generic_navy_f_00"
+			"GFX_portrait_CRO_generic_navy_f_01"
+		}
+	}
+}

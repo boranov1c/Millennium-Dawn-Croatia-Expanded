@@ -1,0 +1,434 @@
+CRO_ztz_aircraft_manufacturer = {
+	allowed = { original_tag = CRO }
+	name = CRO_ztz_aircraft_manufacturer
+	icon = GFX_CRO_mio_ztc_user_logo
+	research_bonus = 0.03
+
+	equipment_type = {
+		mio_cat_eq_only_light_aircraft
+		medium_plane_airframe
+		medium_plane_fighter_airframe
+		medium_plane_cas_airframe
+		mio_cat_eq_only_transport
+		mio_cat_helicopters
+	}
+
+	research_categories = {
+		CAT_light_aircraft
+		CAT_medium_aircraft
+		CAT_heavy_aircraft
+		CAT_helicopters
+		CAT_avionics
+		CAT_air_countermeasures
+		CAT_air_protective_systems
+		CAT_helicopter_engines
+		CAT_helicopter_defense_systems
+	}
+
+	tree_header_text = { text = CRO_ztz_aircraft_manufacturer_header_1 x = 2 }
+	tree_header_text = { text = CRO_ztz_aircraft_manufacturer_header_2 x = 6 }
+
+	initial_trait = {
+		name = CRO_ztz_aircraft_manufacturer_initial_trait
+		equipment_bonus = { reliability = 0.03 }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_overhaul_standards
+		name = CRO_ztz_aircraft_manufacturer_overhaul_standards
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 0 }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_helicopter_servicing
+		name = CRO_ztz_aircraft_manufacturer_helicopter_servicing
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 1 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_overhaul_standards }
+		limit_to_equipment_type = { mio_cat_helicopters }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_transport_overhaul
+		name = CRO_ztz_aircraft_manufacturer_transport_overhaul
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 3 y = 1 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_overhaul_standards }
+		limit_to_equipment_type = { mio_cat_eq_only_transport }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_avionics_integration
+		name = CRO_ztz_aircraft_manufacturer_avionics_integration
+		icon = GFX_generic_mio_trait_icon_research
+		position = { x = 6 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_standardised_retrofits
+		name = CRO_ztz_aircraft_manufacturer_standardised_retrofits
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 6 y = 1 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_avionics_integration }
+		production_bonus = { production_efficiency_gain_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_integration_certification
+		name = CRO_ztz_aircraft_manufacturer_integration_certification
+		icon = GFX_generic_mio_trait_icon_design
+		position = { x = 6 y = 2 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_standardised_retrofits }
+		organization_modifier = { military_industrial_organization_design_team_assign_cost = -0.10 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_engine_overhaul
+		name = CRO_ztz_aircraft_manufacturer_engine_overhaul
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 2 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_overhaul_standards }
+		equipment_bonus = { reliability = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_airframe_life_extension
+		name = CRO_ztz_aircraft_manufacturer_airframe_life_extension
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 3 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_engine_overhaul }
+		equipment_bonus = { reliability = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_spare_parts_standardisation
+		name = CRO_ztz_aircraft_manufacturer_spare_parts_standardisation
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 3 y = 3 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_engine_overhaul }
+		production_bonus = { production_efficiency_gain_factor = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_navigation_integration
+		name = CRO_ztz_aircraft_manufacturer_navigation_integration
+		icon = GFX_generic_mio_trait_icon_air_range
+		position = { x = 5 y = 3 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_integration_certification }
+		limit_to_equipment_type = { mio_cat_eq_only_light_aircraft medium_plane_airframe medium_plane_fighter_airframe medium_plane_cas_airframe mio_cat_eq_only_transport }
+		equipment_bonus = { air_range = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_ztz_aircraft_manufacturer_defensive_systems_integration
+		name = CRO_ztz_aircraft_manufacturer_defensive_systems_integration
+		icon = GFX_generic_mio_trait_icon_air_defence
+		position = { x = 7 y = 3 }
+		all_parents = { CRO_ztz_aircraft_manufacturer_integration_certification }
+		limit_to_equipment_type = { mio_cat_eq_only_light_aircraft medium_plane_airframe medium_plane_fighter_airframe medium_plane_cas_airframe mio_cat_eq_only_transport }
+		equipment_bonus = { air_defence = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+}
+
+CRO_brodarski_institut_naval_manufacturer = {
+	allowed = { original_tag = CRO }
+	name = CRO_brodarski_institut_naval_manufacturer
+	icon = GFX_CRO_mio_brodarski_logo
+	research_bonus = 0.05
+
+	equipment_type = {
+		mio_cat_only_small_ships
+		mio_cat_frigates
+		attack_submarine
+		missile_submarine
+	}
+
+	research_categories = {
+		CAT_patrol_boats
+		CAT_corvettes
+		CAT_frigates
+		CAT_attack_submarines
+		CAT_missile_submarines
+		CAT_naval_sonar
+		CAT_naval_radar
+		CAT_naval_fire_control
+		CAT_naval_combat_support_systems
+		CAT_naval_systems_engineering
+		CAT_naval_stealth_ships
+	}
+
+	tree_header_text = { text = CRO_brodarski_institut_naval_manufacturer_header_1 x = 2 }
+	tree_header_text = { text = CRO_brodarski_institut_naval_manufacturer_header_2 x = 6 }
+
+	initial_trait = {
+		name = CRO_brodarski_institut_naval_manufacturer_initial_trait
+		equipment_bonus = { reliability = 0.02 }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_model_basin_testing
+		name = CRO_brodarski_institut_naval_manufacturer_model_basin_testing
+		icon = GFX_generic_mio_trait_icon_research
+		position = { x = 2 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_hydrodynamic_refinement
+		name = CRO_brodarski_institut_naval_manufacturer_hydrodynamic_refinement
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 2 y = 1 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_model_basin_testing }
+		limit_to_equipment_type = { mio_cat_only_small_ships mio_cat_frigates }
+		equipment_bonus = { naval_speed = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_systems_integration
+		name = CRO_brodarski_institut_naval_manufacturer_systems_integration
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 6 y = 0 }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_sonar_integration
+		name = CRO_brodarski_institut_naval_manufacturer_sonar_integration
+		icon = GFX_generic_mio_trait_icon_sub_detection
+		position = { x = 5 y = 1 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_systems_integration }
+		equipment_bonus = { sub_detection = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_acoustic_signature_control
+		name = CRO_brodarski_institut_naval_manufacturer_acoustic_signature_control
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+		position = { x = 5 y = 2 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_sonar_integration }
+		limit_to_equipment_type = { attack_submarine missile_submarine }
+		equipment_bonus = { sub_visibility = -0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_damage_control_design
+		name = CRO_brodarski_institut_naval_manufacturer_damage_control_design
+		icon = GFX_generic_mio_trait_icon_max_strength
+		position = { x = 7 y = 1 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_systems_integration }
+		equipment_bonus = { max_strength = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_hull_form_optimisation
+		name = CRO_brodarski_institut_naval_manufacturer_hull_form_optimisation
+		icon = GFX_generic_mio_trait_icon_surface_visibility
+		position = { x = 1 y = 2 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_hydrodynamic_refinement }
+		limit_to_equipment_type = { mio_cat_only_small_ships mio_cat_frigates }
+		equipment_bonus = { surface_visibility = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_propulsion_research
+		name = CRO_brodarski_institut_naval_manufacturer_propulsion_research
+		icon = GFX_generic_mio_trait_icon_research
+		position = { x = 3 y = 2 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_hydrodynamic_refinement }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_seakeeping_studies
+		name = CRO_brodarski_institut_naval_manufacturer_seakeeping_studies
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 3 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_hull_form_optimisation CRO_brodarski_institut_naval_manufacturer_propulsion_research }
+		limit_to_equipment_type = { mio_cat_only_small_ships mio_cat_frigates }
+		equipment_bonus = { reliability = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_radar_integration
+		name = CRO_brodarski_institut_naval_manufacturer_radar_integration
+		icon = GFX_generic_mio_trait_icon_surface_detection
+		position = { x = 6 y = 2 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_systems_integration CRO_brodarski_institut_naval_manufacturer_sonar_integration }
+		equipment_bonus = { surface_detection = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_brodarski_institut_naval_manufacturer_combat_systems_integration
+		name = CRO_brodarski_institut_naval_manufacturer_combat_systems_integration
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 6 y = 3 }
+		all_parents = { CRO_brodarski_institut_naval_manufacturer_radar_integration }
+		equipment_bonus = { reliability = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+}
+
+CRO_torpedo_utility_vehicle_manufacturer = {
+	allowed = { original_tag = CRO }
+	name = CRO_torpedo_utility_vehicle_manufacturer
+	icon = GFX_CRO_mio_torpedo_logo
+	research_bonus = 0.02
+
+	equipment_type = {
+		mio_cat_all_utils
+		medium_tank_amphibious_chassis
+		medium_tank_rocket_chassis_0
+		SP_R_arty_0
+	}
+
+	research_categories = {
+		CAT_utility_vehicles
+		CAT_armored_personnel_carriers
+	}
+
+	tree_header_text = { text = CRO_torpedo_utility_vehicle_manufacturer_header_1 x = 2 }
+	tree_header_text = { text = CRO_torpedo_utility_vehicle_manufacturer_header_2 x = 6 }
+
+	initial_trait = {
+		name = CRO_torpedo_utility_vehicle_manufacturer_initial_trait
+		equipment_bonus = { reliability = 0.03 }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_diesel_servicing
+		name = CRO_torpedo_utility_vehicle_manufacturer_diesel_servicing
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 0 }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_utility_mobility
+		name = CRO_torpedo_utility_vehicle_manufacturer_utility_mobility
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 1 y = 1 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_diesel_servicing }
+		limit_to_equipment_type = { mio_cat_all_utils }
+		equipment_bonus = { maximum_speed = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_lov_support
+		name = CRO_torpedo_utility_vehicle_manufacturer_lov_support
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 3 y = 1 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_diesel_servicing }
+		limit_to_equipment_type = { medium_tank_amphibious_chassis }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_workshop_tooling
+		name = CRO_torpedo_utility_vehicle_manufacturer_workshop_tooling
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 6 y = 0 }
+		production_bonus = { production_efficiency_gain_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_batch_standardisation
+		name = CRO_torpedo_utility_vehicle_manufacturer_batch_standardisation
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 5 y = 1 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_workshop_tooling }
+		production_bonus = { production_efficiency_cap_factor = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_vehicle_engineering
+		name = CRO_torpedo_utility_vehicle_manufacturer_vehicle_engineering
+		icon = GFX_generic_mio_trait_icon_research
+		position = { x = 7 y = 1 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_workshop_tooling }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_drivetrain_development
+		name = CRO_torpedo_utility_vehicle_manufacturer_drivetrain_development
+		icon = GFX_generic_mio_trait_icon_fuel_consumption
+		position = { x = 2 y = 2 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_diesel_servicing }
+		equipment_bonus = { fuel_consumption = -0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_off_road_mobility
+		name = CRO_torpedo_utility_vehicle_manufacturer_off_road_mobility
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 1 y = 3 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_utility_mobility }
+		limit_to_equipment_type = { mio_cat_all_utils }
+		equipment_bonus = { maximum_speed = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_heavy_utility_vehicles
+		name = CRO_torpedo_utility_vehicle_manufacturer_heavy_utility_vehicles
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 3 y = 3 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_drivetrain_development }
+		limit_to_equipment_type = { heavy_util_vehicle_type }
+		equipment_bonus = { reliability = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_component_standardisation
+		name = CRO_torpedo_utility_vehicle_manufacturer_component_standardisation
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 5 y = 2 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_batch_standardisation }
+		production_bonus = { production_cost_factor = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+	trait = {
+		token = CRO_torpedo_utility_vehicle_manufacturer_simplified_maintenance
+		name = CRO_torpedo_utility_vehicle_manufacturer_simplified_maintenance
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 6 y = 3 }
+		all_parents = { CRO_torpedo_utility_vehicle_manufacturer_component_standardisation CRO_torpedo_utility_vehicle_manufacturer_vehicle_engineering }
+		equipment_bonus = { reliability = 0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+	}
+
+}

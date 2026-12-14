@@ -1,0 +1,259 @@
+add_namespace = CRO_krsko
+
+
+country_event = {
+	id = CRO_krsko.2
+	title = CRO_krsko.2.t
+	desc = CRO_krsko.2.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	option = {
+		name = CRO_krsko_accept
+		trigger = {
+			check_variable = { var = treasury value = 3 compare = greater_than_or_equals }
+			CRO = {
+				CRO_krsko_can_negotiate = yes
+				has_country_flag = { flag = CRO_krsko_negotiations value = 2 }
+			}
+		}
+		ai_chance = {
+			base = 60
+			modifier = { factor = 2 check_variable = { energy_balance < 0 } }
+			modifier = { factor = 0.5 has_active_mission = bankruptcy_incoming_collapse }
+		}
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.2 CRO_krsko_accept executed"
+		CRO = {
+			CRO_krsko_sell_share_to_slovenia = yes
+			country_event = CRO_krsko.4
+		}
+	}
+
+	option = {
+		name = CRO_krsko_refuse
+		ai_chance = { base = 40 }
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.2 CRO_krsko_refuse executed"
+		CRO = {
+			if = {
+				limit = { has_country_flag = { flag = CRO_krsko_negotiations value = 2 } }
+				if = {
+					limit = { has_active_mission = CRO_krsko_negotiation_countdown }
+					clr_country_flag = CRO_krsko_negotiations
+				}
+				country_event = CRO_krsko.5
+			}
+		}
+	}
+}
+
+
+country_event = {
+	id = CRO_krsko.4
+	title = CRO_krsko.4.t
+	desc = CRO_krsko.4.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.5
+	title = CRO_krsko.5.t
+	desc = CRO_krsko.5.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.6
+	title = CRO_krsko.6.t
+	desc = CRO_krsko.6.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	option = {
+		name = CRO_krsko_accept
+		trigger = {
+			CRO = {
+				CRO_krsko_can_negotiate = yes
+				has_country_flag = { flag = CRO_krsko_negotiations value = 6 }
+				NOT = {
+					OR = {
+						has_country_flag = CRO_krsko_expansion_approved
+						has_country_flag = CRO_krsko_expanded
+					}
+				}
+			}
+		}
+		ai_chance = {
+			base = 70
+			modifier = { factor = 0.25 check_variable = { treasury < 4 } }
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.6 CRO_krsko_accept executed"
+		CRO = {
+			set_country_flag = CRO_krsko_expansion_approved
+			clr_country_flag = CRO_krsko_negotiations
+			remove_mission = CRO_krsko_negotiation_countdown
+			country_event = CRO_krsko.7
+		}
+	}
+
+	option = {
+		name = CRO_krsko_refuse
+		ai_chance = { base = 30 }
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.6 CRO_krsko_refuse executed"
+		CRO = {
+			if = {
+				limit = { has_country_flag = { flag = CRO_krsko_negotiations value = 6 } }
+				if = {
+					limit = { has_active_mission = CRO_krsko_negotiation_countdown }
+					clr_country_flag = CRO_krsko_negotiations
+				}
+				country_event = CRO_krsko.5
+			}
+		}
+	}
+}
+
+country_event = {
+	id = CRO_krsko.7
+	title = CRO_krsko.7.t
+	desc = CRO_krsko.7.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.8
+	title = CRO_krsko.8.t
+	desc = CRO_krsko.8.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	trigger = {
+		owns_state = 125
+		CRO = {
+			CRO_krsko_has_share = yes
+			CRO_krsko_site_operational = yes
+		}
+	}
+
+	immediate = { set_country_flag = CRO_krsko_successor_approached }
+
+	option = {
+		name = CRO_krsko_successor_accept
+		trigger = {
+			owns_state = 125
+			CRO = {
+				CRO_krsko_has_share = yes
+				CRO_krsko_site_operational = yes
+			}
+		}
+		ai_chance = {
+			base = 60
+			modifier = { factor = 0.5 check_variable = { energy_balance < 0 } }
+		}
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.8 CRO_krsko_successor_accept executed"
+		set_country_flag = CRO_krsko_successor_agreement
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = CRO_krsko_electricity_export } } }
+			add_dynamic_modifier = { modifier = CRO_krsko_electricity_export }
+		}
+		CRO = { country_event = CRO_krsko.9 }
+	}
+
+	option = {
+		name = CRO_krsko_successor_refuse
+		ai_chance = { base = 40 }
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.8 CRO_krsko_successor_refuse executed"
+		CRO = {
+			if = {
+				limit = { CRO_krsko_has_share = yes }
+				country_event = CRO_krsko.10
+			}
+		}
+	}
+}
+
+country_event = {
+	id = CRO_krsko.9
+	title = CRO_krsko.9.t
+	desc = CRO_krsko.9.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.10
+	title = CRO_krsko.10.t
+	desc = CRO_krsko.10.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.11
+	title = CRO_krsko.11.t
+	desc = CRO_krsko.11.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+
+	trigger = {
+		has_country_flag = { flag = CRO_krsko_negotiations value = 11 }
+		CRO_krsko_can_negotiate = yes
+	}
+
+	option = {
+		name = CRO_krsko_accept
+		trigger = {
+			CRO_krsko_can_negotiate = yes
+			has_country_flag = { flag = CRO_krsko_negotiations value = 11 }
+			SLV = { check_variable = { var = treasury value = 3 compare = greater_than_or_equals } }
+		}
+		ai_chance = {
+			base = 25
+			modifier = { factor = 0 check_variable = { energy_balance < 0 } }
+			modifier = { factor = 3 has_active_mission = bankruptcy_incoming_collapse }
+		}
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.11 CRO_krsko_accept executed"
+		CRO_krsko_sell_share_to_slovenia = yes
+		SLV = { country_event = CRO_krsko.12 }
+	}
+
+	option = {
+		name = CRO_krsko_refuse
+		ai_chance = { base = 75 }
+		log = "[GetDateText]: [This.GetName]: CRO_krsko.11 CRO_krsko_refuse executed"
+		if = {
+			limit = { has_country_flag = { flag = CRO_krsko_negotiations value = 11 } }
+			clr_country_flag = CRO_krsko_negotiations
+			SLV = { country_event = CRO_krsko.13 }
+		}
+	}
+}
+
+country_event = {
+	id = CRO_krsko.12
+	title = CRO_krsko.12.t
+	desc = CRO_krsko.12.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+	option = { name = CRO_krsko_acknowledge }
+}
+
+country_event = {
+	id = CRO_krsko.13
+	title = CRO_krsko.13.t
+	desc = CRO_krsko.13.d
+	is_triggered_only = yes
+	picture = GFX_CRO_krsko_event
+	option = { name = CRO_krsko_acknowledge }
+}

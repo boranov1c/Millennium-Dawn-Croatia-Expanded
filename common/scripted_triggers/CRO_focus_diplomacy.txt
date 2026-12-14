@@ -1,0 +1,215 @@
+CRO_hague_stance_locked = {
+	OR = {
+		has_completed_focus = CRO_cooperate_with_the_hague
+		has_completed_focus = CRO_protect_our_generals
+	}
+}
+
+CRO_hague_is_refusing = {
+	OR = {
+		has_completed_focus = CRO_protect_our_generals
+		AND = {
+			NOT = { has_completed_focus = CRO_cooperate_with_the_hague }
+			has_country_flag = CRO_icty_refusal
+		}
+	}
+}
+
+CRO_hague_is_cooperating = {
+	CRO_hague_is_refusing = no
+	OR = {
+		has_completed_focus = CRO_cooperate_with_the_hague
+		has_country_flag = CRO_icty_cooperation
+	}
+}
+
+CRO_zagreb_conference_eligible = {
+	exists = yes
+	OR = { tag = BOS tag = SER tag = SLV tag = MNT tag = FYR }
+	is_subject = no
+	NOT = { has_war_with = CRO }
+}
+
+CRO_zagreb_charter_partner = {
+	CRO_zagreb_conference_eligible = yes
+	has_country_flag = CRO_zagreb_conference_accepted
+}
+
+CRO_federation_negotiations_open = {
+	hidden_trigger = { tag = CRO }
+	is_subject = no
+	custom_trigger_tooltip = {
+		tooltip = CRO_federation_not_restored_tt
+		NOT = { has_global_flag = GLOBAL_yugoslavia_restored }
+	}
+	custom_trigger_tooltip = {
+		tooltip = CRO_federation_not_abandoned_tt
+		NOT = { has_country_flag = CRO_federation_abandoned }
+	}
+}
+
+CRO_federal_ratification_eligible = {
+	CRO_zagreb_charter_partner = yes
+	has_war = no
+}
+
+CRO_ratified_federal_partner = {
+	CRO_federal_ratification_eligible = yes
+	has_country_flag = CRO_federal_terms_ratified
+}
+
+CRO_ready_for_federal_union = {
+	has_opinion = { target = CRO value > 49 }
+	OR = {
+		check_variable = { var = yugo_nostalgia value = 55 compare = greater_than_or_equals }
+		any_of = {
+			array = influence_array
+			value = influencer
+			index = i
+			var:influencer = { tag = CRO }
+			check_variable = { influence_array_val^i > 29.999 }
+		}
+	}
+}
+
+CRO_two_charter_partners = {
+	custom_trigger_tooltip = {
+		tooltip = CRO_zagreb_charter_partners_tt
+		count_triggers = {
+			amount = 2
+			BOS = { CRO_zagreb_charter_partner = yes }
+			SER = { CRO_zagreb_charter_partner = yes }
+			SLV = { CRO_zagreb_charter_partner = yes }
+			MNT = { CRO_zagreb_charter_partner = yes }
+			FYR = { CRO_zagreb_charter_partner = yes }
+		}
+	}
+}
+
+CRO_three_ratified_partners = {
+	custom_trigger_tooltip = {
+		tooltip = CRO_three_ratified_partners_tt
+		count_triggers = {
+			amount = 3
+			BOS = { CRO_ratified_federal_partner = yes }
+			SER = { CRO_ratified_federal_partner = yes }
+			SLV = { CRO_ratified_federal_partner = yes }
+			MNT = { CRO_ratified_federal_partner = yes }
+			FYR = { CRO_ratified_federal_partner = yes }
+		}
+	}
+}
+
+CRO_belgrade_settlement_secured = {
+	OR = {
+		SER = { is_subject_of = CRO }
+		AND = {
+			owns_state = 131
+			controls_state = 131
+		}
+	}
+}
+
+
+CRO_piran_can_negotiate = {
+	country_exists = SLV
+	owns_state = 1252
+	SLV = { owns_state = 124 }
+	NOT = { has_war_with = SLV }
+}
+
+CRO_piran_negotiations_pending = {
+	OR = {
+		has_country_flag = CRO_piran_request_pending
+		has_country_flag = CRO_piran_arbitration_offered
+		has_country_flag = CRO_piran_arbitration_pending
+	}
+}
+
+CRO_piran_can_start_talks = {
+	CRO_piran_can_negotiate = yes
+	CRO_piran_negotiations_pending = no
+	NOT = {
+		OR = {
+			
+has_country_flag = CRO_piran_agreement_reached
+			
+has_country_flag = CRO_piran_retry_cooldown
+		}
+	}
+}
+
+CRO_piran_trade_can_proceed = {
+	OR = {
+		has_country_flag = CRO_piran_agreement_reached
+		NOT = { has_country_flag = CRO_piran_talks_started }
+	}
+}
+
+CRO_can_pressure_slovenia = {
+	country_exists = SLV
+	NOT = {
+		OR = {
+			has_war_with = SLV
+			is_in_faction_with = SLV
+		}
+	}
+}
+
+CRO_krsko_treaty_available = {
+	country_exists = SLV
+	NOT = { has_war_with = SLV }
+	SLV = {
+		owns_state = 125
+		controls_state = 125
+	}
+	125 = { nuclear_reactor > 0 }
+}
+
+CRO_krsko_site_operational = {
+	125 = {
+		nuclear_reactor > 0
+		owner = {
+			NOT = { tag = CRO }
+			controls_state = 125
+			NOT = { has_war_with = CRO }
+		}
+	}
+}
+
+CRO_krsko_supply_available = {
+	CRO_krsko_has_share = yes
+	CRO_krsko_site_operational = yes
+	125 = {
+		owner = {
+			OR = {
+				tag = SLV
+				has_country_flag = CRO_krsko_successor_agreement
+			}
+		}
+	}
+}
+
+CRO_krsko_has_share = {
+	OR = {
+		has_country_flag = CRO_krsko_joint
+		has_country_flag = CRO_krsko_bought
+	}
+}
+
+CRO_krsko_can_negotiate = {
+	has_country_flag = CRO_krsko_joint
+	CRO_krsko_treaty_available = yes
+	NOT = { has_country_flag = CRO_krsko_building }
+}
+
+CRO_krsko_deliveries_active = {
+	CRO_krsko_supply_available = yes
+	has_country_flag = CRO_krsko_costs_current
+	check_variable = { CRO_krsko_dispatch_gw > 0 }
+	125 = {
+		owner = {
+			check_variable = { var = nuclear_energy_generation value = CRO.CRO_krsko_committed_gw compare = greater_than_or_equals }
+		}
+	}
+}

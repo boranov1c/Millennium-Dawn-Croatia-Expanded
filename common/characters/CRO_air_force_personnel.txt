@@ -1,0 +1,62 @@
+characters = {
+	CRO_boris_grenko = {
+		name = CRO_boris_grenko
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Boris_Grenko.dds"
+				small = "gfx/leaders/CRO/small/Boris_Grenko_small.dds"
+			}
+		}
+	}
+	CRO_danijel_borovic = {
+		name = CRO_danijel_borovic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Danijel_Borovic.dds"
+				small = "gfx/leaders/CRO/small/Danijel_Borovic_small.dds"
+			}
+		}
+	}
+	CRO_mate_raos = {
+		name = CRO_mate_raos
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Mate_Raos.dds"
+				small = "gfx/leaders/CRO/small/Mate_Raos_small.dds"
+			}
+		}
+	}
+	CRO_zeljko_ninic = {
+		name = CRO_zeljko_ninic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Zeljko_Ninic.dds"
+				small = "gfx/leaders/CRO/small/Zeljko_Ninic_small.dds"
+			}
+		}
+	}
+	CRO_karol_lucan = {
+		name = CRO_karol_lucan
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Karol_Lucan.dds"
+				small = "gfx/leaders/CRO/small/Karol_Lucan_small.dds"
+			}
+		}
+	}
+	CRO_marin_puh = {
+		name = CRO_marin_puh
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Marin_Puh.dds"
+				small = "gfx/leaders/CRO/small/Marin_Puh_small.dds"
+			}
+		}
+	}
+}

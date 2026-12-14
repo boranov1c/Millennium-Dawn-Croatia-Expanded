@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_desctext_opposition_campaigns"
+		texturefile = "gfx/interface/decisions/croatia/opposition_campaigns_zagreb.dds"
+		legacy_lazy_load = no
+	}
+}

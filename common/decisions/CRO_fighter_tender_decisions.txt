@@ -1,0 +1,485 @@
+CRO_fighter_tender_category = {
+	CRO_open_fighter_tender = {
+		icon = GFX_decision_generic_air
+		fire_only_once = no
+		visible = {
+			NOT = { has_country_flag = CRO_fighter_tender_cooldown }
+			NOT = { has_active_mission = CRO_fighter_request_cooldown }
+		}
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_available_tt
+				OR = {
+					AND = {
+						country_exists = FRA
+						NOT = { has_war_with = FRA }
+						NOT = { has_country_flag = CRO_rafale_offer }
+					}
+					AND = {
+						country_exists = SWE
+						NOT = { has_war_with = SWE }
+						NOT = { has_country_flag = CRO_gripen_offer }
+					}
+					AND = {
+						country_exists = USA
+						NOT = { has_war_with = USA }
+						NOT = { has_country_flag = CRO_f16_offer }
+					}
+					AND = {
+						country_exists = ENG
+						NOT = { has_war_with = ENG }
+						NOT = { has_country_flag = CRO_typhoon_offer }
+					}
+					AND = {
+						country_exists = ISR
+						NOT = { has_war_with = ISR }
+						NOT = { has_country_flag = CRO_sufa_offer }
+					}
+					AND = {
+						country_exists = KOR
+						NOT = { has_war_with = KOR }
+						NOT = { has_country_flag = CRO_kf16_offer }
+					}
+					AND = {
+						country_exists = SOV
+						NOT = { has_war_with = SOV }
+						NOT = { has_country_flag = CRO_fulcrum_offer }
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_open_fighter_tender"
+			custom_effect_tooltip = CRO_fighter_tender_invites_tt
+			hidden_effect = {
+				activate_mission = CRO_fighter_request_cooldown
+				activate_mission = CRO_fighter_bidding_countdown
+				if = {
+					limit = {
+						country_exists = FRA
+						NOT = { has_war_with = FRA }
+						NOT = { has_country_flag = CRO_rafale_offer }
+					}
+					FRA = { country_event = { id = CRO_fighter_tender.1 days = 14 } }
+				}
+				if = {
+					limit = {
+						country_exists = SWE
+						NOT = { has_war_with = SWE }
+						NOT = { has_country_flag = CRO_gripen_offer }
+					}
+					SWE = { country_event = { id = CRO_fighter_tender.2 days = 21 } }
+				}
+				if = {
+					limit = {
+						country_exists = USA
+						NOT = { has_war_with = USA }
+						NOT = { has_country_flag = CRO_f16_offer }
+					}
+					USA = { country_event = { id = CRO_fighter_tender.3 days = 14 } }
+				}
+				if = {
+					limit = {
+						country_exists = ENG
+						NOT = { has_war_with = ENG }
+						NOT = { has_country_flag = CRO_typhoon_offer }
+					}
+					ENG = { country_event = { id = CRO_fighter_tender.4 days = 21 } }
+				}
+				if = {
+					limit = {
+						country_exists = ISR
+						NOT = { has_war_with = ISR }
+						NOT = { has_country_flag = CRO_sufa_offer }
+					}
+					ISR = { country_event = { id = CRO_fighter_tender.5 days = 14 } }
+				}
+				if = {
+					limit = {
+						country_exists = KOR
+						NOT = { has_war_with = KOR }
+						NOT = { has_country_flag = CRO_kf16_offer }
+					}
+					KOR = { country_event = { id = CRO_fighter_tender.6 days = 21 } }
+				}
+				if = {
+					limit = {
+						country_exists = SOV
+						NOT = { has_war_with = SOV }
+						NOT = { has_country_flag = CRO_fulcrum_offer }
+					}
+					SOV = { country_event = { id = CRO_fighter_tender.7 days = 21 } }
+				}
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	CRO_fighter_request_cooldown = {
+		icon = GFX_decision_generic_air
+		is_good = yes
+		days_mission_timeout = 90
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		cancel_trigger = { has_country_flag = CRO_fighter_contract_awarded }
+
+		timeout_effect = {
+			custom_effect_tooltip = CRO_procurement_requests_reopen_tt
+		}
+	}
+
+	CRO_fighter_bidding_countdown = {
+		icon = GFX_decision_generic_air
+		is_good = yes
+		days_mission_timeout = 28
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+
+		timeout_effect = {
+			custom_effect_tooltip = CRO_procurement_bidding_closes_tt
+			hidden_effect = { remove_mission = CRO_fighter_bidding_countdown }
+		}
+	}
+
+	CRO_award_rafale_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_rafale_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = FRA
+				NOT = { has_war_with = FRA }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_2500_tt
+				check_variable = { var = treasury value = 2.5 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_rafale_contract"
+			set_temp_variable = { treasury_change = -2.5 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_rafale_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_rafale_export = yes
+					add_equipment_to_stockpile = { type = medium_plane_fighter_airframe_2 variant_name = "Rafale C" amount = 12 producer = FRA }
+				}
+				else = {
+					FRA = { create_equipment_variant = { name = "Rafale C" type = MR_Fighter3 allow_without_tech = yes obsolete = yes icon = "GFX_FRA_MR_Fighter4_medium" } }
+					add_equipment_to_stockpile = { type = MR_Fighter3 variant_name = "Rafale C" amount = 12 producer = FRA }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_gripen_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_gripen_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = SWE
+				NOT = { has_war_with = SWE }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_1500_tt
+				check_variable = { var = treasury value = 1.5 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_gripen_contract"
+			set_temp_variable = { treasury_change = -1.5 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_gripen_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_gripen_export = yes
+					add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 variant_name = "JAS 39 Gripen A/B" amount = 12 producer = SWE }
+				}
+				else = {
+					SWE = { create_equipment_variant = { name = "JAS 39 Gripen A/B" type = MR_Fighter3 allow_without_tech = yes obsolete = yes icon = "gfx/interface/technologies/SWE/AIR/JAS-39A.dds" } }
+					add_equipment_to_stockpile = { type = MR_Fighter3 variant_name = "JAS 39 Gripen A/B" amount = 12 producer = SWE }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 6
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_f16_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_f16_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = USA
+				NOT = { has_war_with = USA }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_2000_tt
+				check_variable = { var = treasury value = 2 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_f16_contract"
+			set_temp_variable = { treasury_change = -2 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_f16_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_f16_export = yes
+					add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 variant_name = "F-16C Blk 50/52" amount = 12 producer = USA }
+				}
+				else = {
+					USA = { create_equipment_variant = { name = "F-16C Blk 50/52" type = MR_Fighter3 allow_without_tech = yes obsolete = yes icon = "GFX_USA_gen_4_light_medium" } }
+					add_equipment_to_stockpile = { type = MR_Fighter3 variant_name = "F-16C Blk 50/52" amount = 12 producer = USA }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 5
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_typhoon_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_typhoon_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = ENG
+				NOT = { has_war_with = ENG }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_3000_tt
+				check_variable = { var = treasury value = 3 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_typhoon_contract"
+			set_temp_variable = { treasury_change = -3 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_typhoon_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_typhoon_export = yes
+					add_equipment_to_stockpile = { type = medium_plane_airframe_2 variant_name = "Typhoon Tranche 1" amount = 12 producer = ENG }
+				}
+				else = {
+					ENG = { create_equipment_variant = { name = "Typhoon Tranche 1" type = MR_Fighter3 allow_without_tech = yes obsolete = yes icon = "GFX_ENG_AS_Fighter3_medium" } }
+					add_equipment_to_stockpile = { type = MR_Fighter3 variant_name = "Typhoon Tranche 1" amount = 12 producer = ENG }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_sufa_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_sufa_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = ISR
+				NOT = { has_war_with = ISR }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_2500_tt
+				check_variable = { var = treasury value = 2.5 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_sufa_contract"
+			set_temp_variable = { treasury_change = -2.5 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_sufa_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_sufa_export = yes
+					add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 variant_name = "F-16I Sufa" amount = 12 producer = ISR }
+				}
+				else = {
+					ISR = { create_equipment_variant = { name = "F-16I Sufa" type = MR_Fighter3 allow_without_tech = yes obsolete = yes icon = "GFX_ISR_MR_Fighter3_medium" } }
+					add_equipment_to_stockpile = { type = MR_Fighter3 variant_name = "F-16I Sufa" amount = 12 producer = ISR }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 4
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_kf16_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_kf16_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = KOR
+				NOT = { has_war_with = KOR }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_1500_tt
+				check_variable = { var = treasury value = 1.5 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_kf16_contract"
+			set_temp_variable = { treasury_change = -1.5 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_kf16_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_kf16_export = yes
+					add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 variant_name = "KF-16C Blk 50/52" amount = 12 producer = KOR }
+				}
+				else = {
+					KOR = { create_equipment_variant = { name = "KF-16C Blk 50/52" type = MR_Fighter2 allow_without_tech = yes obsolete = yes icon = "GFX_KOR_gen_4_light_medium" } }
+					add_equipment_to_stockpile = { type = MR_Fighter2 variant_name = "KF-16C Blk 50/52" amount = 12 producer = KOR }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 4
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+
+	CRO_award_fulcrum_contract = {
+		icon = GFX_decision_jet_aircraft
+		fire_only_once = yes
+		visible = { has_country_flag = CRO_fulcrum_offer }
+		available = {
+			is_subject = no
+			hidden_trigger = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_procurement_supplier_still_available_tt
+				country_exists = SOV
+				NOT = { has_war_with = SOV }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_bid_window_tt
+				NOT = { has_country_flag = CRO_fighter_bid_window }
+				NOT = { has_active_mission = CRO_fighter_bidding_countdown }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_1000_tt
+				check_variable = { var = treasury value = 1 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_award_fulcrum_contract"
+			set_temp_variable = { treasury_change = -1 }
+			modify_treasury_effect = yes
+			custom_effect_tooltip = CRO_fulcrum_aircraft_delivery_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					CRO_prepare_fulcrum_export = yes
+					add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 variant_name = "MiG-29S Fulcrum" amount = 12 producer = SOV }
+				}
+				else = {
+					SOV = { create_equipment_variant = { name = "MiG-29S Fulcrum" type = MR_Fighter2 allow_without_tech = yes obsolete = yes icon = "gfx/interface/technologies/SOV/AIR/MiG-29S.dds" } }
+					add_equipment_to_stockpile = { type = MR_Fighter2 variant_name = "MiG-29S Fulcrum" amount = 12 producer = SOV }
+				}
+			}
+			remove_ideas = CRO_mig21_life_extension
+			add_timed_idea = { idea = CRO_fighter_conversion_programme days = 1095 }
+			hidden_effect = { set_country_flag = CRO_fighter_contract_awarded }
+		}
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
+	}
+}

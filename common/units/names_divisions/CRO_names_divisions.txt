@@ -1,0 +1,281 @@
+CRO_ARMY_DIVISIONS = {
+	name = "Infantry Brigades"
+	for_countries = { CRO }
+	division_types = { "L_Inf_Bat" }
+	fallback_name = "%d. Pješačka Pukovnija"
+	ordered = {
+		57 = { "%d. Brigada Marijan Celjak" }
+		99 = { "%d. Brigada" }
+		100 = { "%d. Brigada" }
+		101 = { "%d. Brigada" }
+		102 = { "%d. Brigada" }
+		103 = { "%d. Brigada" }
+		104 = { "%d. Pješačka Brigada" }
+		105 = { "%d. Brigada" }
+		106 = { "%d. Brigada" }
+		107 = { "%d. Brigada" }
+		108 = { "%d. Brigada" }
+		111 = { "%d. Pješačka Brigada" }
+		112 = { "%d. Brigada" }
+		113 = { "%d. Pješačka Brigada" }
+		114 = { "%d. Brigada" }
+		115 = { "%d. Brigada" }
+		116 = { "%d. Brigada" }
+		117 = { "%d. Brigada" }
+		119 = { "%d. Brigada" }
+		120 = { "%d. Brigada" }
+		122 = { "%d. Brigada" }
+		123 = { "%d. Brigada" }
+		127 = { "%d. Brigada" }
+		128 = { "%d. Brigada" }
+		129 = { "%d. Brigada" }
+		130 = { "%d. Brigada" }
+		131 = { "%d. Brigada" }
+		132 = { "%d. Brigada" }
+		135 = { "%d. Brigada" }
+		139 = { "%d. Brigada" }
+		141 = { "%d. Brigada" }
+		144 = { "%d. Brigada" }
+		145 = { "%d. Brigada" }
+		148 = { "%d. Brigada" }
+		149 = { "%d. Brigada" }
+		150 = { "%d. Brigada" }
+		151 = { "%d. Brigada" }
+		153 = { "%d. Brigada" }
+		154 = { "%d. Domobranska Pukovnija" }
+		155 = { "%d. Brigada" }
+		156 = { "%d. Brigada" }
+		157 = { "%d. Brodska Brigada" }
+		158 = { "%d. Brigada" }
+		160 = { "%d. Brigada" }
+		162 = { "%d. Brigada" }
+		163 = { "%d. Brigada" }
+		164 = { "%d. Brigada" }
+		175 = { "%d. Brigada" }
+		204 = { "%d. Brigada" }
+		631 = { "%d. Pješačka Brigada" }
+	}
+}
+
+CRO_ARMY_BRIGADES = {
+	name = "Guards"
+	for_countries = { CRO }
+	division_types = { "L_Inf_Bat" }
+	fallback_name = "%d. Gardijska Bojna"
+	ordered = {
+		80 = { "%d. Samostalna Gardijska Bojna" }
+		81 = { "%d. Samostalna Gardijska Bojna Kumovi" }
+		82 = { "%d. Samostalna Gardijska Bojna Baranja" }
+		83 = { "%d. Samostalna Gardijska Bojna" }
+		84 = { "%d. Samostalna Gardijska Bojna Termiti" }
+	}
+}
+
+CRO_ARMOURED_DIVISIONS = {
+	name = "Armored Brigades"
+	for_countries = { CRO }
+	division_types = { "armor_Bat" }
+	fallback_name = "%d. Oklopna Brigada"
+	ordered = {
+		1 = { "%d. Oklopna Brigada" }
+		2 = { "%d. Oklopna Brigada" }
+		3 = { "%d. Oklopna Brigada" }
+	}
+}
+
+CRO_MOTORIZED_BRIGADES = {
+	name = "Motorized Brigades"
+	for_countries = { CRO }
+	division_types = { "Mot_Inf_Bat" }
+	can_use = { OR = { date < 2008.4.1 date > 2016.11.30 } }
+	fallback_name = "%d. Motorizirana Brigada"
+	ordered = {
+		3 = { "%d. Gardijska Brigada Kune" }
+		4 = { "%d. Gardijska Brigada Pauci" }
+		9 = { "%d. Gardijska Brigada Vukovi" }
+
+		1 = { "%d. Motorizirana Brigada" }
+		2 = { "%d. Motorizirana Brigada" }
+	}
+}
+
+CRO_MECHANIZED_BRIGADES = {
+	name = "Mechanized Brigades"
+	for_countries = { CRO }
+	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
+	can_use = { date < 2016.12.1 }
+	fallback_name = "%d. Mehanizirana Brigada"
+	ordered = {
+		5 = { "%d. Gardijska Brigada Sokolovi" }
+		7 = { "%d. Gardijska Brigada Pume" }
+
+		1 = { "%d. Mehanizirana Brigada" }
+		2 = { "%d. Mehanizirana Brigada" }
+		3 = { "%d. Mehanizirana Brigada" }
+	}
+}
+
+CRO_AIR_CAV_BRIGADES = {
+	name = "Air Assault"
+	for_countries = { CRO }
+	division_types = { "L_Air_assault_Bat" "L_Air_Inf_Bat" "Mot_Air_Inf_Bat" }
+	fallback_name = "%d. Zračnodesantna Bojna"
+	ordered = {
+		1 = { "%d. Zračnodesantna Bojna" }
+		2 = { "%d. Zračnodesantna Bojna" }
+		3 = { "%d. Zračnodesantna Bojna" }
+	}
+}
+
+CRO_MAR_BRIGADES = {
+	name = "Naval Infantry"
+	for_countries = { CRO }
+	division_types = { "L_Marine_Bat" "Mot_Marine_Bat" "Mech_Marine_Bat" "Arm_Marine_Bat" }
+	fallback_name = "%d. Bojna Mornaričko-desantnog Pješaštva"
+	ordered = {
+		54 = { "Mješoviti Odred Mornaričko-desantnog Pješaštva Dubrovnik" }
+
+		53 = { "%d. Bojna Mornaričko-desantnog Pješaštva" }
+	}
+}
+
+CRO_SPEC_FORCES_BRIGADES = {
+	name = "Special Forces"
+	for_countries = { CRO }
+	division_types = { "Special_Forces" }
+	can_use = { date < 2000.9.8 }
+	fallback_name = "%d. Bojna Specijalnih Snaga"
+	ordered = {
+		1 = { "%d. Hrvatski Gardijski Zdrug" }
+		2 = { "Bojna Zrinski" }
+		3 = { "Bojna Kralj Tomislav" }
+		4 = { "Bojna Frankopan" }
+		5 = { "Bojna Matija Vlačić" }
+		6 = { "Bojna Ban Jelačić" }
+		7 = { "Bojna Alpha" }
+		8 = { "Gorski Zdrug" }
+	}
+}
+
+CRO_SPECIAL_FORCES_2000 = {
+	name = "Special Forces"
+	for_countries = { CRO }
+	division_types = { "Special_Forces" }
+	can_use = { date > 2000.9.7 }
+	fallback_name = "%d. Bojna Specijalnih Snaga"
+	ordered = {
+		1 = { "Gorski Zdrug" }
+		2 = { "Bojna Zrinski" }
+		3 = { "Bojna Kralj Tomislav" }
+		4 = { "Bojna Frankopan" }
+		5 = { "Bojna Matija Vlačić" }
+		6 = { "Bojna Ban Jelačić" }
+		7 = { "Bojna Alpha" }
+		8 = { "Bojna za Specijalna Djelovanja" }
+	}
+}
+
+CRO_MIL_BRIGADES = {
+	name = "Home Guard"
+	for_countries = { CRO }
+	division_types = { "Militia_Bat" "Mot_Militia_Bat" }
+	fallback_name = "%d. Pričuvna Pješačka Pukovnija"
+	ordered = {
+		1 = { "%d. Domobranska Pukovnija" }
+		6 = { "%d. Domobranska Pukovnija" }
+		7 = { "%d. Domobranska Pukovnija" }
+		8 = { "%d. Domobranska Pukovnija" }
+		10 = { "%d. Domobranska Pukovnija" }
+		11 = { "%d. Domobranska Pukovnija" }
+		12 = { "%d. Domobranska Pukovnija" }
+		14 = { "%d. Domobranska Pukovnija" }
+		15 = { "%d. Domobranska Pukovnija" }
+		17 = { "%d. Domobranska Pukovnija" }
+		20 = { "%d. Domobranska Pukovnija" }
+		24 = { "%d. Domobranska Pukovnija" }
+		52 = { "%d. Domobranska Pukovnija" }
+		109 = { "%d. Domobranska Pukovnija" }
+		110 = { "%d. Domobranska Pukovnija" }
+		118 = { "%d. Domobranska Pukovnija" }
+		121 = { "%d. Domobranska Pukovnija" }
+		125 = { "%d. Domobranska Pukovnija" }
+		126 = { "%d. Domobranska Pukovnija" }
+		133 = { "%d. Domobranska Pukovnija" }
+		134 = { "%d. Domobranska Pukovnija" }
+		136 = { "%d. Domobranska Pukovnija" }
+		137 = { "%d. Domobranska Pukovnija" }
+		138 = { "%d. Domobranska Pukovnija" }
+		140 = { "%d. Domobranska Pukovnija" }
+		142 = { "%d. Domobranska Pukovnija" }
+		143 = { "%d. Domobranska Pukovnija" }
+	}
+}
+
+CRO_GUARDS_MOTORIZED_2008 = {
+	name = "Guards Motorized"
+	for_countries = { CRO }
+	division_types = { "Mot_Inf_Bat" }
+	can_use = { date > 2008.3.31 date < 2016.12.1 }
+	fallback_name = "%d. Motorizirana Brigada"
+	ordered = {
+		1 = { "Gardijska Motorizirana Brigada" }
+	}
+}
+
+CRO_GUARDS_MECHANIZED_2008 = {
+	name = "Guards Armor-Mech"
+	for_countries = { CRO }
+	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
+	can_use = { date > 2008.3.31 }
+	fallback_name = "%d. Oklopno-Mehanizirana Brigada"
+	ordered = {
+		1 = { "Gardijska Oklopno-Mehanizirana Brigada" }
+	}
+}
+
+CRO_TANK_BATTALIONS_2008 = {
+	name = "Tank Battalions"
+	for_countries = { CRO }
+	division_types = { "armor_Bat" }
+	can_use = { date > 2008.3.31 }
+	fallback_name = "%d. Tenkovska Bojna"
+	ordered = {
+		1 = { "Tenkovska Bojna Kune" }
+	}
+}
+
+CRO_ARMOURED_MECHANIZED_BRIGADES = {
+	name = "Armored-Mech"
+	for_countries = { CRO }
+	division_types = { "Arm_Inf_Bat" }
+	can_use = { date < 2008.4.1 }
+	fallback_name = "%d. Oklopno-Mehanizirana Brigada"
+	ordered = {
+		1 = { "%d. Gardijska Brigada Tigrovi" }
+		2 = { "%d. Gardijska Brigada Gromovi" }
+
+		3 = { "%d. Oklopno-Mehanizirana Brigada" }
+	}
+}
+
+CRO_GUARDS_MECHANIZED_2016 = {
+	name = "Guards Mechanized"
+	for_countries = { CRO }
+	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
+	can_use = { date > 2016.11.30 }
+	fallback_name = "%d. Mehanizirana Brigada"
+	ordered = {
+		1 = { "Gardijska Mehanizirana Brigada" }
+	}
+}
+
+CRO_ARMOURED_BATTALIONS_2009 = {
+	name = "Armored Battalions"
+	for_countries = { CRO }
+	division_types = { "armor_Bat" "Arm_Inf_Bat" }
+	can_use = { date > 2009.4.23 }
+	fallback_name = "%d. Oklopna Bojna"
+	ordered = {
+		1 = { "Oklopna Bojna GOMBR" }
+	}
+}

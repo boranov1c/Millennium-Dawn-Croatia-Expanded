@@ -1,0 +1,77 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			CRO = {
+				if = {
+					limit = { has_idea = CRO_kornati_fire_service_reforms }
+					remove_ideas = CRO_kornati_fire_service_reforms
+				}
+				if = {
+					limit = {
+						has_country_flag = CRO_kornati_reforms_available
+						NOT = { has_country_flag = CRO_kornati_safety_programme_started }
+					}
+					clr_country_flag = CRO_kornati_reforms_available
+					set_country_flag = CRO_kornati_safety_programme_started
+					set_variable = { CRO_kornati_reforms_remaining = 3 }
+				}
+			}
+		}
+	}
+
+	on_daily_CRO = {
+		effect = {
+			if = {
+				limit = {
+					date > 2002.3.14
+					date < 2002.3.16
+					NOT = { has_country_flag = CRO_rijecka_banka_reported }
+					1252 = { is_owned_by = ROOT }
+				}
+				set_country_flag = CRO_rijecka_banka_reported
+				country_event = { id = CRO_historical.1 }
+			}
+			if = {
+				limit = {
+					date > 2007.8.29
+					date < 2007.8.31
+					NOT = { has_country_flag = CRO_kornati_reported }
+					127 = { is_owned_by = ROOT }
+				}
+				set_country_flag = CRO_kornati_reported
+				country_event = { id = CRO_historical.2 }
+			}
+			if = {
+				limit = {
+					date > 2015.9.15
+					date < 2015.9.17
+					NOT = { has_country_flag = CRO_refugee_corridor_reported }
+					1251 = { is_owned_by = ROOT }
+					country_exists = SER
+					NOT = { has_war_with = SER }
+				}
+				set_country_flag = CRO_refugee_corridor_reported
+				country_event = { id = CRO_historical.3 }
+			}
+			if = {
+				limit = {
+					date > 2017.4.9
+					date < 2017.4.11
+					NOT = { has_country_flag = CRO_agrokor_reported }
+				}
+				set_country_flag = CRO_agrokor_reported
+				country_event = { id = CRO_historical.4 }
+			}
+			if = {
+				limit = {
+					date > 2018.1.21
+					date < 2018.1.23
+					NOT = { has_country_flag = CRO_uljanik_reported }
+					1252 = { is_owned_by = ROOT }
+				}
+				set_country_flag = CRO_uljanik_reported
+				country_event = { id = CRO_historical.5 }
+			}
+		}
+	}
+}

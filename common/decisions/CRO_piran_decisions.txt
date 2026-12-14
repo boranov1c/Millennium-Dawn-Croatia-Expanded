@@ -1,0 +1,19 @@
+CRO_piran_category = {
+	CRO_retry_piran_talks = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = no
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_piran_can_start_tt
+				CRO_piran_can_start_talks = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_retry_piran_talks"
+			custom_effect_tooltip = CRO_piran_start_talks_tt
+			hidden_effect = { CRO_start_piran_talks = yes }
+		}
+		ai_will_do = { base = 5 }
+	}
+}

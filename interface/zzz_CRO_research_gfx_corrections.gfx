@@ -1,0 +1,226 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_MBT_1_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/M55S_research_85.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_APC_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/HAT1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_5_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/U3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_3_light_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-21Bis.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MR_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-21Bis.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_attack_helicopter_tech_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-24D.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_attack_helicopter_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-24D.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_attack_helicopter_tech_2_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-24V.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_attack_helicopter_2_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-24V.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_transport_helicopter_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-8T.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_transport_helicopter_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-8T.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_transport_helicopter_2_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-8MTV.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_transport_helicopter_2_medium"
+		texturefile = "gfx/interface/technologies/SOV/HELI/Mi-8MTV.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_2_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/MBT2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_corvette_hull_1_medium"
+		texturefile = "gfx/interface/technologies/CRO/NAV/Koncar_Sibenik_research.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_patrol_boat_hull_1_tech_medium"
+		texturefile = "gfx/interface/technologies/CRO/NAV/Mirna_research.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_tech_point_defense_chain_gun_medium"
+		texturefile = "gfx/interface/technologies/0_modules/ship_builder/CG1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AA_upgrade_1_medium"
+		texturefile = "gfx/interface/technologies/0_generic/Subtechs/tech_nsb_AA_upgrade_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AA_upgrade_2_medium"
+		texturefile = "gfx/interface/technologies/0_generic/Subtechs/tech_nsb_AA_upgrade_2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AA_upgrade_3_medium"
+		texturefile = "gfx/interface/technologies/0_generic/Subtechs/tech_nsb_AA_upgrade_3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AA_upgrade_4_medium"
+		texturefile = "gfx/interface/technologies/0_generic/Subtechs/tech_nsb_AA_upgrade_4.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_3_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/HU3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_9_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/HU9.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_10_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/HU10.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_11_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/HU11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_12_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/HU12.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Air_Kamikaze1_medium"
+		texturefile = "gfx/interface/technologies/0_generic/loitering_drones/Harpy.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Air_Kamikaze2_medium"
+		texturefile = "gfx/interface/technologies/0_generic/loitering_drones/Switchblade.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Air_Kamikaze3_medium"
+		texturefile = "gfx/interface/technologies/0_generic/loitering_drones/LUCAS.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Air_Kamikaze4_medium"
+		texturefile = "gfx/interface/technologies/0_generic/loitering_drones/UAV4.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_CV_L_Strike_fighter5_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/LSTRCV1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_3_medium_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-23ML.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_3_large_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-95.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_4_light_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-29S.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_4_medium_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Su-27S.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gen_4_large_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-160.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AS_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MIG-21PF.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_AS_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Su-27S.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MR_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-29S.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/su7.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Strike_fighter2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Su-24M.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-95.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_strategic_bomber2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-22M2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_strategic_bomber3_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-160.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_transport_plane1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/An-12.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_transport_plane2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/An-124.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_naval_plane1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Il-38.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_naval_plane2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-142.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_naval_plane3_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-142.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_cas1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Su-25.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_awacs_plane1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Tu-126.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_CV_MR_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/MiG-29K.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_CV_L_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/Yak-38.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_cv_awacs_plane1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/E-2C.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_APC_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/LOV_T2_research.dds"
+	}
+}

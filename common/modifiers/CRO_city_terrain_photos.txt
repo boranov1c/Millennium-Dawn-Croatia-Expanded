@@ -1,0 +1,4 @@
+terrain_cro_osijek = { }
+terrain_cro_pula = { }
+terrain_cro_zadar = { }
+terrain_cro_dubrovnik = { }

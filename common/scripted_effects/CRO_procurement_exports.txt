@@ -1,0 +1,194 @@
+CRO_prepare_himars_delivery = {
+	USA = {
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			create_equipment_variant = {
+				name = "M142 HIMARS"
+				icon = "gfx/interface/technologies/USA/LAND/M142.dds"
+				type = medium_tank_rocket_chassis_2
+				allow_without_tech = yes
+				obsolete = yes
+				modules = {
+					main_armament_slot = art_med_rocket_gen2
+					turret_type_slot = tank_no_turret
+					reload_type_slot = eight_missile_pack
+					ammunition_load_slot = artillery_heavy_ammo_2
+					suspension_type_slot = tank_wheeled_suspension_medium
+					engine_type_slot = tank_diesel_engine_gen3
+					special_type_slot_1 = cluster_ammo_2
+					special_type_slot_4 = tank_battlestation_3
+				}
+			}
+		}
+		else = {
+			create_equipment_variant = {
+				name = "M142 HIMARS"
+				icon = "gfx/interface/technologies/USA/LAND/M142.dds"
+				type = SP_R_arty_2
+				allow_without_tech = yes
+				obsolete = yes
+			}
+		}
+	}
+}
+
+CRO_prepare_leopard_delivery = {
+	GER = {
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			create_equipment_variant = {
+				name = "Leopard 2A8"
+				icon = "gfx/interface/technologies/GER/LAND/Leopard-2A8.dds"
+				type = medium_tank_chassis_3
+				allow_without_tech = yes
+				obsolete = yes
+				modules = {
+					main_armament_slot = tank_medium_cannon_3
+					secondary_armament_slot = afv_coax_machine_gun_2
+					ammunition_load_slot = anti_armor_main_ammo_3
+					turret_type_slot = tank_base_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension_medium
+					armor_type_slot = nera_armor_gen4
+					engine_type_slot = tank_diesel_engine_gen5
+					reload_type_slot = manual_loading
+					special_type_slot_1 = smoke_launchers_2
+					special_type_slot_2 = wet_ammo_storage
+					special_type_slot_4 = tank_battlestation_4
+					special_type_slot_5 = hardkill_system_gen2
+				}
+			}
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Leopard 2A8"
+				icon = "gfx/interface/technologies/GER/LAND/Leopard-2A8.dds"
+				type = MBT_5
+				allow_without_tech = yes
+				obsolete = yes
+			}
+		}
+	}
+}
+
+CRO_prepare_caesar_delivery = {
+	FRA = {
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			create_equipment_variant = {
+				allow_without_tech = yes
+				obsolete = yes
+				name = "CAESAR MK2"
+				type = medium_tank_artillery_chassis_2
+				modules = {
+					main_armament_slot = art_med_gun_gen3
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = artillery_medium_ammo_3
+					turret_type_slot = tank_no_turret
+					suspension_type_slot = tank_wheeled_suspension_medium
+					engine_type_slot = afv_gasoline_engine_gen3
+					special_type_slot_1 = cluster_ammo_2
+					special_type_slot_2 = laser_guided_ammo_2
+					special_type_slot_4 = tank_battlestation_4
+					special_type_slot_5 = multiple_rounds_medium_gen1
+				}
+				upgrades = {
+					tank_nsb_fire_upgrade = 2
+				}
+				icon = "gfx/interface/technologies/FRA/LAND/SPG3.dds"
+			}
+		}
+		else = {
+			create_equipment_variant = {
+				name = "CAESAR MK2"
+				icon = "gfx/interface/technologies/FRA/LAND/SPG3.dds"
+				type = SP_arty_3
+				allow_without_tech = yes
+				obsolete = yes
+			}
+		}
+	}
+}
+
+CRO_prepare_kiowa_delivery = {
+	USA = {
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			create_equipment_variant = {
+				allow_without_tech = yes
+				obsolete = yes
+				name = "OH-58D Kiowa Warrior"
+				type = heavy_tank_chassis_1
+				modules = {
+					chassis_type_slot = helicopter_medium_chassis
+					helicopter_body_layout = light_gunship_layout
+					top_mount_type_slot = mast_mounted_camera
+					helicopter_body_mount_1 = helicopter_rocket_pod_gen2
+					nose_gun_type_slot = empty
+					armor_type_slot = helicopter_armor_gen1
+					engine_type_slot = helicopter_turbine_engine_gen1
+					defence_type_slot = flare_launchers
+					sensor_and_avionics_slot = sensors_and_avionics_gen_2
+					helicopter_body_mount_2 = helicopter_multiple_atgm_gen2
+					defence_type_slot_2 = em_lock_detection_system_gen2
+				}
+				upgrades = {
+					helicopter_nsb_upgrade = 0
+				}
+				icon = "gfx/interface/technologies/USA/HELI/OH-58D-KW.dds"
+			}
+		}
+		else = {
+			create_equipment_variant = {
+				name = "OH-58D Kiowa Warrior"
+				icon = "gfx/interface/technologies/USA/HELI/OH-58D-KW.dds"
+				type = attack_helicopter_2
+				allow_without_tech = yes
+				obsolete = yes
+			}
+		}
+	}
+}
+
+CRO_prepare_bayraktar_delivery = {
+	TUR = {
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			create_equipment_variant = {
+				name = "Bayraktar TB2"
+				type = small_plane_suicide_airframe_2
+				allow_without_tech = yes
+				obsolete = yes
+				modules = {
+					fixed_main_weapon_slot = avionics_drone_1
+					fixed_gun_slot = empty
+					engine_type_slot = engine_prop_single_2
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_straight
+					special_slot_type_2 = spec_recon_2
+				}
+				icon = "gfx/interface/technologies/TUR/AIR/Bayraktar-TB2_A1.dds"
+			}
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Bayraktar TB2"
+				icon = "gfx/interface/technologies/TUR/AIR/Bayraktar-TB2_A1.dds"
+				type = Air_UAV1
+				allow_without_tech = yes
+				obsolete = yes
+			}
+		}
+	}
+}
+
+CRO_prepare_black_hawk_delivery = {
+	USA = {
+		create_equipment_variant = {
+			name = "UH-60M Black Hawk"
+			icon = "gfx/interface/technologies/USA/HELI/UH-60M.dds"
+			type = transport_helicopter_3
+			allow_without_tech = yes
+			obsolete = yes
+		}
+	}
+}

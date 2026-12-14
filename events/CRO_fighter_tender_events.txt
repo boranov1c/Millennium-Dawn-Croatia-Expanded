@@ -1,0 +1,260 @@
+add_namespace = CRO_fighter_tender
+
+country_event = {
+	id = CRO_fighter_tender.1
+	title = CRO_fighter_tender.1.t
+	desc = CRO_fighter_tender.1.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = FRA
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_rafale_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.1 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_rafale_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.2
+	title = CRO_fighter_tender.2.t
+	desc = CRO_fighter_tender.2.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = SWE
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_gripen_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.2 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_gripen_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.3
+	title = CRO_fighter_tender.3.t
+	desc = CRO_fighter_tender.3.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = USA
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_f16_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.3 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_f16_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.4
+	title = CRO_fighter_tender.4.t
+	desc = CRO_fighter_tender.4.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = ENG
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_typhoon_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.4 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_typhoon_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.5
+	title = CRO_fighter_tender.5.t
+	desc = CRO_fighter_tender.5.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = ISR
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_sufa_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.5 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_sufa_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.6
+	title = CRO_fighter_tender.6.t
+	desc = CRO_fighter_tender.6.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = KOR
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_kf16_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.6 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_kf16_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_fighter_tender.7
+	title = CRO_fighter_tender.7.t
+	desc = CRO_fighter_tender.7.d
+	picture = GFX_GER_euroifighter
+	is_triggered_only = yes
+	trigger = {
+		tag = SOV
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_replace_the_mig_21_fleet
+			NOT = { has_country_flag = CRO_fighter_contract_awarded }
+			NOT = { has_country_flag = CRO_fulcrum_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.7 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_fighter_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_fulcrum_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}

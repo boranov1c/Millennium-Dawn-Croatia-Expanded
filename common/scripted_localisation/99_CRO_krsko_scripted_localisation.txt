@@ -1,0 +1,48 @@
+defined_text = {
+	name = GetCROKrskoDeliveryStatus
+	text = {
+		trigger = { NOT = { CRO_krsko_has_share = yes } }
+		localization_key = CRO_krsko_status_pending
+	}
+	text = {
+		trigger = { NOT = { CRO_krsko_site_operational = yes } }
+		localization_key = CRO_krsko_status_host
+	}
+	text = {
+		trigger = {
+			NOT = { CRO_krsko_supply_available = yes }
+			125 = { owner = { has_country_flag = CRO_krsko_successor_approached } }
+		}
+		localization_key = CRO_krsko_status_successor_refused
+	}
+	text = {
+		trigger = { NOT = { CRO_krsko_supply_available = yes } }
+		localization_key = CRO_krsko_status_successor_pending
+	}
+	text = {
+		trigger = { NOT = { has_country_flag = CRO_krsko_costs_current } }
+		localization_key = CRO_krsko_status_unpaid
+	}
+	text = {
+		trigger = { CRO_krsko_deliveries_active = yes }
+		localization_key = CRO_krsko_status_active
+	}
+	text = {
+		localization_key = CRO_krsko_status_offline
+	}
+}
+
+defined_text = {
+	name = GetSLVKrskoStatus
+	text = {
+		trigger = { CRO = { has_country_flag = CRO_krsko_bought } }
+		localization_key = SLV_krsko_status_legacy
+	}
+	text = {
+		trigger = { CRO = { has_country_flag = CRO_krsko_joint } }
+		localization_key = SLV_krsko_status_joint
+	}
+	text = {
+		localization_key = SLV_krsko_status_pending
+	}
+}

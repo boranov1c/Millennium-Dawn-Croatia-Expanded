@@ -1,0 +1,52 @@
+CRO_fire_service_response = {
+	CRO_kornati_emergency_radios = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_emergency_radios"
+			set_temp_variable = { treasury_change = -0.15 }
+			modify_treasury_effect = yes
+			add_stability = 0.01
+			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+		}
+		ai_will_do = {
+			base = 10
+			modifier = { factor = 0 check_variable = { treasury < 0.15 } }
+		}
+	}
+
+	CRO_kornati_wildfire_training = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_wildfire_training"
+			set_temp_variable = { treasury_change = -0.20 }
+			modify_treasury_effect = yes
+			add_stability = 0.01
+			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+		}
+		ai_will_do = {
+			base = 10
+			modifier = { factor = 0 check_variable = { treasury < 0.20 } }
+		}
+	}
+
+	CRO_kornati_evacuation_plans = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_evacuation_plans"
+			set_temp_variable = { treasury_change = -0.25 }
+			modify_treasury_effect = yes
+			add_stability = 0.01
+			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+		}
+		ai_will_do = {
+			base = 10
+			modifier = { factor = 0 check_variable = { treasury < 0.25 } }
+		}
+	}
+}

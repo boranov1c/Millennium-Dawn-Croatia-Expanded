@@ -1,0 +1,111 @@
+CRO_gotovina_case_category = {
+	CRO_reinstate_gotovina = {
+		icon = generic_political_discourse
+		cost = 15
+		fire_only_once = no
+		days_remove = 7
+		visible = { CRO_gotovina_can_choose_response = yes }
+		available = { CRO_gotovina_can_choose_response = yes }
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_reinstate_gotovina"
+			hidden_effect = { set_country_flag = CRO_gotovina_return_campaign_in_progress
+		} }
+		cancel_trigger = { hidden_trigger = { NOT = { has_country_flag = CRO_gotovina_return_campaign_in_progress } } }
+		remove_effect = {
+			custom_effect_tooltip = CRO_gotovina_campaign_opens_tt
+			hidden_effect = { CRO_finish_gotovina_return_campaign = yes }
+		}
+		ai_will_do = {
+			base = 20
+			modifier = { factor = 0 CRO_hague_is_refusing = no }
+		}
+	}
+
+	CRO_transfer_gotovina_to_the_hague = {
+		icon = generic_political_discourse
+		cost = 15
+		fire_only_once = no
+		visible = { CRO_gotovina_can_choose_response = yes }
+		available = { CRO_gotovina_can_choose_response = yes }
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_transfer_gotovina_to_the_hague"
+			hidden_effect = { CRO_close_gotovina_case = yes }
+			add_stability = -0.12
+			add_war_support = -0.08
+			add_political_power = -50
+			set_temp_variable = { modify_europeanism = 0.05 }
+			europeanism_change = yes
+			country_event = { id = CRO_political.12 }
+		}
+		ai_will_do = {
+			base = 30
+			modifier = { factor = 0 CRO_hague_is_refusing = yes }
+		}
+	}
+
+	CRO_gotovina_retain_defence_counsel = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CRO_gotovina_defence_campaign_ready
+			NOT = { has_country_flag = CRO_gotovina_counsel_retained }
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_gotovina_retain_defence_counsel"
+			hidden_effect = { set_country_flag = CRO_gotovina_counsel_retained
+		} }
+		ai_will_do = { base = 20 }
+	}
+
+	CRO_gotovina_review_artillery_records = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CRO_gotovina_defence_campaign_ready
+			NOT = { has_country_flag = CRO_gotovina_artillery_reviewed }
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_gotovina_review_artillery_records"
+			hidden_effect = { set_country_flag = CRO_gotovina_artillery_reviewed
+		} }
+		ai_will_do = { base = 20 }
+	}
+
+	CRO_gotovina_challenge_displacement_finding = {
+		icon = generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CRO_gotovina_defence_campaign_ready
+			NOT = { has_country_flag = CRO_gotovina_displacement_challenged }
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_gotovina_challenge_displacement_finding"
+			hidden_effect = { set_country_flag = CRO_gotovina_displacement_challenged
+		} }
+		ai_will_do = { base = 20 }
+	}
+
+	CRO_gotovina_bring_him_home = {
+		icon = generic_political_discourse
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			has_country_flag = CRO_gotovina_defence_campaign_ready
+			CRO_gotovina_appeal_ready = yes
+		}
+		available = { CRO_gotovina_appeal_ready = yes }
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_gotovina_bring_him_home"
+			hidden_effect = { set_country_flag = CRO_gotovina_appeal_pending
+		} }
+		cancel_trigger = { hidden_trigger = { NOT = { has_country_flag = CRO_gotovina_appeal_pending } } }
+		remove_effect = {
+			effect_tooltip = { CRO_grant_gotovina_homecoming_spirit = yes }
+			hidden_effect = { CRO_finish_gotovina_appeal = yes }
+		}
+		ai_will_do = { base = 30 }
+	}
+}

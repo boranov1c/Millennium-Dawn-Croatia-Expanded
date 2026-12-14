@@ -1,0 +1,32 @@
+CRO_nationalist_army_buildup = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_independent_ai_context = yes
+		CRO_ai_nationalist_path = yes
+		CRO_hcsp_in_power = yes
+		OR = {
+			num_divisions < 18
+			has_war = yes
+		}
+		NOT = { has_active_mission = bankruptcy_incoming_collapse }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = force_build_armies value = 100 }
+	ai_strategy = { type = role_ratio id = infantry value = 50 }
+}
+
+CRO_sovereign_reserve_buildup = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_historical_ai_context = yes
+		CRO_ai_sovereign_path = yes
+		has_completed_focus = CRO_retain_the_territorial_reserve
+		num_divisions < 12
+		NOT = { has_active_mission = bankruptcy_incoming_collapse }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = force_build_armies value = 60 }
+	ai_strategy = { type = role_ratio id = infantry value = 30 }
+}

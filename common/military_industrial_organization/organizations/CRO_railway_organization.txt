@@ -1,0 +1,324 @@
+CRO_koncar_locomotive_manufacturer = {
+	allowed = { original_tag = CRO }
+	name = CRO_koncar_locomotive_manufacturer
+	icon = GFX_CRO_mio_koncar_period_logo
+	research_bonus = 0.02
+	equipment_type = { train_equipment }
+	research_categories = { CAT_infrastructure }
+	tree_header_text = { text = CRO_koncar_locomotive_manufacturer_header_traction x = 2 }
+	tree_header_text = { text = CRO_koncar_locomotive_manufacturer_header_modernisation x = 6 }
+	tree_header_text = { text = CRO_koncar_locomotive_manufacturer_header_manufacturing x = 10 }
+	initial_trait = {
+		name = CRO_koncar_locomotive_manufacturer_initial_trait
+		organization_modifier = { military_industrial_organization_research_bonus = 0.02 }
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_electric_traction
+		name = CRO_koncar_locomotive_manufacturer_electric_traction
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 0 }
+		production_bonus = { production_cost_factor = -0.01 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_traction_motors
+		name = CRO_koncar_locomotive_manufacturer_traction_motors
+		icon = GFX_generic_mio_trait_icon_resources
+		position = { x = 2 y = 1 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_electric_traction }
+		production_bonus = { production_resource_need_factor = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_power_electronics
+		name = CRO_koncar_locomotive_manufacturer_power_electronics
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 2 y = 2 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_traction_motors }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_insulated_windings
+		name = CRO_koncar_locomotive_manufacturer_insulated_windings
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_power_electronics }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_modular_drives }
+		production_bonus = { production_cost_factor = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_modular_drives
+		name = CRO_koncar_locomotive_manufacturer_modular_drives
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 3 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_power_electronics }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_insulated_windings }
+		equipment_bonus = { build_cost_ic = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_traction_testing
+		name = CRO_koncar_locomotive_manufacturer_traction_testing
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 2 y = 4 }
+		any_parent = { CRO_koncar_locomotive_manufacturer_insulated_windings CRO_koncar_locomotive_manufacturer_modular_drives }
+		production_bonus = { production_efficiency_cap_factor = 0.01 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_locomotive_modernisation
+		name = CRO_koncar_locomotive_manufacturer_locomotive_modernisation
+		icon = GFX_generic_mio_trait_icon_task
+		position = { x = 6 y = 0 }
+		organization_modifier = { military_industrial_organization_task_capacity = 1 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_electrical_systems
+		name = CRO_koncar_locomotive_manufacturer_electrical_systems
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 6 y = 1 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_locomotive_modernisation }
+		production_bonus = { production_resource_need_factor = -0.01 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_diagnostics
+		name = CRO_koncar_locomotive_manufacturer_diagnostics
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 6 y = 2 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_electrical_systems }
+		production_bonus = { production_efficiency_gain_factor = 0.01 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_service_life
+		name = CRO_koncar_locomotive_manufacturer_service_life
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 5 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_diagnostics }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_fleet_standardisation }
+		production_bonus = { production_cost_factor = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_fleet_standardisation
+		name = CRO_koncar_locomotive_manufacturer_fleet_standardisation
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 7 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_diagnostics }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_service_life }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_overhaul_processes
+		name = CRO_koncar_locomotive_manufacturer_overhaul_processes
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 6 y = 4 }
+		any_parent = { CRO_koncar_locomotive_manufacturer_service_life CRO_koncar_locomotive_manufacturer_fleet_standardisation }
+		production_bonus = { production_efficiency_cap_factor = 0.03 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_final_assembly
+		name = CRO_koncar_locomotive_manufacturer_final_assembly
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 10 y = 0 }
+		production_bonus = { production_capacity_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_supplier_coordination
+		name = CRO_koncar_locomotive_manufacturer_supplier_coordination
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 10 y = 1 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_final_assembly }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_material_planning
+		name = CRO_koncar_locomotive_manufacturer_material_planning
+		icon = GFX_generic_mio_trait_icon_resources
+		position = { x = 10 y = 2 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_supplier_coordination }
+		production_bonus = { production_resource_need_factor = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_serial_tooling
+		name = CRO_koncar_locomotive_manufacturer_serial_tooling
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_material_planning }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_small_series }
+		production_bonus = { production_efficiency_cap_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_small_series
+		name = CRO_koncar_locomotive_manufacturer_small_series
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 11 y = 3 }
+		all_parents = { CRO_koncar_locomotive_manufacturer_material_planning }
+		mutually_exclusive = { CRO_koncar_locomotive_manufacturer_serial_tooling }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+
+	trait = {
+		token = CRO_koncar_locomotive_manufacturer_quality_assurance
+		name = CRO_koncar_locomotive_manufacturer_quality_assurance
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 10 y = 4 }
+		any_parent = { CRO_koncar_locomotive_manufacturer_serial_tooling CRO_koncar_locomotive_manufacturer_small_series }
+		equipment_bonus = { build_cost_ic = -0.02 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0
+				check_variable = { FROM.interest_rate > 8 }
+			}
+		}
+	}
+}

@@ -1,0 +1,460 @@
+############### CROATIA EXPANDED START ###############
+SOV = {
+	Anti_tank_2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/9K111.dds"
+			}
+		}
+	}
+	MBT_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/T-55A.dds"
+			}
+		}
+	}
+	artillery_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/D-20.dds"
+				"gfx/interface/technologies/SOV/INF/M-46.dds"
+				"gfx/interface/technologies/SOV/INF/M-30.dds"
+				"gfx/interface/technologies/SOV/INF/D-30.dds"
+			}
+		}
+	}
+	attack_helicopter_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/HELI/Mi-24V.dds"
+				"gfx/interface/technologies/SOV/HELI/Mi-24D.dds"
+			}
+		}
+	}
+	Anti_Air_0 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/9K32M.dds"
+				"gfx/interface/technologies/SOV/INF/9K32.dds"
+			}
+		}
+	}
+	Anti_tank_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/INF/9M14.dds"
+				"gfx/interface/technologies/SOV/INF/RPG-7.dds"
+			}
+		}
+	}
+	MBT_2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/T-72A.dds"
+			}
+		}
+	}
+	transport_plane1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/AIR/an2.dds"
+			}
+		}
+	}
+	MR_Fighter1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/AIR/MiG-21Bis.dds"
+			}
+		}
+	}
+	APC_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/BTR-50.dds"
+			}
+		}
+	}
+	SP_Anti_Air_0 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/9K31.dds"
+			}
+		}
+	}
+}
+SER = {
+	MBT_2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/MBT2.dds"
+			}
+		}
+	}
+	IFV_2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/IFV1.dds"
+			}
+		}
+	}
+	SP_R_arty_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/LAND/9A52.dds"
+				"gfx/interface/technologies/SER/LAND/SPR2.dds"
+			}
+		}
+	}
+	Anti_Air_0 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/M55.dds"
+			}
+		}
+	}
+	APC_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+			}
+		}
+	}
+	artillery_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/M48.dds"
+				"gfx/interface/technologies/SER/LAND/M56.dds"
+			}
+		}
+	}
+	APC_3 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/APC1.dds"
+			}
+		}
+	}
+	L_Strike_fighter1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/AIR/G_2.dds"
+			}
+		}
+	}
+}
+ROM = {
+	SP_R_arty_0 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/ROM/LAND/SPR1.dds"
+			}
+		}
+	}
+}
+############### CROATIA EXPANDED END #################
+CRO = {
+	APC_3 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/APC1.dds"
+			}
+		}
+	}
+	SP_R_arty_0 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/LOV_RAK_24_128.dds"
+			}
+		}
+	}
+	SP_Anti_Air_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/SPA1.dds"
+			}
+		}
+	}
+	L_Strike_fighter2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/USA/AIR/PC7.dds"
+			}
+		}
+	}
+	util_vehicle_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/U1.dds"
+			}
+		}
+	}
+	util_vehicle_2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/U2.dds"
+			}
+		}
+	}
+	util_vehicle_3 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SER/LAND/U3.dds"
+			}
+		}
+	}
+	transport_helicopter_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/SOV/HELI/Mi-8MTV.dds"
+			}
+		}
+	}
+}
+############### CROATIA EXPANDED START ###############
+USA = {
+	artillery_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/USA/LAND/M114.dds"
+				"gfx/interface/technologies/USA/LAND/M101.dds"
+				"gfx/interface/technologies/USA/INF/M102.dds"
+			}
+		}
+	}
+}
+GER = {
+	infantry_weapons_1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/GER/INF/INF1.dds"
+				"gfx/interface/technologies/GER/INF/INF2.dds"
+			}
+		}
+	}
+}
+SWI = {
+	L_Strike_fighter2 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/USA/AIR/PC7.dds"
+			}
+		}
+	}
+}
+UKR = {
+	transport_plane1 = {
+		pool = {
+			limit = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			weight = 2
+			icons = {
+				"gfx/interface/technologies/UKR/AIR/C1_An32.dds"
+			}
+		}
+	}
+}
+############### CROATIA EXPANDED END #################
+
+
+CRO = {
+	medium_tank_rocket_chassis_0 = {
+		pool = {
+			limit = { has_dlc = "No Step Back" }
+			weight = 1
+			icons = {
+				"gfx/interface/technologies/CRO/LAND/LOV_RAK_24_128.dds"
+			}
+		}
+	}
+}

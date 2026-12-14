@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_NAV_Omis"
+		texturefile = "gfx/interface/technologies/CRO/NAV/Omis.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_patrol_boat_hull_2_tech_medium"
+		texturefile = "gfx/interface/technologies/CRO/NAV/Omis.dds"
+	}
+}

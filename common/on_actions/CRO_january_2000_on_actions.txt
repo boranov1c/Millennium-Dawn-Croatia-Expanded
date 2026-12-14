@@ -1,0 +1,21 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = CRO }
+				CRO = {
+					CRO_january_2000_dispatch = yes
+					CRO_refresh_yugoslav_flag = yes
+				}
+			}
+		}
+	}
+	on_daily_CRO = {
+		effect = {
+			CRO_january_2000_dispatch = yes
+			CRO_refresh_yugoslav_flag = yes
+			CRO_enforce_workers_government_election_rule = yes
+			CRO_refresh_parliamentary_programmes = yes
+		}
+	}
+}

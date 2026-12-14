@@ -1,0 +1,387 @@
+CRO_krsko_category = {
+	CRO_krsko_settle_dispute = {
+		icon = GFX_decision_generic_nuclear
+		fire_only_once = no
+		visible = {
+			SLV = { owns_state = 125 }
+			NOT = { CRO_krsko_has_share = yes }
+			NOT = { has_country_flag = CRO_krsko_sold }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_treaty_available_tt
+				CRO_krsko_treaty_available = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_settle_dispute"
+			custom_effect_tooltip = CRO_krsko_joint_tt
+			hidden_effect = {
+				set_country_flag = CRO_krsko_joint
+				set_country_flag = CRO_krsko_costs_current
+				add_dynamic_modifier = { modifier = CRO_krsko_electricity_import }
+				SLV = {
+					if = {
+						limit = { NOT = { has_dynamic_modifier = { modifier = CRO_krsko_electricity_export } } }
+						add_dynamic_modifier = { modifier = CRO_krsko_electricity_export }
+					}
+				}
+				CRO_krsko_refresh_dispatch = yes
+				CRO_krsko_update_operating_bill = yes
+				activate_mission = CRO_krsko_operating_bill_countdown
+			}
+		}
+		ai_will_do = { base = 4 }
+	}
+
+	CRO_krsko_operating_bill_countdown = {
+		icon = GFX_decision_generic_nuclear
+		days_mission_timeout = 30
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		cancel_trigger = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_bill_cancel_tt
+				NOT = { CRO_krsko_supply_available = yes }
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = CRO_krsko_bill_due_tt
+			hidden_effect = { CRO_krsko_pay_operating_costs = yes }
+		}
+	}
+
+	CRO_krsko_review_countdown = {
+		icon = GFX_decision_generic_nuclear
+		is_good = yes
+		days_mission_timeout = 7
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		timeout_effect = {
+			custom_effect_tooltip = CRO_krsko_review_complete_tt
+		}
+	}
+
+	CRO_krsko_negotiation_countdown = {
+		icon = GFX_decision_generic_nuclear
+		is_good = yes
+		days_mission_timeout = 120
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		cancel_trigger = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_negotiation_cancel_tt
+				OR = {
+					NOT = { has_country_flag = CRO_krsko_joint }
+					NOT = { SLV = { owns_state = 125 } }
+				}
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = CRO_krsko_negotiations_reopen_tt
+		}
+	}
+
+	CRO_krsko_fund_fuel = {
+		icon = GFX_decision_generic_nuclear
+		visible = { CRO_krsko_supply_available = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_low_fuel_tt
+				125 = { owner = { check_variable = { var_reactor_material_stockpile < 300 } } }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_project_treasury_750_tt
+				check_variable = { var = treasury value = 0.75 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_fund_fuel"
+			set_temp_variable = { treasury_change = -0.75 }
+			modify_treasury_effect = yes
+			125 = {
+				owner = {
+					set_temp_variable = { change_resource = 1200 }
+					change_reactor_grade_material_effect = yes
+				}
+			}
+		}
+		ai_will_do = { base = 3 }
+	}
+
+	CRO_krsko_request_joint_expansion = {
+		icon = GFX_decision_generic_nuclear
+		visible = {
+			SLV = { owns_state = 125 }
+			has_country_flag = CRO_krsko_joint
+			NOT = { has_active_mission = CRO_krsko_review_countdown }
+			NOT = { has_active_mission = CRO_krsko_negotiation_countdown }
+			NOT = { has_country_flag = CRO_krsko_negotiations }
+			NOT = {
+				OR = {
+					has_country_flag = CRO_krsko_expansion_approved
+					has_country_flag = CRO_krsko_expanded
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_can_negotiate_tt
+				CRO_krsko_can_negotiate = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_request_joint_expansion"
+			custom_effect_tooltip = CRO_krsko_request_expansion_tt
+			hidden_effect = {
+				set_country_flag = { flag = CRO_krsko_negotiations days = 120 value = 6 }
+				activate_mission = CRO_krsko_negotiation_countdown
+				activate_mission = CRO_krsko_review_countdown
+				SLV = { country_event = { id = CRO_krsko.6 days = 7 } }
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	CRO_krsko_build_second_unit = {
+		icon = GFX_decision_generic_nuclear
+		days_remove = 180
+		visible = {
+			SLV = { owns_state = 125 }
+			CRO_krsko_has_share = yes
+			NOT = { has_country_flag = CRO_krsko_expanded }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_treaty_available_tt
+				CRO_krsko_treaty_available = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_no_pending_offer_tt
+				NOT = { has_country_flag = CRO_krsko_negotiations }
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_expansion_funds_tt
+				OR = {
+					AND = {
+						has_country_flag = CRO_krsko_joint
+						has_country_flag = CRO_krsko_expansion_approved
+						check_variable = { var = treasury value = 4 compare = greater_than_or_equals }
+						SLV = { check_variable = { var = treasury value = 4 compare = greater_than_or_equals } }
+					}
+					AND = {
+						has_country_flag = CRO_krsko_bought
+						check_variable = { var = treasury value = 8 compare = greater_than_or_equals }
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_build_second_unit"
+			custom_effect_tooltip = CRO_krsko_expansion_start_tt
+			hidden_effect = {
+				set_country_flag = CRO_krsko_building
+				if = {
+					limit = { has_country_flag = CRO_krsko_joint }
+					set_variable = { CRO_krsko_construction_deposit = 4 }
+					set_temp_variable = { treasury_change = -4 }
+					modify_treasury_effect = yes
+					SLV = {
+						set_temp_variable = { treasury_change = -4 }
+						modify_treasury_effect = yes
+					}
+				}
+				else = {
+					set_variable = { CRO_krsko_construction_deposit = 8 }
+					set_temp_variable = { treasury_change = -8 }
+					modify_treasury_effect = yes
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = CRO_krsko_expansion_completed_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = CRO_krsko_building
+						NOT = { has_country_flag = CRO_krsko_expanded }
+						CRO_krsko_treaty_available = yes
+					}
+					125 = {
+						add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes }
+					}
+					set_country_flag = CRO_krsko_expanded
+					CRO_krsko_update_operating_bill = yes
+					clear_variable = CRO_krsko_construction_deposit
+					clr_country_flag = CRO_krsko_building
+				}
+				else = { CRO_krsko_refund_construction = yes }
+			}
+		}
+		cancel_trigger = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_construction_cancel_tt
+				NOT = { CRO_krsko_treaty_available = yes }
+			}
+		}
+		cancel_effect = {
+			custom_effect_tooltip = CRO_krsko_construction_refund_tt
+			hidden_effect = { CRO_krsko_refund_construction = yes }
+		}
+		ai_will_do = { base = 1 }
+	}
+
+	CRO_krsko_offer_sale = {
+		icon = GFX_decision_generic_nuclear
+		visible = {
+			SLV = { owns_state = 125 }
+			has_country_flag = CRO_krsko_joint
+			NOT = { has_active_mission = CRO_krsko_review_countdown }
+			NOT = { has_active_mission = CRO_krsko_negotiation_countdown }
+			NOT = { has_country_flag = CRO_krsko_negotiations }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_can_negotiate_tt
+				CRO_krsko_can_negotiate = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_slovenian_funds_tt
+				SLV = { check_variable = { var = treasury value = 3 compare = greater_than_or_equals } }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_offer_sale"
+			custom_effect_tooltip = CRO_krsko_sell_offer_tt
+			hidden_effect = {
+				set_country_flag = { flag = CRO_krsko_negotiations days = 120 value = 2 }
+				activate_mission = CRO_krsko_negotiation_countdown
+				activate_mission = CRO_krsko_review_countdown
+				SLV = { country_event = { id = CRO_krsko.2 days = 7 } }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	CRO_krsko_approach_successor = {
+		icon = GFX_decision_generic_nuclear
+		visible = {
+			CRO_krsko_has_share = yes
+			NOT = { has_active_mission = CRO_krsko_review_countdown }
+			125 = {
+				owner = {
+					NOT = { tag = CRO }
+					NOT = { tag = SLV }
+					NOT = { has_country_flag = CRO_krsko_successor_approached }
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_krsko_site_operational_tt
+				CRO_krsko_site_operational = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_krsko_approach_successor"
+			custom_effect_tooltip = CRO_krsko_approach_successor_tt
+			hidden_effect = {
+				activate_mission = CRO_krsko_review_countdown
+				125 = {
+					owner = { country_event = { id = CRO_krsko.8 days = 7 } }
+				}
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+}
+
+SLV_krsko_category = {
+	SLV_krsko_offer_to_buy = {
+		icon = GFX_decision_generic_nuclear
+		visible = {
+			NOT = { has_active_mission = SLV_krsko_offer_cooldown }
+			CRO = {
+				NOT = { has_country_flag = CRO_krsko_sold }
+				NOT = { has_country_flag = CRO_krsko_bought }
+				NOT = { has_country_flag = CRO_krsko_negotiations }
+				NOT = { has_active_mission = CRO_krsko_negotiation_countdown }
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SLV_krsko_joint_agreement_tt
+				CRO = { CRO_krsko_can_negotiate = yes }
+			}
+			custom_trigger_tooltip = {
+				tooltip = SLV_krsko_buy_funds_tt
+				check_variable = { var = treasury value = 3 compare = greater_than_or_equals }
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision SLV_krsko_offer_to_buy"
+			custom_effect_tooltip = SLV_krsko_buy_offer_tt
+			hidden_effect = {
+				activate_mission = SLV_krsko_offer_review
+				activate_mission = SLV_krsko_offer_cooldown
+				CRO = {
+					set_country_flag = { flag = CRO_krsko_negotiations days = 120 value = 11 }
+					activate_mission = CRO_krsko_negotiation_countdown
+					country_event = { id = CRO_krsko.11 days = 7 }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 0
+				OR = {
+					check_variable = { treasury < 6 }
+					NOT = { check_variable = { energy_balance < 0 } }
+					has_active_mission = bankruptcy_incoming_collapse
+				}
+			}
+		}
+	}
+
+	SLV_krsko_offer_review = {
+		icon = GFX_decision_generic_nuclear
+		is_good = yes
+		days_mission_timeout = 7
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		timeout_effect = {
+			custom_effect_tooltip = SLV_krsko_review_complete_tt
+		}
+	}
+
+	SLV_krsko_offer_cooldown = {
+		icon = GFX_decision_generic_nuclear
+		is_good = yes
+		days_mission_timeout = 120
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		cancel_trigger = {
+			custom_trigger_tooltip = {
+				tooltip = SLV_krsko_offer_cancel_tt
+				OR = {
+					NOT = { owns_state = 125 }
+					CRO = { has_country_flag = CRO_krsko_sold }
+				}
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = SLV_krsko_offer_reopen_tt
+		}
+	}
+}

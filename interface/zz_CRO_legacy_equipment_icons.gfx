@@ -1,0 +1,62 @@
+spriteTypes = {
+	############### CROATIA EXPANDED START ###############
+	spriteType = {
+		name = "GFX_SER_MBT_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+	}
+	spriteType = {
+		name = "GFX_SER_IFV_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+	}
+	spriteType = {
+		name = "GFX_SER_APC_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+	}
+	spriteType = {
+		name = "GFX_SER_APC_3_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/APC1.dds"
+	}
+	spriteType = {
+		name = "GFX_SER_SP_R_arty_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+	}
+	spriteType = {
+		name = "GFX_ROM_SP_R_arty_0_medium"
+		texturefile = "gfx/interface/technologies/ROM/LAND/SPR1.dds"
+	}
+	############### CROATIA EXPANDED END #################
+	spriteType = {
+		name = "GFX_CRO_APC_3_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/APC1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_SP_Anti_Air_1_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/SPA1.dds"
+	}
+	############### CROATIA EXPANDED START ###############
+	spriteType = {
+		name = "GFX_SOV_APC_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/LAND/BTR-50.dds"
+	}
+	spriteType = {
+		name = "GFX_SOV_SP_Anti_Air_0_medium"
+		texturefile = "gfx/interface/technologies/SOV/LAND/9K31.dds"
+	}
+	spriteType = {
+		name = "GFX_SOV_transport_plane1_medium"
+		texturefile = "gfx/interface/technologies/SOV/AIR/an2.dds"
+	}
+	spriteType = {
+		name = "GFX_UKR_transport_plane1_medium"
+		texturefile = "gfx/interface/technologies/UKR/AIR/C1_An32.dds"
+	}
+	spriteType = {
+		name = "GFX_SWI_L_Strike_fighter2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/PC7.dds"
+	}
+	spriteType = {
+		name = "GFX_SER_L_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/SER/AIR/G_2.dds"
+	}
+	############### CROATIA EXPANDED END #################
+}

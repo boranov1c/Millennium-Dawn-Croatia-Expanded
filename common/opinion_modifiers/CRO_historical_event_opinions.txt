@@ -1,0 +1,10 @@
+opinion_modifiers = {
+	CRO_refugee_transit_cooperation = {
+		value = 15
+		decay = 0.2
+	}
+	CRO_refugee_border_dispute = {
+		value = -20
+		decay = 0.2
+	}
+}

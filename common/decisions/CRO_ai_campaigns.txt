@@ -1,0 +1,65 @@
+CRO_ai_campaign_category = {
+	CRO_ai_nationalist_campaign = {
+		icon = generic_political_discourse
+		cost = 25
+		fire_only_once = no
+
+		visible = { CRO_nationalist_campaign_unlocked = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_ai_nationalist_campaign_available_tt
+				CRO_can_run_nationalist_campaign = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_ai_nationalist_campaign"
+			CRO_run_nationalist_campaign = yes
+		}
+		ai_will_do = { base = 25 }
+	}
+
+	CRO_ai_socialist_campaign = {
+		icon = generic_political_discourse
+		cost = 25
+		fire_only_once = no
+
+		visible = { CRO_socialist_campaign_unlocked = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_ai_socialist_campaign_available_tt
+				CRO_can_run_socialist_campaign = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_ai_socialist_campaign"
+			CRO_run_socialist_campaign = yes
+		}
+		ai_will_do = { base = 25 }
+	}
+
+	CRO_nationalist_campaign_countdown = {
+		icon = generic_political_discourse
+		is_good = yes
+		days_mission_timeout = 45
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		timeout_effect = {
+			custom_effect_tooltip = CRO_campaign_countdown_complete_tt
+		}
+	}
+
+	CRO_socialist_campaign_countdown = {
+		icon = generic_political_discourse
+		is_good = yes
+		days_mission_timeout = 45
+		selectable_mission = no
+		allowed = { always = no }
+		available = { always = no }
+		activation = { always = no }
+		timeout_effect = {
+			custom_effect_tooltip = CRO_campaign_countdown_complete_tt
+		}
+	}
+}

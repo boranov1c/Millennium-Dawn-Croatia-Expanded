@@ -1,0 +1,6 @@
+CRO_gotovina_case_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	picture = GFX_CRO_gotovina_case_portrait
+	allowed = { original_tag = CRO }
+	visible = { has_country_flag = CRO_gotovina_case_active }
+}

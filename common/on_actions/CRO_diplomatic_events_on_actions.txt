@@ -1,0 +1,64 @@
+on_actions = {
+	on_daily_CRO = {
+		effect = {
+			if = {
+				limit = {
+					CRO_piran_negotiations_pending = yes
+					CRO_piran_can_negotiate = no
+				}
+				CRO_pause_piran_talks = yes
+				country_event = { id = CRO_piran.6 }
+			}
+			else_if = {
+				limit = { has_country_flag = { flag = CRO_piran_arbitration_pending days > 29 } }
+				CRO_conclude_piran_agreement = yes
+				country_event = { id = CRO_piran.5 }
+			}
+			if = {
+				limit = {
+					date > 2001.7.25
+					date < 2001.7.27
+				}
+				country_event = { id = CRO_political.1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						date > 2005.12.7
+						has_country_flag = CRO_gotovina_arrested
+					}
+					NOT = {
+						OR = {
+							has_country_flag = CRO_gotovina_case_active
+							has_country_flag = CRO_gotovina_case_resolved
+						}
+					}
+				}
+				country_event = { id = CRO_political.2 }
+			}
+			if = {
+				limit = { has_country_flag = { flag = CRO_gotovina_return_campaign_in_progress days > 6 } }
+				CRO_finish_gotovina_return_campaign = yes
+			}
+			if = {
+				limit = { has_country_flag = { flag = CRO_gotovina_appeal_pending days > 44 } }
+				CRO_finish_gotovina_appeal = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = NATO_Accession_Voting
+					CRO_ai_defers_western_accession = no
+					has_war = no
+					is_subject = no
+					NOT = {
+						OR = {
+							has_idea = NATO_member
+							has_country_flag = CRO_nato_ratification_reported
+						}
+					}
+				}
+				country_event = CRO_political.5
+			}
+		}
+	}
+}

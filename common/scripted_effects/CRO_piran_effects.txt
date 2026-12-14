@@ -1,0 +1,34 @@
+CRO_start_piran_talks = {
+	set_country_flag = CRO_piran_talks_started
+	if = {
+		limit = { CRO_piran_can_start_talks = yes }
+		set_country_flag = CRO_piran_request_pending
+		SLV = { country_event = { id = CRO_piran.1 } }
+	}
+}
+
+CRO_offer_piran_arbitration = {
+	set_country_flag = CRO_piran_talks_started
+	clr_country_flag = CRO_piran_request_pending
+	set_country_flag = CRO_piran_arbitration_offered
+	country_event = { id = CRO_piran.3 }
+}
+
+CRO_pause_piran_talks = {
+	clr_country_flag = CRO_piran_request_pending
+	clr_country_flag = CRO_piran_arbitration_offered
+	clr_country_flag = CRO_piran_arbitration_pending
+	set_country_flag = { flag = CRO_piran_retry_cooldown value = 1 days = 180 }
+}
+
+CRO_conclude_piran_agreement = {
+	clr_country_flag = CRO_piran_request_pending
+	clr_country_flag = CRO_piran_arbitration_pending
+	set_country_flag = CRO_piran_agreement_reached
+	remove_opinion_modifier = { target = SLV modifier = CRO_piran_dispute_tensions }
+	add_opinion_modifier = { target = SLV modifier = CRO_piran_border_agreement_opinion }
+	SLV = {
+		remove_opinion_modifier = { target = CRO modifier = CRO_piran_dispute_tensions }
+		add_opinion_modifier = { target = CRO modifier = CRO_piran_border_agreement_opinion }
+	}
+}

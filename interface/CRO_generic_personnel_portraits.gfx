@@ -1,0 +1,474 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_00"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_00_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_01"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_01_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_02"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_02_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_03"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_03_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_04"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_04_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_05"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_05_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_06"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_06.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_06_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_07"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_07_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_00"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_f_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_00_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_f_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_01"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_f_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_01_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_f_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_00"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_00_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_01"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_01_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_02"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_02_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_03"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_03_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_04"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_04_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_05"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_05_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_f_00"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_f_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_f_00_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_f_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_0"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_1"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_2"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_3"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_4"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_5"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_0"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_1"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_08"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_08_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_09"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_09_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_10"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_10_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_11"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_11_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_12"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_12_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_13"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_13_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_14"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_14_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_15"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_15_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_16"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_06.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_16_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_17"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_17_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_18"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_18_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_19"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_19_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_20"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_00.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_20_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_00_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_21"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_21_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_22"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_22_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_23"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_m_23_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_02"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_f_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_02_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_f_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_03"
+		texturefile = "gfx/leaders/CRO/generic_officers/army_f_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_army_f_03_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/army_f_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_06"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_06_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_07"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_07_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_08"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_08.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_08_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_09"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_09_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_10"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_10_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_11"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_11_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_12"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_12.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_12_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_12_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_13"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_13_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_14"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_14_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_15"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_m_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_m_15_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_m_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_f_01"
+		texturefile = "gfx/leaders/CRO/generic_officers/navy_f_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_generic_navy_f_01_small"
+		texturefile = "gfx/leaders/CRO/generic_officers/small/navy_f_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_6"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_7"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_8"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_9"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_10"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_11"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_12"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_13"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_14"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_15"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_16"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_17"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_11.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_18"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_m_19"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_2"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_3"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_4"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_4.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_ace_f_5"
+		texturefile = "gfx/aces/CRO/generic_aces/ace_f_5.dds"
+	}
+}

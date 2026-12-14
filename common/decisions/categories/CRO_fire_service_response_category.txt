@@ -1,0 +1,9 @@
+CRO_fire_service_response = {
+	icon = GFX_decision_category_generic_foreign_policy
+	scripted_gui = CRO_kornati_response_banner
+	allowed = { original_tag = CRO }
+	visible = {
+		has_country_flag = CRO_kornati_safety_programme_started
+		check_variable = { CRO_kornati_reforms_remaining > 0 }
+	}
+}

@@ -1,0 +1,442 @@
+characters = {
+	CRO_stipe_mornar = {
+		name = CRO_stipe_mornar
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Stipe_Mornar.dds"
+				small = "gfx/leaders/CRO/small/Stipe_Mornar_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Stipe_Mornar.dds"
+				small = "gfx/leaders/CRO/small/Stipe_Mornar_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_jaksa_miskovic = {
+		name = CRO_jaksa_miskovic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Jaksa_Miskovic.dds"
+				small = "gfx/leaders/CRO/small/Jaksa_Miskovic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Jaksa_Miskovic.dds"
+				small = "gfx/leaders/CRO/small/Jaksa_Miskovic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_milan_blazevic = {
+		name = CRO_milan_blazevic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Milan_Blazevic.dds"
+				small = "gfx/leaders/CRO/small/Milan_Blazevic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Milan_Blazevic.dds"
+				small = "gfx/leaders/CRO/small/Milan_Blazevic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_pave_amulic = {
+		name = CRO_pave_amulic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Pave_Amulic.dds"
+				small = "gfx/leaders/CRO/small/Pave_Amulic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Pave_Amulic.dds"
+				small = "gfx/leaders/CRO/small/Pave_Amulic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_hidajet_cobo = {
+		name = CRO_hidajet_cobo
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Hidajet_Cobo.dds"
+				small = "gfx/leaders/CRO/small/Hidajet_Cobo_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Hidajet_Cobo.dds"
+				small = "gfx/leaders/CRO/small/Hidajet_Cobo_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer seawolf }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_ivica_pavic = {
+		name = CRO_ivica_pavic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Ivica_Pavic.dds"
+				small = "gfx/leaders/CRO/small/Ivica_Pavic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Ivica_Pavic.dds"
+				small = "gfx/leaders/CRO/small/Ivica_Pavic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_vlade_zoko = {
+		name = CRO_vlade_zoko
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Vlade_Zoko.dds"
+				small = "gfx/leaders/CRO/small/Vlade_Zoko_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Vlade_Zoko.dds"
+				small = "gfx/leaders/CRO/small/Vlade_Zoko_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_ivica_tolic = {
+		name = CRO_ivica_tolic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Ivica_Tolic.dds"
+				small = "gfx/leaders/CRO/small/Ivica_Tolic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Ivica_Tolic.dds"
+				small = "gfx/leaders/CRO/small/Ivica_Tolic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_zeljko_jakus = {
+		name = CRO_zeljko_jakus
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Zeljko_Jakus.dds"
+				small = "gfx/leaders/CRO/small/Zeljko_Jakus_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Zeljko_Jakus.dds"
+				small = "gfx/leaders/CRO/small/Zeljko_Jakus_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer chief_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_dragan_peric = {
+		name = CRO_dragan_peric
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Dragan_Peric.dds"
+				small = "gfx/leaders/CRO/small/Dragan_Peric_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Dragan_Peric.dds"
+				small = "gfx/leaders/CRO/small/Dragan_Peric_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_stjepan_giljevic = {
+		name = CRO_stjepan_giljevic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Stjepan_Giljevic.dds"
+				small = "gfx/leaders/CRO/small/Stjepan_Giljevic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Stjepan_Giljevic.dds"
+				small = "gfx/leaders/CRO/small/Stjepan_Giljevic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_stipe_skelin = {
+		name = CRO_stipe_skelin
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Stipe_Skelin.dds"
+				small = "gfx/leaders/CRO/small/Stipe_Skelin_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Stipe_Skelin.dds"
+				small = "gfx/leaders/CRO/small/Stipe_Skelin_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_grgo_kero = {
+		name = CRO_grgo_kero
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Grgo_Kero.dds"
+				small = "gfx/leaders/CRO/small/Grgo_Kero_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Grgo_Kero.dds"
+				small = "gfx/leaders/CRO/small/Grgo_Kero_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_ivo_musulin = {
+		name = CRO_ivo_musulin
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Ivo_Musulin.dds"
+				small = "gfx/leaders/CRO/small/Ivo_Musulin_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Ivo_Musulin.dds"
+				small = "gfx/leaders/CRO/small/Ivo_Musulin_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_neven_males = {
+		name = CRO_neven_males
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Neven_Males.dds"
+				small = "gfx/leaders/CRO/small/Neven_Males_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Neven_Males.dds"
+				small = "gfx/leaders/CRO/small/Neven_Males_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_zoran_medvidovic = {
+		name = CRO_zoran_medvidovic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Zoran_Medvidovic.dds"
+				small = "gfx/leaders/CRO/small/Zoran_Medvidovic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Zoran_Medvidovic.dds"
+				small = "gfx/leaders/CRO/small/Zoran_Medvidovic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	CRO_neven_pejkovic = {
+		name = CRO_neven_pejkovic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Neven_Pejkovic.dds"
+				small = "gfx/leaders/CRO/small/Neven_Pejkovic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Neven_Pejkovic.dds"
+				small = "gfx/leaders/CRO/small/Neven_Pejkovic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_bozen_luksic = {
+		name = CRO_bozen_luksic
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Bozen_Luksic.dds"
+				small = "gfx/leaders/CRO/small/Bozen_Luksic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Bozen_Luksic.dds"
+				small = "gfx/leaders/CRO/small/Bozen_Luksic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_vjekoslav_perisa = {
+		name = CRO_vjekoslav_perisa
+		gender = male
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Vjekoslav_Perisa.dds"
+				small = "gfx/leaders/CRO/small/Vjekoslav_Perisa_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Vjekoslav_Perisa.dds"
+				small = "gfx/leaders/CRO/small/Vjekoslav_Perisa_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	CRO_antonija_didovic = {
+		name = CRO_antonija_didovic
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Antonija_Didovic.dds"
+				small = "gfx/leaders/CRO/small/Antonija_Didovic_small.dds"
+			}
+			navy = {
+				large = "gfx/leaders/CRO/Antonija_Didovic.dds"
+				small = "gfx/leaders/CRO/small/Antonija_Didovic_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+}

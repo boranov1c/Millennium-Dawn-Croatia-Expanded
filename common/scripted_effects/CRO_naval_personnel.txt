@@ -1,0 +1,793 @@
+CRO_recruit_historical_naval_personnel = {
+	if = {
+		limit = {
+			tag = CRO
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_predgrag_stipanovic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_predgrag_stipanovic
+				}
+				set_country_flag = CRO_predgrag_stipanovic_personnel_unlocked
+				if = {
+					limit = {
+						CRO_predgrag_stipanovic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_predgrag_stipanovic
+						traits = {
+							navy_career_officer
+						}
+						skill = 3
+						attack_skill = 2
+						defense_skill = 3
+						maneuvering_skill = 3
+						coordination_skill = 3
+					}
+				}
+			}
+			set_country_flag = CRO_predgrag_stipanovic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_ivo_raffanelli_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_ivo_raffanelli
+				}
+				set_country_flag = CRO_ivo_raffanelli_personnel_unlocked
+				if = {
+					limit = {
+						CRO_ivo_raffanelli = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_ivo_raffanelli
+						traits = {
+							navy_career_officer
+						}
+						skill = 3
+						attack_skill = 2
+						defense_skill = 3
+						maneuvering_skill = 3
+						coordination_skill = 3
+					}
+				}
+			}
+			set_country_flag = CRO_ivo_raffanelli_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2004.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_stipe_mornar_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_stipe_mornar
+				}
+				if = {
+					limit = {
+						CRO_stipe_mornar = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_stipe_mornar
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_stipe_mornar_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2004.4.30
+				}
+				NOT = {
+					has_country_flag = CRO_jaksa_miskovic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_jaksa_miskovic
+				}
+				if = {
+					limit = {
+						CRO_jaksa_miskovic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_jaksa_miskovic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_jaksa_miskovic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_milan_blazevic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_milan_blazevic
+				}
+				if = {
+					limit = {
+						CRO_milan_blazevic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_milan_blazevic
+						traits = {
+							navy_career_officer
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_milan_blazevic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2005.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_pave_amulic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_pave_amulic
+				}
+				if = {
+					limit = {
+						CRO_pave_amulic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_pave_amulic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_pave_amulic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_hidajet_cobo_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_hidajet_cobo
+				}
+				if = {
+					limit = {
+						CRO_hidajet_cobo = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_hidajet_cobo
+						traits = {
+							navy_career_officer
+							seawolf
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_hidajet_cobo_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_ivica_pavic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_ivica_pavic
+				}
+				if = {
+					limit = {
+						CRO_ivica_pavic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_ivica_pavic
+						traits = {
+							navy_career_officer
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_ivica_pavic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_vlade_zoko_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_vlade_zoko
+				}
+				if = {
+					limit = {
+						CRO_vlade_zoko = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_vlade_zoko
+						traits = {
+							navy_career_officer
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_vlade_zoko_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_ivica_tolic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_ivica_tolic
+				}
+				if = {
+					limit = {
+						CRO_ivica_tolic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_ivica_tolic
+						traits = {
+							navy_career_officer
+						}
+						skill = 3
+						attack_skill = 3
+						defense_skill = 3
+						maneuvering_skill = 3
+						coordination_skill = 3
+					}
+				}
+			}
+			set_country_flag = CRO_ivica_tolic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_zeljko_jakus_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_zeljko_jakus
+				}
+				if = {
+					limit = {
+						CRO_zeljko_jakus = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_zeljko_jakus
+						traits = {
+							navy_career_officer
+							chief_engineer
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_zeljko_jakus_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_dragan_peric_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_dragan_peric
+				}
+				if = {
+					limit = {
+						CRO_dragan_peric = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_dragan_peric
+						traits = {
+							navy_career_officer
+							chief_engineer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_dragan_peric_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2005.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_stjepan_giljevic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_stjepan_giljevic
+				}
+				if = {
+					limit = {
+						CRO_stjepan_giljevic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_stjepan_giljevic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_stjepan_giljevic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2007.11.30
+				}
+				NOT = {
+					has_country_flag = CRO_stipe_skelin_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_stipe_skelin
+				}
+				if = {
+					limit = {
+						CRO_stipe_skelin = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_stipe_skelin
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_stipe_skelin_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2005.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_grgo_kero_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_grgo_kero
+				}
+				if = {
+					limit = {
+						CRO_grgo_kero = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_grgo_kero
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_grgo_kero_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2006.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_ivo_musulin_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_ivo_musulin
+				}
+				if = {
+					limit = {
+						CRO_ivo_musulin = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_ivo_musulin
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_ivo_musulin_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2014.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_neven_males_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_neven_males
+				}
+				if = {
+					limit = {
+						CRO_neven_males = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_neven_males
+						traits = {
+							navy_career_officer
+							chief_engineer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_neven_males_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_zoran_medvidovic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_zoran_medvidovic
+				}
+				if = {
+					limit = {
+						CRO_zoran_medvidovic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_zoran_medvidovic
+						traits = {
+							navy_career_officer
+						}
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						maneuvering_skill = 2
+						coordination_skill = 2
+					}
+				}
+			}
+			set_country_flag = CRO_zoran_medvidovic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2000.1.1
+				}
+				NOT = {
+					has_country_flag = CRO_neven_pejkovic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_neven_pejkovic
+				}
+				if = {
+					limit = {
+						CRO_neven_pejkovic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_neven_pejkovic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_neven_pejkovic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2002.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_bozen_luksic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_bozen_luksic
+				}
+				if = {
+					limit = {
+						CRO_bozen_luksic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_bozen_luksic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_bozen_luksic_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2002.12.31
+				}
+				NOT = {
+					has_country_flag = CRO_vjekoslav_perisa_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_vjekoslav_perisa
+				}
+				if = {
+					limit = {
+						CRO_vjekoslav_perisa = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_vjekoslav_perisa
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_vjekoslav_perisa_naval_recruitment_processed
+		}
+		if = {
+			limit = {
+				NOT = {
+					date < 2006.1.31
+				}
+				NOT = {
+					has_country_flag = CRO_antonija_didovic_naval_recruitment_processed
+				}
+			}
+			if = {
+				limit = {
+					has_character = CRO_antonija_didovic
+				}
+				if = {
+					limit = {
+						CRO_antonija_didovic = {
+							is_navy_leader = no
+						}
+					}
+					add_naval_commander_role = {
+						character = CRO_antonija_didovic
+						traits = {
+							navy_career_officer
+						}
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						maneuvering_skill = 1
+						coordination_skill = 1
+					}
+				}
+			}
+			set_country_flag = CRO_antonija_didovic_naval_recruitment_processed
+		}
+		if = {
+			limit = { NOT = { date < 2024.1.12 } }
+			every_navy_leader = {
+				character = {
+					if = {
+						limit = {
+							has_character_flag = CRO_damir_dojkic_historical_naval_captain
+							NOT = { has_advisor_role = navy_chief }
+							NOT = {
+								OWNER = {
+									any_navy_leader = {
+										character = {
+											has_character_flag = CRO_damir_dojkic_historical_naval_captain
+											has_advisor_role = navy_chief
+										}
+									}
+								}
+							}
+						}
+						add_advisor_role = {
+							advisor = {
+								slot = navy_chief
+								idea_token = CRO_damir_dojkic_navy_chief
+								traits = { navy_chief_maneuver_1 }
+								cost = 100
+								ai_will_do = { factor = 1 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

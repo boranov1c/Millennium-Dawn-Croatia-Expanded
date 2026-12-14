@@ -1,0 +1,5 @@
+CRO_slavonija_flood_recovery = {
+	icon = GFX_modifiers_flooded_icon
+	enable = { is_owned_by = CRO }
+	state_productivity_growth_modifier = -0.15
+}

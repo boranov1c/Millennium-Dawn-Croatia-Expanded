@@ -1,0 +1,128 @@
+CRO_focus_install_government = {
+	hidden_effect = {
+		clear_variable = col_one
+		clear_variable = col_two
+		clear_variable = col_three
+		clear_variable = col_four
+		clear_variable = col_five
+	}
+	set_temp_variable = { disable_elections = 1 }
+	set_temp_variable = { change_leader_temp = 0 }
+	change_ruling_party_effect = yes
+	hidden_effect = {
+		update_party_name = yes
+		set_party_positions = yes
+		find_two_highest_parties = yes
+		gov_pop_calculation = yes
+		update_dirty_politicsview_expanded = yes
+	}
+}
+
+CRO_enforce_workers_government_election_rule = {
+	if = {
+		limit = {
+			has_completed_focus = CRO_form_a_workers_government
+			CRO_srp_in_power = yes
+			has_elections = yes
+		}
+		set_temp_variable = { rul_party_temp = 4 }
+		CRO_focus_install_government = yes
+		if = {
+			limit = { has_idea = CRO_socialist_transition_strain }
+			remove_ideas = CRO_socialist_transition_strain
+		}
+	}
+}
+
+CRO_refresh_parliamentary_programmes = {
+	if = {
+		limit = { has_completed_focus = CRO_amend_the_election_law }
+		if = {
+			limit = { CRO_hdz_in_power = yes has_completed_focus = CRO_hrvatska_demokratska_zajednica }
+			if = {
+				limit = { has_completed_focus = CRO_national_renewal }
+				if = {
+					limit = { NOT = { has_idea = CRO_hdz_parliamentary_programme } }
+					remove_ideas = CRO_hdz_governing_mandate
+					add_ideas = CRO_hdz_parliamentary_programme
+				}
+			}
+			else_if = {
+				limit = { NOT = { has_idea = CRO_hdz_governing_mandate } }
+				add_ideas = CRO_hdz_governing_mandate
+			}
+		}
+		else_if = {
+			limit = { CRO_sdp_in_power = yes has_completed_focus = CRO_socijaldemokratska_partija_hrvatske }
+			if = {
+				limit = { has_completed_focus = CRO_the_social_partnership_accord }
+				if = {
+					limit = { NOT = { has_idea = CRO_sdp_parliamentary_programme } }
+					remove_ideas = CRO_sdp_governing_mandate
+					add_ideas = CRO_sdp_parliamentary_programme
+				}
+			}
+			else_if = {
+				limit = { NOT = { has_idea = CRO_sdp_governing_mandate } }
+				add_ideas = CRO_sdp_governing_mandate
+			}
+		}
+		else_if = {
+			limit = { CRO_hsls_in_power = yes has_completed_focus = CRO_socijalno_liberalna_stranka }
+			if = {
+				limit = { has_completed_focus = CRO_liberal_reform_package }
+				if = {
+					limit = { NOT = { has_idea = CRO_hsls_parliamentary_programme } }
+					remove_ideas = CRO_hsls_governing_mandate
+					add_ideas = CRO_hsls_parliamentary_programme
+				}
+			}
+			else_if = {
+				limit = { NOT = { has_idea = CRO_hsls_governing_mandate } }
+				add_ideas = CRO_hsls_governing_mandate
+			}
+		}
+		else_if = {
+			limit = { CRO_hss_in_power = yes has_completed_focus = CRO_hrvatska_seljacka_stranka }
+			if = {
+				limit = { has_completed_focus = CRO_invest_in_rural_croatia }
+				if = {
+					limit = { NOT = { has_idea = CRO_hss_parliamentary_programme } }
+					remove_ideas = CRO_hss_governing_mandate
+					add_ideas = CRO_hss_parliamentary_programme
+				}
+			}
+			else_if = {
+				limit = { NOT = { has_idea = CRO_hss_governing_mandate } }
+				add_ideas = CRO_hss_governing_mandate
+			}
+		}
+	}
+}
+
+CRO_lock_conscription_three_years = {
+	newline = yes
+	custom_effect_tooltip = CRO_conscription_three_year_lock_tt
+	hidden_effect = {
+		clr_country_flag = conscription_increase_blocked
+		clr_country_flag = conscription_decrease_blocked
+		set_country_flag = { flag = conscription_increase_blocked days = 1095 value = 1 }
+		set_country_flag = { flag = conscription_decrease_blocked days = 1095 value = 1 }
+	}
+}
+CRO_run_socialist_campaign = {
+	set_temp_variable = { party_index = 4 }
+	set_temp_variable = { party_popularity_increase = 0.04 }
+	set_temp_variable = { temp_outlook_increase = 0.04 }
+	change_relative_party_popularity = yes
+	hidden_effect = { activate_mission = CRO_socialist_campaign_countdown }
+}
+
+CRO_run_nationalist_campaign = {
+	set_temp_variable = { party_index = 21 }
+	set_temp_variable = { party_popularity_increase = 0.04 }
+	set_temp_variable = { temp_outlook_increase = 0.04 }
+	change_relative_party_popularity = yes
+	hidden_effect = { activate_mission = CRO_nationalist_campaign_countdown }
+}
+

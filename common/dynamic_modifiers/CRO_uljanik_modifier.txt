@@ -1,0 +1,6 @@
+CRO_uljanik_yard_disruption = {
+	icon = GFX_modifiers_generic_construction
+	enable = { is_owned_by = CRO }
+	state_production_speed_dockyard_factor = -0.20
+	state_productivity_growth_modifier = -0.10
+}

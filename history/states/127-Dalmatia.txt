@@ -1,0 +1,63 @@
+state = {
+	id = 127
+	name = "STATE_127"
+	resources = {
+		steel = 1.000
+		aluminium = 1.000
+	}
+
+	history = {
+		owner = CRO
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.935 }
+		add_core_of = CRO
+		add_province_modifier = {
+			static_modifiers = { terrain_cro_zadar }
+			province = { id = 11901 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_cro_dubrovnik }
+			province = { id = 6889 }
+		}
+		victory_points = { 3924 1 }
+		victory_points = { 11901 1 }
+		victory_points = { 6889 1 }
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			dockyard = 1
+			air_base = 1
+			radar_station = 1
+			3868 = {
+				naval_base = 1
+			}
+			3924 = {
+				naval_base = 3
+				naval_facility = 1
+			}
+			3943 = {
+				naval_base = 1
+				coastal_bunker = 1
+			}
+			6889 = {
+				naval_base = 1
+			}
+		}
+		set_variable = { hydroelectric_energy_production_var = 0.529 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 650 }
+		add_dynamic_modifier = { modifier = CRO_displaced_families_state }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_split }
+			province = { id = 3924 }
+		}
+	}
+
+	provinces = {
+		591 3868 3924 3943 3974 6611 6889 11901
+	}
+	manpower = 927644
+	buildings_max_level_factor = 0.750
+	state_category = state_02
+}

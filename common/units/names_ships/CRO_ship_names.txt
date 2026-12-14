@@ -1,0 +1,307 @@
+##### CROATIA NAME LISTS #####
+
+#### Historical designations are preserved; additional pennants and unoperated ship categories are fictional
+#### Future name and pennant combinations are hypothetical; historical entries remain first
+
+### AIRCRAFT CARRIER NAMES ###
+CRO_CV_HISTORICAL = {
+	name = CRO_SHIP_GROUP_CV
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "NZ-100%d Dinara"
+
+	unique = {
+		"NZ-101 Hrvatska" "NZ-102 Jadran" "NZ-103 Tomislav" "NZ-104 Domagoj"
+		"NZ-105 Kralj Stjepan Držislav" "NZ-106 Kralj Petar Svačić" "NZ-107 Petar Zrinski" "NZ-108 Nikola Šubić Zrinski"
+		"NZ-109 Josip Jelačić"
+	}
+}
+
+### HELICOPTER OPERATOR NAMES ###
+CRO_LHA_HISTORICAL = {
+	name = CRO_SHIP_GROUP_LHA
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "NH-100%d Kvarnerić"
+
+	unique = {
+		"NH-101 Brač" "NH-102 Lastovo" "NH-103 Mljet" "NH-104 Lošinj"
+		"NH-105 Dugi otok" "NH-106 Elafiti" "NH-107 Pelješac" "NH-108 Brijuni"
+		"NH-109 Kornat" "NH-110 Žut" "NH-111 Murter"
+	}
+}
+
+### CRUISER NAMES###
+CRO_CRUISERS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_CRUISERS
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "KR-100%d Slavonija"
+
+	unique = {
+		"KR-101 Zagreb" "KR-102 Split" "KR-103 Rijeka" "KR-104 Osijek"
+		"KR-105 Zadar" "KR-106 Velika Gorica" "KR-107 Slavonski Brod" "KR-108 Pula"
+		"KR-109 Karlovac" "KR-110 Sisak" "KR-111 Varaždin" "KR-112 Bjelovar"
+		"KR-113 Kaštela" "KR-114 Samobor" "KR-115 Vinkovci" "KR-116 Koprivnica"
+		"KR-117 Đakovo"
+	}
+}
+
+### REGULAR DESTROYER NAMES###
+CRO_DD_HISTORICAL = {
+	name = CRO_SHIP_GROUP_DD
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "R-100%d Turopolje"
+
+	unique = {
+		"R-101 Čakovec" "R-102 Požega" "R-103 Zaprešić" "R-104 Sinj"
+		"R-105 Petrinja" "R-106 Solin" "R-107 Kutina" "R-108 Virovitica"
+		"R-109 Križevci" "R-110 Sveta Nedelja" "R-111 Dugo Selo" "R-112 Metković"
+		"R-113 Poreč" "R-114 Našice" "R-115 Sveti Ivan Zelina" "R-116 Jastrebarsko"
+		"R-117 Knin" "R-118 Vrbovec" "R-119 Ivanić Grad" "R-120 Rovinj"
+		"R-121 Nova Gradiška" "R-122 Ogulin" "R-123 Makarska" "R-124 Ivanec"
+		"R-125 Slatina" "R-126 Novska" "R-127 Novi Marof" "R-128 Trogir"
+		"R-129 Gospić" "R-130 Krapina" "R-131 Županja" "R-132 Popovača"
+		"R-133 Opatija" "R-134 Labin" "R-135 Daruvar" "R-136 Valpovo"
+		"R-137 Pleternica" "R-138 Duga Resa" "R-139 Crikvenica" "R-140 Benkovac"
+		"R-141 Belišće" "R-142 Imotski" "R-143 Garešnica" "R-144 Kastav"
+		"R-145 Ploče" "R-146 Beli Manastir" "R-147 Otočac" "R-148 Donji Miholjac"
+		"R-149 Glina" "R-150 Trilj" "R-151 Zabok" "R-152 Vodice"
+		"R-153 Pazin" "R-154 Ludbreg" "R-155 Pakrac" "R-156 Lepoglava"
+		"R-157 Bakar" "R-158 Đurđevac"
+	}
+}
+
+### FRIGATE NAMES###
+CRO_FRIGATE_HISTORICAL = {
+	name = CRO_SHIP_GROUP_FRIGATE
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "F-100%d Hrvatsko primorje"
+
+	unique = {
+		"F-101 Mali Lošinj" "F-102 Čazma" "F-103 Rab" "F-104 Prelog"
+		"F-105 Drniš" "F-106 Senj" "F-107 Ozalj" "F-108 Ilok"
+		"F-109 Pregrada" "F-110 Vrgorac" "F-111 Grubišno Polje" "F-112 Varaždinske Toplice"
+		"F-113 Otok" "F-114 Mursko Središće" "F-115 Krk" "F-116 Kutjevo"
+		"F-117 Lipik" "F-118 Oroslavje" "F-119 Buzet" "F-120 Vodnjan"
+		"F-121 Zlatar" "F-122 Delnice" "F-123 Donja Stubica" "F-124 Biograd na Moru"
+		"F-125 Orahovica" "F-126 Buje" "F-127 Novi Vinodolski" "F-128 Slunj"
+		"F-129 Vrbovsko" "F-130 Kraljevica" "F-131 Obrovac" "F-132 Hvar"
+		"F-133 Supetar" "F-134 Pag" "F-135 Skradin" "F-136 Čabar"
+		"F-137 Novalja" "F-138 Opuzen" "F-139 Klanjec" "F-140 Cres"
+		"F-141 Stari Grad" "F-142 Nin" "F-143 Vrlika" "F-144 Vis"
+		"F-145 Komiža"
+	}
+}
+
+
+### CORVETTE NAMES ###
+CRO_CORVETTE_HISTORICAL = {
+	name = CRO_SHIP_GROUP_CORVETTE
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "RTOP-100%d Jadranski sokol"
+
+	unique = {
+		"RTOP-11 Kralj Petar Krešimir IV" "RTOP-12 Kralj Dmitar Zvonimir" "RTOP-21 Šibenik" "RTOP-31 Kralj Tomislav"
+		"RTOP-32 Knez Branimir" "RTOP-33 Knez Trpimir" "RTOP-34 Knez Domagoj" "RTOP-35 Knez Mislav"
+		"RTOP-36 Čakovec" "RTOP-37 Požega" "RTOP-38 Zaprešić" "RTOP-39 Sinj"
+		"RTOP-40 Petrinja" "RTOP-43 Solin" "RTOP-44 Kutina" "RTOP-45 Virovitica"
+		"RTOP-46 Križevci" "RTOP-47 Sveta Nedelja" "RTOP-48 Dugo Selo" "RTOP-49 Metković"
+		"RTOP-50 Poreč" "RTOP-51 Našice" "RTOP-52 Sveti Ivan Zelina" "RTOP-53 Jastrebarsko"
+		"RTOP-54 Knin" "RTOP-55 Vrbovec" "RTOP-56 Ivanić Grad" "RTOP-57 Rovinj"
+		"RTOP-58 Nova Gradiška" "RTOP-59 Ogulin" "RTOP-60 Makarska" "RTOP-61 Ivanec"
+		"RTOP-62 Slatina" "RTOP-63 Novska" "RTOP-64 Novi Marof" "RTOP-65 Trogir"
+		"RTOP-66 Gospić" "RTOP-67 Krapina" "RTOP-68 Županja" "RTOP-69 Popovača"
+		"RTOP-70 Opatija" "RTOP-71 Labin" "RTOP-72 Daruvar" "RTOP-73 Valpovo"
+		"RTOP-74 Pleternica" "RTOP-75 Duga Resa" "RTOP-76 Crikvenica" "RTOP-77 Benkovac"
+		"RTOP-78 Belišće" "RTOP-79 Imotski" "RTOP-80 Garešnica" "RTOP-81 Kastav"
+		"RTOP-82 Ploče" "RTOP-83 Beli Manastir" "RTOP-84 Otočac" "RTOP-85 Donji Miholjac"
+		"RTOP-86 Glina" "RTOP-87 Trilj" "RTOP-88 Zabok" "RTOP-89 Vodice"
+		"RTOP-90 Pazin" "RTOP-91 Ludbreg" "RTOP-92 Pakrac" "RTOP-93 Lepoglava"
+		"RTOP-94 Bakar" "RTOP-95 Đurđevac" "RTOP-96 Mali Lošinj" "RTOP-97 Čazma"
+		"RTOP-98 Rab" "RTOP-99 Prelog"
+	}
+}
+
+### MISSILE SUBMARINES NAMES ###
+CRO_MISSILE_SUBMARINE_HISTORICAL = {
+	name = CRO_SHIP_GROUP_MISSILE_SUBMARINE
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "P-200%d Posavina"
+
+	unique = {
+		"P-201 Istra" "P-202 Dalmacija" "P-203 Kvarner" "P-204 Podunavlje"
+		"P-205 Dubrovačko primorje" "P-206 Neretvanska krajina" "P-207 Cetinska krajina" "P-208 Zagora"
+		"P-209 Južna Dalmacija" "P-210 Sjeverna Dalmacija"
+	}
+}
+
+### ATTACK SUBMARINES ###
+CRO_SS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_SS
+
+	for_countries = { CRO }
+
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+
+	prefix = ""
+	fallback_name = "P-100%d Podravina"
+
+	unique = {
+		"P-101 Heroj" "P-102 Junak" "P-103 Uskok" "P-104 Sava"
+		"P-105 Drava" "P-01 Velebit" "P-106 Biokovo" "P-107 Mosor"
+		"P-108 Svilaja" "P-109 Papuk" "P-110 Psunj" "P-111 Kalnik"
+		"P-112 Ivanščica" "P-113 Medvednica" "P-114 Bilogora"
+	}
+}
+
+CRO_PATROL_BOATS = {
+	name = CRO_SHIP_GROUP_PATROL_BOATS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "OB-100%d Susak"
+	unique = {
+		"OB-61 Novigrad" "OB-62 Šolta" "OB-63 Cavtat" "OB-64 Hrvatska Kostajnica"
+		"OB-65 Omiš" "OB-66 Umag" "OB-67 Ston" "OB-68 Pirovac"
+		"OB-69 Fažana" "OB-70 Ližnjan" "OB-71 Medulin" "OB-72 Privlaka"
+		"OB-73 Nerezine" "OB-74 Veli Lošinj" "OB-75 Tribunj" "OB-76 Sukošan"
+		"OB-77 Bibinje" "OB-78 Sveta Marina" "OB-79 Raša" "OB-80 Karlobag"
+		"OB-81 Jablanac" "OB-82 Klenovica" "OB-83 Kali" "OB-84 Tkon"
+		"OB-85 Kukljica" "OB-86 Sutomišćica"
+	}
+}
+
+CRO_LANDING_SHIPS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_LANDING_SHIPS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "DBM-100%d Banovina"
+	unique = {
+		"DBM-81 Cetina" "DBM-82 Krka" "DBM-83 Neretva" "DBM-84 Kupa"
+		"DBM-85 Zrmanja" "DBM-86 Mrežnica" "DBM-87 Korana" "DBM-88 Dobra"
+		"DBM-89 Lika" "DBM-90 Čikola" "DBM-91 Bednja" "DBM-92 Sutla"
+		"DBM-93 Orljava" "DBM-94 Ilova" "DBM-95 Pakra" "DBM-96 Lonja"
+		"DBM-97 Česma" "DBM-98 Vuka"
+	}
+}
+
+CRO_LANDING_RAFTS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_LANDING_RAFTS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "DSM-100%d Prvić"
+	unique = {
+		"DSM-110" "DSM-111 Silba" "DSM-112 Olib" "DSM-113 Premuda"
+		"DSM-114 Ist" "DSM-115 Molat" "DSM-116 Iž" "DSM-117 Rava"
+		"DSM-118 Pašman" "DSM-119 Ugljan" "DSM-120 Unije" "DSM-121 Ilovik"
+		"DSM-122 Srakane"
+	}
+}
+
+CRO_TANK_LANDING_SHIPS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_TANK_LANDING_SHIPS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "DTM-100%d Ravni kotari"
+	unique = {
+		"DTM-219" "DTM-220 Baranja" "DTM-221 Srijem" "DTM-222 Kordun"
+		"DTM-223 Moslavina" "DTM-224 Međimurje" "DTM-225 Zagorje" "DTM-226 Prigorje"
+		"DTM-227 Gorski kotar" "DTM-228 Dalmatinska zagora" "DTM-229 Bukovica" "DTM-230 Konavle"
+		"DTM-231 Žumberak"
+	}
+}
+
+CRO_TORPEDO_BOATS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_TORPEDO_BOATS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "TB-100%d Biševo"
+	unique = {
+		"TB-51 Vukovar" "TB-52 Telašćica" "TB-53 Limski kanal" "TB-54 Kamenjak"
+		"TB-55 Vransko jezero" "TB-56 Plitvice" "TB-57 Paklenica" "TB-58 Risnjak"
+		"TB-59 Učka" "TB-60 Krčić" "TB-61 Zavratnica" "TB-62 Modra špilja"
+		"TB-63 Zlatni rat"
+	}
+}
+
+CRO_MINEHUNTERS_HISTORICAL = {
+	name = CRO_SHIP_GROUP_MINEHUNTERS
+	for_countries = { CRO }
+	type = ship
+	ship_types = { carrier helicopter_operator battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer stealth_frigate frigate heavy_frigate stealth_corvette corvette missile_submarine attack_submarine patrol_boat }
+	prefix = ""
+	fallback_name = "LM-100%d Kornati"
+	unique = {
+		"LM-51 Korčula" "LM-52 Žirje" "LM-53 Zlarin" "LM-54 Kaprije"
+		"LM-55 Krapanj" "LM-56 Koločep" "LM-57 Lopud" "LM-58 Šipan"
+		"LM-59 Lokrum" "LM-60 Jakljan" "LM-61 Vrnik" "LM-62 Sušac"
+		"LM-63 Šćedro" "LM-64 Prežba" "LM-65 Budikovac Veli" "LM-66 Drvenik Veli"
+		"LM-67 Drvenik Mali" "LM-68 Čiovo" "LM-69 Vrgada" "LM-70 Sestrunj"
+		"LM-71 Rivanj" "LM-72 Zverinac" "LM-73 Lavdara"
+	}
+}
+
+CRO_ACQUIRED_CORVETTES = {
+	name = CRO_SHIP_GROUP_ACQUIRED_CORVETTES
+	for_countries = { CRO }
+	type = ship
+	ship_types = { corvette }
+	prefix = ""
+	fallback_name = "K-%02d"
+
+	unique = {
+		"K-01 Dalmacija"
+		"K-02 Istra"
+		"K-03 Primorje"
+		"K-04 Kvarner"
+	}
+}

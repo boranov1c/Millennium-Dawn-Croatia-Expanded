@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_CRO_antun_flegar"
+		texturefile = "gfx/leaders/CRO/Antun_Flegar.dds"
+		}
+	spriteType = {
+		name = "GFX_portrait_CRO_antun_flegar_small"
+		texturefile = "gfx/leaders/CRO/small/Antun_Flegar_small.dds"
+		}
+	spriteType = {
+		name = "GFX_portrait_CRO_damir_dojkic"
+		texturefile = "gfx/leaders/CRO/Damir_Dojkic.dds"
+		}
+	spriteType = {
+		name = "GFX_portrait_CRO_damir_dojkic_small"
+		texturefile = "gfx/leaders/CRO/small/Damir_Dojkic_small.dds"
+		}
+	spriteType = {
+		name = "GFX_portrait_CRO_darko_malecic"
+		texturefile = "gfx/leaders/CRO/Darko_Malecic.dds"
+		}
+	spriteType = {
+		name = "GFX_portrait_CRO_darko_malecic_small"
+		texturefile = "gfx/leaders/CRO/small/Darko_Malecic_small.dds"
+		}
+}

@@ -1,0 +1,8 @@
+on_actions = {
+	on_unit_leader_promote_from_ranks_green = {
+		effect = { CRO_apply_historical_field_officer_promotion = yes }
+	}
+	on_unit_leader_promote_from_ranks_veteran = {
+		effect = { CRO_apply_historical_field_officer_promotion = yes }
+	}
+}

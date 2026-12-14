@@ -1,0 +1,99 @@
+CRO_befriend_germany = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_ai_western_diplomacy = yes
+		country_exists = GER
+		GER = { has_government = democratic }
+		NOT = { has_war_with = GER }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "GER" value = 80 }
+}
+
+CRO_befriend_italy = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_ai_western_diplomacy = yes
+		country_exists = ITA
+		ITA = { has_government = democratic }
+		NOT = { has_war_with = ITA }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "ITA" value = 70 }
+}
+
+CRO_befriend_france = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_ai_western_diplomacy = yes
+		country_exists = FRA
+		FRA = { has_government = democratic }
+		NOT = { has_war_with = FRA }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "FRA" value = 65 }
+}
+
+CRO_usa_nato_cooperation = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_ai_western_diplomacy = yes
+		has_completed_focus = CRO_prepare_for_nato_accession
+		NATO_currently_exists = yes
+		country_exists = USA
+		USA = { has_idea = NATO_member }
+		NOT = {
+			OR = {
+				has_war_with = USA
+				has_country_flag = NATO_Aspirant
+				has_idea = NATO_member
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "USA" value = 50 }
+}
+
+CRO_befriend_bosnia = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_historical_ai_context = yes
+		has_completed_focus = CRO_affirm_the_dayton_accords
+		country_exists = BOS
+		NOT = { has_war_with = BOS }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "BOS" value = 60 }
+}
+
+CRO_befriend_slovenia = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_historical_ai_context = yes
+		has_completed_focus = CRO_defuse_the_powder_keg
+		country_exists = SLV
+		NOT = { has_war_with = SLV }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "SLV" value = 60 }
+}
+
+CRO_befriend_serbia = {
+	allowed = { original_tag = CRO }
+	enable = {
+		CRO_historical_ai_context = yes
+		has_completed_focus = CRO_defuse_the_powder_keg
+		country_exists = SER
+		NOT = { has_war_with = SER }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = befriend id = "SER" value = 40 }
+}
+

@@ -1,0 +1,144 @@
+CRO_create_matesa_profile = {
+	hidden_effect = { CRO_preserve_military_political_identity = yes }
+	create_country_leader = {
+		name = "Zlatko Mateša"
+		picture = "gfx/leaders/CRO/zlatko_matesa.dds"
+		ideology = conservatism
+		traits = { western_conservatism }
+	}
+}
+
+CRO_january_2000_release_election_guard = {
+	if = {
+		limit = { has_country_flag = CRO_january_2000_election_guard }
+		clr_country_flag = generic_election_killswitch
+		clr_country_flag = CRO_january_2000_election_guard
+	}
+}
+
+CRO_january_2000_abort = {
+	remove_ideas = CRO_death_of_tudman
+	set_country_flag = CRO_january_2000_aborted
+	clr_country_flag = CRO_january_2000_active
+	clr_country_flag = CRO_january_2000_pending_handover
+	if = {
+		limit = { has_country_flag = CRO_january_2000_election_guard }
+		set_politics = { ruling_party = THIS election_frequency = 48 }
+	}
+	CRO_january_2000_release_election_guard = yes
+	log = "[GetDateText]: CRO January 2000 historical sequence cancelled after divergence."
+}
+
+CRO_january_2000_vote_bookkeeping = {
+	set_country_flag = CRO_january_2000_vote_processed
+	set_politics = {
+		ruling_party = democratic
+		last_election = "2000.1.3"
+		election_frequency = 48
+		elections_allowed = yes
+	}
+	CRO_january_2000_release_election_guard = yes
+	log = "[GetDateText]: CRO January 2000 parliamentary vote recorded; HDZ cabinet retained."
+	country_event = { id = CRO_january_2000.1 }
+}
+
+CRO_january_2000_handover = {
+	remove_ideas = CRO_death_of_tudman
+	set_country_flag = CRO_january_2000_handover_processed
+	clr_country_flag = CRO_january_2000_pending_handover
+	set_popularities = {
+		democratic = 80.9
+		communism = 0.0
+		fascism = 0.0
+		neutrality = 16.3
+		nationalist = 2.8
+	}
+	clear_array = party_pop_array
+	resize_array = { array = party_pop_array size = 24 value = 0 }
+	set_variable = { party_pop_array^1 = 0.313 }
+	set_variable = { party_pop_array^2 = 0.197 }
+	set_variable = { party_pop_array^3 = 0.299 }
+	set_variable = { party_pop_array^14 = 0.007 }
+	set_variable = { party_pop_array^17 = 0.156 }
+	set_variable = { party_pop_array^20 = 0.028 }
+	clear_array = party_pop_elect_array
+	resize_array = { array = party_pop_elect_array size = 24 value = -1 }
+	store_election_values = yes
+	update_majority_threshold = yes
+	clear_variable = col_one
+	clear_variable = col_two
+	clear_variable = col_three
+	clear_variable = col_four
+	clear_variable = col_five
+	set_temp_variable = { rul_party_temp = 3 }
+	set_temp_variable = { disable_elections = 0 }
+	set_temp_variable = { change_leader_temp = 0 }
+	set_temp_variable = { col_one = 2 }
+	set_temp_variable = { col_two = 17 }
+	change_ruling_party_effect = yes
+	update_party_name = yes
+	set_party_positions = yes
+	find_two_highest_parties = yes
+	gov_pop_calculation = yes
+	update_dirty_politicsview_expanded = yes
+	clear_variable = col_one
+	clear_variable = col_two
+	clear_variable = col_three
+	clear_variable = col_four
+	clear_variable = col_five
+	log = "[GetDateText]: CRO January 2000 Racan cabinet appointed; SDP with HSLS and HSS; native policies refreshed."
+	country_event = { id = CRO_january_2000.3 }
+	clr_country_flag = CRO_january_2000_active
+	log = "[GetDateText]: CRO January 2000 parliamentary and government sequence complete."
+}
+
+CRO_january_2000_dispatch = {
+	if = {
+		limit = {
+			tag = CRO
+			original_tag = CRO
+			has_country_flag = CRO_january_2000_active
+		}
+		if = {
+			limit = {
+				OR = {
+					has_civil_war = yes
+					AND = {
+						NOT = { has_country_flag = CRO_january_2000_handover_processed }
+						OR = {
+							NOT = { check_variable = { ruling_party = 1 } }
+							NOT = { has_country_leader = { name = "Zlatko Mateša" ruling_only = yes } }
+							check_variable = { gov_coalition_array^num > 0 }
+						}
+					}
+				}
+			}
+			CRO_january_2000_abort = yes
+		}
+		else = {
+			if = {
+				limit = { date > 2000.1.3 NOT = { has_country_flag = CRO_january_2000_vote_processed } }
+				CRO_january_2000_vote_bookkeeping = yes
+			}
+			if = {
+				limit = { date > 2000.1.9 NOT = { has_country_flag = CRO_january_2000_repeat_vote_processed } }
+				set_country_flag = CRO_january_2000_repeat_vote_processed
+				log = "[GetDateText]: CRO January 2000 repeat parliamentary voting recorded; cabinet unchanged."
+			}
+			if = {
+				limit = { date > 2000.1.19 NOT = { has_country_flag = CRO_january_2000_final_result_processed } }
+				set_country_flag = CRO_january_2000_final_result_processed
+				log = "[GetDateText]: CRO January 2000 final parliamentary result recorded; cabinet unchanged."
+			}
+			if = {
+				limit = {
+					date > 2000.1.27
+					has_country_flag = CRO_january_2000_vote_processed
+					has_country_flag = CRO_january_2000_final_result_processed
+					NOT = { has_country_flag = CRO_january_2000_handover_processed }
+				}
+				CRO_january_2000_handover = yes
+			}
+		}
+	}
+}

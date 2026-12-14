@@ -1,0 +1,49 @@
+state = {
+	id = 1252
+	name = "STATE_1252"
+	resources = {
+		oil = 1.000
+	}
+
+	history = {
+		owner = CRO
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.935 }
+		add_core_of = CRO
+		add_province_modifier = {
+			static_modifiers = { terrain_cro_pula }
+			province = { id = 11735 }
+		}
+		victory_points = { 11564 1 }
+		victory_points = { 11735 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 1
+			fuel_silo = 1
+			fossil_powerplant = 1
+			11564 = {
+				naval_base = 2
+			}
+			11735 = {
+				naval_base = 1
+			}
+		}
+		set_variable = { hydroelectric_energy_production_var = 0.060 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 745 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_rijeka }
+			province = { id = 11564 }
+		}
+	}
+
+	provinces = {
+		3601 11564 11735
+	}
+	manpower = 518832
+	buildings_max_level_factor = 1.000
+	state_category = state_01
+}

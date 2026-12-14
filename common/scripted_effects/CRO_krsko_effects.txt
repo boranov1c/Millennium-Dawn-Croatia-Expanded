@@ -1,0 +1,118 @@
+CRO_krsko_clear_dispatch = {
+	set_variable = { CRO_krsko_dispatch_gw = 0 }
+	set_variable = { CRO_krsko_export_gw = 0 }
+	set_variable = { CRO_krsko_committed_gw = 0 }
+}
+
+CRO_krsko_refresh_dispatch = {
+	CRO_krsko_clear_dispatch = yes
+	if = {
+		limit = { CRO_krsko_supply_available = yes }
+		125 = {
+			owner = {
+				set_variable = { CRO.CRO_krsko_dispatch_gw = nuclear_energy_generation }
+			}
+		}
+		if = {
+			limit = { has_country_flag = CRO_krsko_expanded }
+			clamp_variable = { var = CRO_krsko_dispatch_gw min = 0 max = 8 }
+		}
+		else = {
+			clamp_variable = { var = CRO_krsko_dispatch_gw min = 0 max = 4 }
+		}
+		set_variable = { CRO_krsko_committed_gw = CRO_krsko_dispatch_gw }
+		if = {
+			limit = { has_country_flag = CRO_krsko_joint }
+			multiply_variable = { CRO_krsko_dispatch_gw = 0.5 }
+		}
+		set_variable = {
+			CRO_krsko_export_gw = {
+				value = CRO_krsko_dispatch_gw
+				multiply = -1
+			}
+		}
+	}
+}
+
+CRO_krsko_update_operating_bill = {
+	set_variable = { CRO_krsko_operating_bill = 0.10 }
+	if = {
+		limit = { has_country_flag = CRO_krsko_bought }
+		multiply_variable = { CRO_krsko_operating_bill = 2 }
+	}
+	if = {
+		limit = { has_country_flag = CRO_krsko_expanded }
+		multiply_variable = { CRO_krsko_operating_bill = 2 }
+	}
+}
+
+CRO_krsko_pay_operating_costs = {
+	clr_country_flag = CRO_krsko_costs_current
+	CRO_krsko_clear_dispatch = yes
+	if = {
+		limit = { CRO_krsko_supply_available = yes }
+		CRO_krsko_update_operating_bill = yes
+		if = {
+			limit = { NOT = { has_country_flag = MD_skip_treasury_cost } }
+			set_temp_variable = { treasury_change = CRO_krsko_operating_bill }
+			multiply_temp_variable = { treasury_change = -1 }
+			modify_treasury_effect = yes
+			125 = {
+				owner = {
+					set_temp_variable = { treasury_change = CRO.CRO_krsko_operating_bill }
+					modify_treasury_effect = yes
+				}
+			}
+		}
+		set_country_flag = CRO_krsko_costs_current
+		CRO_krsko_refresh_dispatch = yes
+	}
+}
+
+CRO_krsko_refund_construction = {
+	if = {
+		limit = { has_country_flag = CRO_krsko_building }
+		if = {
+			limit = { NOT = { has_variable = CRO_krsko_construction_deposit } }
+			if = {
+				limit = { has_country_flag = CRO_krsko_joint }
+				set_variable = { CRO_krsko_construction_deposit = 2.5 }
+			}
+			else = { set_variable = { CRO_krsko_construction_deposit = 5 } }
+		}
+		set_temp_variable = { treasury_change = CRO_krsko_construction_deposit }
+		modify_treasury_effect = yes
+		if = {
+			limit = {
+				has_country_flag = CRO_krsko_joint
+				country_exists = SLV
+			}
+			SLV = {
+				set_temp_variable = { treasury_change = CRO.CRO_krsko_construction_deposit }
+				modify_treasury_effect = yes
+			}
+		}
+		clear_variable = CRO_krsko_construction_deposit
+		clr_country_flag = CRO_krsko_building
+	}
+}
+
+CRO_krsko_sell_share_to_slovenia = {
+	SLV = {
+		set_temp_variable = { treasury_change = -3 }
+		modify_treasury_effect = yes
+		if = {
+			limit = { has_active_mission = SLV_krsko_offer_cooldown }
+			remove_mission = SLV_krsko_offer_cooldown
+		}
+	}
+	set_temp_variable = { treasury_change = 3 }
+	modify_treasury_effect = yes
+	clr_country_flag = CRO_krsko_joint
+	clr_country_flag = CRO_krsko_negotiations
+	set_country_flag = CRO_krsko_sold
+	remove_mission = CRO_krsko_negotiation_countdown
+	remove_mission = CRO_krsko_operating_bill_countdown
+	clr_country_flag = CRO_krsko_costs_current
+	CRO_krsko_clear_dispatch = yes
+}

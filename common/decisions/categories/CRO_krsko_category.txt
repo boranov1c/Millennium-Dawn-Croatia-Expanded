@@ -1,0 +1,24 @@
+CRO_krsko_category = {
+	icon = GFX_decisions_category_energy
+	allowed = { original_tag = CRO }
+	visible = {
+		NOT = { has_country_flag = CRO_krsko_sold }
+		NOT = { owns_state = 125 }
+		OR = {
+			CRO_krsko_has_share = yes
+			SLV = { owns_state = 125 }
+		}
+	}
+	priority = 10001
+}
+
+SLV_krsko_category = {
+	icon = GFX_decisions_category_energy
+	allowed = { original_tag = SLV }
+	visible = {
+		owns_state = 125
+		NOT = { CRO = { has_country_flag = CRO_krsko_sold } }
+	}
+	visible_when_empty = yes
+	priority = 10001
+}

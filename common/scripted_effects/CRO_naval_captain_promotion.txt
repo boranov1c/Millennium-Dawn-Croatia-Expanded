@@ -1,0 +1,302 @@
+CRO_preserve_historical_naval_captain = {
+	if = {
+		limit = { OWNER = { tag = CRO } is_navy_leader = yes }
+		if = {
+			limit = { FROM = { has_officer_name = CRO_antun_flegar } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_antun_flegar_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_antun_flegar_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_antun_flegar_historical_naval_captain
+					set_character_name = { name = CRO_antun_flegar }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/Antun_Flegar.dds"
+							small = "gfx/leaders/CRO/small/Antun_Flegar_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/Antun_Flegar.dds"
+							small = "gfx/leaders/CRO/small/Antun_Flegar_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_damir_dojkic } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_damir_dojkic_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_damir_dojkic_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_damir_dojkic_historical_naval_captain
+					set_character_name = { name = CRO_damir_dojkic }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/Damir_Dojkic.dds"
+							small = "gfx/leaders/CRO/small/Damir_Dojkic_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/Damir_Dojkic.dds"
+							small = "gfx/leaders/CRO/small/Damir_Dojkic_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_darko_malecic } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_darko_malecic_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_darko_malecic_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_darko_malecic_historical_naval_captain
+					set_character_name = { name = CRO_darko_malecic }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/Darko_Malecic.dds"
+							small = "gfx/leaders/CRO/small/Darko_Malecic_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/Darko_Malecic.dds"
+							small = "gfx/leaders/CRO/small/Darko_Malecic_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_tonci_vidan } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_tonci_vidan_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_tonci_vidan_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_tonci_vidan_historical_naval_captain
+					set_character_name = { name = CRO_tonci_vidan }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_branko_svircic } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_branko_svircic_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_branko_svircic_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_branko_svircic_historical_naval_captain
+					set_character_name = { name = CRO_branko_svircic }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_mile_tomas } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_mile_tomas_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_mile_tomas_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_mile_tomas_historical_naval_captain
+					set_character_name = { name = CRO_mile_tomas }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_davor_valdec } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_davor_valdec_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_davor_valdec_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_davor_valdec_historical_naval_captain
+					set_character_name = { name = CRO_davor_valdec }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_jerko_bosnjak } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_jerko_bosnjak_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_jerko_bosnjak_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_jerko_bosnjak_historical_naval_captain
+					set_character_name = { name = CRO_jerko_bosnjak }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_stjepan_korda } }
+			character = {
+				if = {
+					limit = {
+						NOT = { has_character_flag = CRO_stjepan_korda_historical_naval_captain }
+						is_assigned = no
+						OWNER = {
+							any_navy_leader = { has_character_flag = CRO_stjepan_korda_historical_naval_captain }
+						}
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_stjepan_korda_historical_naval_captain
+					set_character_name = { name = CRO_stjepan_korda }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+						navy = {
+							large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+							small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+						}
+					}
+					if = {
+						limit = { NOT = { has_trait = navy_career_officer } }
+						add_unit_leader_trait = navy_career_officer
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_SMI_cro_mirna_40mm_20mm_battery"
+        texturefile = "gfx/interface/technologies/0_modules/ship_builder/SB76I.dds"
+    }
+}

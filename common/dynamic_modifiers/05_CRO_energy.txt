@@ -1,0 +1,15 @@
+CRO_krsko_electricity_import = {
+	icon = GFX_idea_nuclear_energy
+	enable = { CRO_krsko_deliveries_active = yes }
+	energy_gain = CRO_krsko_dispatch_gw
+}
+
+CRO_krsko_electricity_export = {
+	icon = GFX_idea_nuclear_energy
+	enable = {
+		country_exists = CRO
+		owns_state = 125
+		CRO = { CRO_krsko_deliveries_active = yes }
+	}
+	energy_gain = CRO.CRO_krsko_export_gw
+}

@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_terrain_cro_osijek"
+		textureFile = "gfx/interface/terrain/CRO_osijek.dds"
+	}
+	spriteType = {
+		name = "GFX_terrain_cro_pula"
+		textureFile = "gfx/interface/terrain/CRO_pula.dds"
+	}
+	spriteType = {
+		name = "GFX_terrain_cro_zadar"
+		textureFile = "gfx/interface/terrain/CRO_zadar.dds"
+	}
+	spriteType = {
+		name = "GFX_terrain_cro_dubrovnik"
+		textureFile = "gfx/interface/terrain/CRO_dubrovnik.dds"
+	}
+}

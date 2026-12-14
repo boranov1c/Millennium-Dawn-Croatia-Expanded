@@ -1,0 +1,15 @@
+technologies = {
+	cro_mirna_historical_access = {
+		research_cost = 1
+		start_year = 1979
+		allow = {
+			always = no
+		}
+		enable_equipment_modules = {
+			cro_mirna_40mm_20mm_battery
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

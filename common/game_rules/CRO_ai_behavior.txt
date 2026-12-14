@@ -1,0 +1,40 @@
+CRO_ai_behavior = {
+	name = "CRO_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_CRO_HISTORICAL"
+		desc = "RULE_OPTION_CRO_HISTORICAL_DESC"
+	}
+	option = {
+		name = SOVEREIGN
+		text = "RULE_OPTION_CRO_SOVEREIGN"
+		desc = "RULE_OPTION_CRO_SOVEREIGN_DESC"
+	}
+	option = {
+		name = NATIONALIST
+		text = "RULE_OPTION_CRO_NATIONALIST"
+		desc = "RULE_OPTION_CRO_NATIONALIST_DESC"
+	}
+	option = {
+		name = SOCIALIST
+		text = "RULE_OPTION_CRO_SOCIALIST"
+		desc = "RULE_OPTION_CRO_SOCIALIST_DESC"
+	}
+	option = {
+		name = FEDERATION
+		text = "RULE_OPTION_CRO_FEDERATION"
+		desc = "RULE_OPTION_CRO_FEDERATION_DESC"
+	}
+	option = {
+		name = RANDOM_PATH
+		text = "RULE_OPTION_MD_RANDOM_PATH"
+		desc = "RULE_OPTION_MD_RANDOM_PATH_DESC"
+	}
+	default = {
+		name = NO_PATH
+		text = "RULE_OPTION_MD_NO_PATH"
+		desc = "RULE_OPTION_MD_NO_PATH_DESC"
+	}
+}

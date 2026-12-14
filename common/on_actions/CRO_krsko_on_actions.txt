@@ -1,0 +1,35 @@
+on_actions = {
+	on_daily_CRO = {
+		effect = {
+			if = {
+				limit = {
+					owns_state = 125
+					CRO_krsko_has_share = yes
+				}
+				CRO_krsko_refund_construction = yes
+				clr_country_flag = CRO_krsko_joint
+				clr_country_flag = CRO_krsko_bought
+				clr_country_flag = CRO_krsko_costs_current
+				clr_country_flag = CRO_krsko_negotiations
+				clr_country_flag = CRO_krsko_expansion_approved
+				CRO_krsko_clear_dispatch = yes
+				remove_dynamic_modifier = { modifier = CRO_krsko_electricity_import }
+				every_country = {
+					limit = { has_country_flag = CRO_krsko_successor_approached }
+					clr_country_flag = CRO_krsko_successor_approached
+					clr_country_flag = CRO_krsko_successor_agreement
+				}
+			}
+			if = {
+				limit = { CRO_krsko_supply_available = yes }
+				CRO_krsko_update_operating_bill = yes
+				if = {
+					limit = { NOT = { has_active_mission = CRO_krsko_operating_bill_countdown } }
+					set_country_flag = CRO_krsko_costs_current
+					activate_mission = CRO_krsko_operating_bill_countdown
+				}
+				CRO_krsko_refresh_dispatch = yes
+			}
+		}
+	}
+}

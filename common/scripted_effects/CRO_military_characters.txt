@@ -1,0 +1,247 @@
+CRO_recruit_later_military_characters = {
+	if = {
+		limit = {
+			NOT = {
+				date < 2020.3.16
+			}
+			has_character = CRO_boris_seric
+			NOT = {
+				has_country_flag = CRO_boris_seric_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_boris_seric_personnel_unlocked
+		set_country_flag = CRO_boris_seric_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2002.12.31
+			}
+			has_character = CRO_zdravko_kardum
+			NOT = {
+				has_country_flag = CRO_zdravko_kardum_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_zdravko_kardum_personnel_unlocked
+		if = {
+			limit = {
+				CRO_zdravko_kardum = {
+					is_navy_leader = no
+				}
+			}
+			add_naval_commander_role = {
+				character = CRO_zdravko_kardum
+				traits = {
+					navy_career_officer
+				}
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+		}
+		set_country_flag = CRO_zdravko_kardum_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2007.3.19
+			}
+			has_character = CRO_ante_urlic
+			NOT = {
+				has_country_flag = CRO_ante_urlic_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_ante_urlic_personnel_unlocked
+		if = {
+			limit = {
+				CRO_ante_urlic = {
+					is_navy_leader = no
+				}
+			}
+			add_naval_commander_role = {
+				character = CRO_ante_urlic
+				traits = {
+					navy_career_officer
+				}
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+		}
+		set_country_flag = CRO_ante_urlic_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2012.11.5
+			}
+			has_character = CRO_robert_hranj
+			NOT = {
+				has_country_flag = CRO_robert_hranj_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_robert_hranj_personnel_unlocked
+		if = {
+			limit = {
+				CRO_robert_hranj = {
+					is_navy_leader = no
+				}
+			}
+			add_naval_commander_role = {
+				character = CRO_robert_hranj
+				traits = {
+					navy_career_officer
+				}
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+		}
+		set_country_flag = CRO_robert_hranj_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2014.9.5
+			}
+			has_character = CRO_perica_turalija
+			NOT = {
+				has_country_flag = CRO_perica_turalija_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_perica_turalija_personnel_unlocked
+		set_country_flag = CRO_perica_turalija_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2000.11.1
+			}
+			has_character = CRO_darko_grdic
+			NOT = {
+				has_country_flag = CRO_darko_grdic_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_darko_grdic_personnel_unlocked
+		set_country_flag = CRO_darko_grdic_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2001.1.1
+			}
+			has_character = CRO_josip_stojkovic
+			NOT = {
+				has_country_flag = CRO_josip_stojkovic_military_roles_initialized
+			}
+		}
+		if = {
+			limit = {
+				CRO_josip_stojkovic = {
+					is_army_leader = no
+				}
+			}
+			add_corps_commander_role = {
+				character = CRO_josip_stojkovic
+				traits = {
+					infantry_officer
+					organizer
+					infantry_leader
+				}
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		set_country_flag = CRO_josip_stojkovic_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2001.1.1
+			}
+			has_character = CRO_josip_zvirotic
+			NOT = {
+				has_country_flag = CRO_josip_zvirotic_military_roles_initialized
+			}
+		}
+		set_country_flag = CRO_josip_zvirotic_personnel_unlocked
+		set_country_flag = CRO_josip_zvirotic_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2002.1.1
+			}
+			has_character = CRO_milivoj_petkovic
+			NOT = {
+				has_country_flag = CRO_milivoj_petkovic_military_roles_initialized
+			}
+		}
+		if = {
+			limit = {
+				CRO_milivoj_petkovic = {
+					is_army_leader = no
+				}
+			}
+			add_corps_commander_role = {
+				character = CRO_milivoj_petkovic
+				traits = {
+					infantry_officer
+					organizer
+				}
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		set_country_flag = CRO_milivoj_petkovic_military_roles_initialized
+	}
+	if = {
+		limit = {
+			NOT = {
+				date < 2003.8.1
+			}
+			has_character = CRO_josip_zvirotic
+			CRO_josip_zvirotic = {
+				is_army_leader = no
+			}
+		}
+		CRO_josip_zvirotic = {
+			add_corps_commander_role = {
+				traits = {
+					armor_officer
+					organizer
+					panzer_leader
+				}
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+}
+
+CRO_preserve_military_political_identity = {
+	if = {
+		limit = { has_country_leader = { character = CRO_davor_domazet_loso } }
+		remove_country_leader_role = { character = CRO_davor_domazet_loso ideology = Nat_Autocracy }
+	}
+	else_if = {
+		limit = { has_country_leader = { character = CRO_mirko_sundov } }
+		remove_country_leader_role = { character = CRO_mirko_sundov ideology = Nat_Autocracy }
+	}
+	else = { kill_country_leader = yes }
+}

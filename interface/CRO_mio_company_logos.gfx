@@ -1,0 +1,27 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_mio_metallic_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/metallic_logo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_mio_brodosplit_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/brodosplit_logo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_mio_kraljevica_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/kraljevica_logo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_mio_ztc_user_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/ztc_user_logo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_mio_koncar_period_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/koncar_pre2022_logo.dds"
+	}
+
+}

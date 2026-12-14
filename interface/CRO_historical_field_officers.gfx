@@ -1,0 +1,98 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_vjeran_rozic"
+		texturefile = "gfx/leaders/CRO/Vjeran_Rozic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_vjeran_rozic_small"
+		texturefile = "gfx/leaders/CRO/small/Vjeran_Rozic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_marko_leko"
+		texturefile = "gfx/leaders/CRO/Marko_Leko.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_marko_leko_small"
+		texturefile = "gfx/leaders/CRO/small/Marko_Leko_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_zvonimir_asanovic"
+		texturefile = "gfx/leaders/CRO/Zvonimir_Asanovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_zvonimir_asanovic_small"
+		texturefile = "gfx/leaders/CRO/small/Zvonimir_Asanovic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_ivan_kapular"
+		texturefile = "gfx/leaders/CRO/Ivan_Kapular.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_ivan_kapular_small"
+		texturefile = "gfx/leaders/CRO/small/Ivan_Kapular_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_branko_predragovic"
+		texturefile = "gfx/leaders/CRO/Branko_Predragovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_branko_predragovic_small"
+		texturefile = "gfx/leaders/CRO/small/Branko_Predragovic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_miodrag_hecimovic"
+		texturefile = "gfx/leaders/CRO/Miodrag_Hecimovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_miodrag_hecimovic_small"
+		texturefile = "gfx/leaders/CRO/small/Miodrag_Hecimovic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_ivan_matokovic"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_ivan_matokovic_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_denis_dekovic"
+		texturefile = "gfx/leaders/CRO/Denis_Dekovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_denis_dekovic_small"
+		texturefile = "gfx/leaders/CRO/small/Denis_Dekovic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_jozo_marinovic"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_jozo_marinovic_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_stanislav_linic"
+		texturefile = "gfx/leaders/CRO/Stanislav_Linic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_stanislav_linic_small"
+		texturefile = "gfx/leaders/CRO/small/Stanislav_Linic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_milenko_filipovic"
+		texturefile = "gfx/leaders/CRO/Milenko_Filipovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_milenko_filipovic_small"
+		texturefile = "gfx/leaders/CRO/small/Milenko_Filipovic_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_roberto_fabris"
+		texturefile = "gfx/leaders/CRO/Roberto_Fabris.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_field_officer_roberto_fabris_small"
+		texturefile = "gfx/leaders/CRO/small/Roberto_Fabris_small.dds"
+	}
+}

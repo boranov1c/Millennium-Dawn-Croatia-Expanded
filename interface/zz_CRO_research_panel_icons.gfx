@@ -1,0 +1,230 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_infantry_weapons_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/INF/INF4.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_SP_R_arty_0_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/SPR1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_SP_R_arty_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/U1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/U2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_3_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/U3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MBT_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MBT_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/MBT2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_APC_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IFV_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_artillery_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M84.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_tech_arty_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M84.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_artillery_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M56.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_tech_arty_0_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M56.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Heavy_Anti_tank_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/HAT1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_corvette_hull_2_medium"
+		texturefile = "gfx/interface/technologies/CRO/NAV/CRV2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MBT_3_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/M91_Vihor.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_medium"
+		texturefile = "gfx/interface/technologies/SOV/LAND/T-55A.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_3_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/EMBT.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_4_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/MGCS.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_5_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M5A1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mbt_tech_6_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M6A1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_railway_system_03_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/HZ_1141.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_railway_system_07_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/HZ_6112.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_MBT_5_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/MBT2_1.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_infantry_weapons_7_medium"
+		texturefile = "gfx/interface/technologies/CRO/INF/VHS_K2_CT.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/Torpedo_TK130_T7.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_util_vehicle_6_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/Toyota_Land_Cruiser_105.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_L_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/SER/AIR/G_2.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IFV_3_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/IFV1_BVP98.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_SP_Anti_Air_0_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/BOV_20_3.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Air_UAV1_medium"
+		texturefile = "gfx/interface/technologies/CRO/AIR/M99_Bojnik.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Anti_tank_1_medium"
+		texturefile = "gfx/interface/technologies/SOV/INF/9M14.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Anti_Air_0_medium"
+		texturefile = "gfx/interface/technologies/SOV/INF/9K32M.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_Anti_Air_0_medium"
+		texturefile = "gfx/interface/technologies/SOV/INF/9K32M.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Heavy_Anti_tank_3_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/POLO_M80A.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/IMV_MRAP_1995.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_heavy_util_vehicle_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/IMV_MRAP_1995.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_5_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU5.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_heavy_util_vehicle_5_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU5.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_6_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU6.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_heavy_util_vehicle_6_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU6.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_7_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU7.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_heavy_util_vehicle_7_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU7.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_IMV_8_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU8.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_heavy_util_vehicle_8_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/HU8.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_tech_arty_2_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/D30_RH_M94.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_nsb_artillery_3_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/D30_RH_M94.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/HZ_1141.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_artillery_1_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M56.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_artillery_2_medium"
+		texturefile = "gfx/interface/technologies/SER/LAND/M84.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/HZ_6112.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_train_equipment_4_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/Koncar_EDMU.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_train_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/Koncar_BEMU.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_railway_system_10_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/Koncar_BEMU.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_railway_system_14_medium"
+		texturefile = "gfx/interface/technologies/CRO/TRAIN/Koncar_EDMU.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Heavy_Anti_tank_2_medium"
+		texturefile = "gfx/interface/technologies/CRO/LAND/M80A_LT.dds"
+	}
+}

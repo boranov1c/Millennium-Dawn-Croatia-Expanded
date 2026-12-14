@@ -1,0 +1,197 @@
+add_namespace = CRO_historical
+
+country_event = {
+	id = CRO_historical.1
+	title = CRO_rijecka_banka.t
+	desc = CRO_rijecka_banka.d
+	picture = GFX_CRO_Rijecka_Banka
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+		1252 = { is_owned_by = ROOT }
+	}
+
+	option = {
+		name = CRO_rijecka_banka.a
+		log = "[GetDateText]: [This.GetName]: CRO_historical.1 CRO_rijecka_banka.a executed"
+		set_temp_variable = { treasury_change = -0.75 }
+		modify_treasury_effect = yes
+		add_stability = 0.01
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 check_variable = { treasury < 0.75 } }
+		}
+	}
+	option = {
+		name = CRO_rijecka_banka.b
+		log = "[GetDateText]: [This.GetName]: CRO_historical.1 CRO_rijecka_banka.b executed"
+		add_stability = -0.02
+		add_timed_idea = { idea = CRO_bank_resolution days = 180 }
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_historical.2
+	title = CRO_kornati.t
+	desc = CRO_kornati.d
+	picture = GFX_CRO_Kornati
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+		127 = { is_owned_by = ROOT }
+	}
+
+	option = {
+		name = CRO_kornati.a
+		log = "[GetDateText]: [This.GetName]: CRO_historical.2 CRO_kornati.a executed"
+		add_stability = -0.01
+		if = {
+			limit = { NOT = { has_country_flag = CRO_kornati_safety_programme_started } }
+			custom_effect_tooltip = CRO_kornati_reforms_tt
+			hidden_effect = {
+				set_country_flag = CRO_kornati_safety_programme_started
+				set_variable = { CRO_kornati_reforms_remaining = 3 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = CRO_historical.3
+	title = CRO_refugee_corridor.t
+	desc = CRO_refugee_corridor.d
+	picture = GFX_CRO_Refugee_Corridor
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+		1251 = { is_owned_by = ROOT }
+		country_exists = SER
+		NOT = { has_war_with = SER }
+	}
+
+	option = {
+		name = CRO_refugee_corridor.a
+		log = "[GetDateText]: [This.GetName]: CRO_historical.3 CRO_refugee_corridor.a executed"
+		set_temp_variable = { treasury_change = -0.10 }
+		modify_treasury_effect = yes
+		if = {
+			limit = { country_exists = SLV NOT = { has_war_with = SLV } }
+			add_opinion_modifier = { target = SLV modifier = CRO_refugee_transit_cooperation }
+			reverse_add_opinion_modifier = { target = SLV modifier = CRO_refugee_transit_cooperation }
+		}
+		if = {
+			limit = { country_exists = SER NOT = { has_war_with = SER } }
+			add_opinion_modifier = { target = SER modifier = CRO_refugee_transit_cooperation }
+			reverse_add_opinion_modifier = { target = SER modifier = CRO_refugee_transit_cooperation }
+			SER = { country_event = { id = CRO_historical.6 } }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0.25 check_variable = { treasury < 0.10 } }
+		}
+	}
+	option = {
+		name = CRO_refugee_corridor.b
+		log = "[GetDateText]: [This.GetName]: CRO_historical.3 CRO_refugee_corridor.b executed"
+		add_stability = -0.02
+		if = {
+			limit = { country_exists = SER NOT = { has_war_with = SER } }
+			add_opinion_modifier = { target = SER modifier = CRO_refugee_border_dispute }
+			reverse_add_opinion_modifier = { target = SER modifier = CRO_refugee_border_dispute }
+			SER = { country_event = { id = CRO_historical.7 } }
+		}
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_historical.4
+	title = CRO_agrokor.t
+	desc = CRO_agrokor.d
+	picture = GFX_CRO_Agrokor
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+	}
+
+	option = {
+		name = CRO_agrokor.a
+		log = "[GetDateText]: [This.GetName]: CRO_historical.4 CRO_agrokor.a executed"
+		set_temp_variable = { treasury_change = -1.50 }
+		modify_treasury_effect = yes
+		add_timed_idea = { idea = CRO_agrokor_supply_disruptions days = 60 }
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0.25 check_variable = { treasury < 1.50 } }
+		}
+	}
+	option = {
+		name = CRO_agrokor.b
+		log = "[GetDateText]: [This.GetName]: CRO_historical.4 CRO_agrokor.b executed"
+		add_stability = -0.03
+		add_timed_idea = { idea = CRO_agrokor_supply_disruptions days = 180 }
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_historical.5
+	title = CRO_uljanik.t
+	desc = CRO_uljanik.d
+	picture = GFX_CRO_Uljanik
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+		1252 = { is_owned_by = ROOT }
+	}
+
+	option = {
+		name = CRO_uljanik.a
+		log = "[GetDateText]: [This.GetName]: CRO_historical.5 CRO_uljanik.a executed"
+		if = {
+			limit = { 1252 = { is_owned_by = ROOT } }
+			set_temp_variable = { treasury_change = -0.60 }
+			modify_treasury_effect = yes
+			add_stability = 0.01
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 check_variable = { treasury < 0.60 } }
+		}
+	}
+	option = {
+		name = CRO_uljanik.b
+		log = "[GetDateText]: [This.GetName]: CRO_historical.5 CRO_uljanik.b executed"
+		if = {
+			limit = { 1252 = { is_owned_by = ROOT } }
+			add_stability = -0.02
+			1252 = {
+				add_dynamic_modifier = { modifier = CRO_uljanik_yard_disruption days = 180 }
+			}
+		}
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_historical.6
+	title = CRO_refugee_corridor_coordinated.t
+	desc = CRO_refugee_corridor_coordinated.d
+	picture = GFX_CRO_Refugee_Corridor
+	is_triggered_only = yes
+	trigger = { original_tag = SER }
+
+	option = { name = CRO_refugee_corridor_coordinated.a }
+}
+
+country_event = {
+	id = CRO_historical.7
+	title = CRO_refugee_corridor_restricted.t
+	desc = CRO_refugee_corridor_restricted.d
+	picture = GFX_CRO_Refugee_Corridor
+	is_triggered_only = yes
+	trigger = { original_tag = SER }
+
+	option = { name = CRO_refugee_corridor_restricted.a }
+}

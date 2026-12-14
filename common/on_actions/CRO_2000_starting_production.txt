@@ -1,0 +1,68 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = CRO
+					NOT = { date < 2000.1.1 }
+					date < 2000.1.2
+				}
+				CRO = {
+					if = {
+						limit = { NOT = { has_country_flag = CRO_2000_starting_production_initialized } }
+						set_country_flag = CRO_2000_starting_production_initialized
+						if = {
+							limit = { has_dlc = "No Step Back" }
+							add_equipment_production = {
+								equipment = {
+									type = medium_tank_chassis_1
+									creator = CRO
+									version_name = "M-84A4 Snajper"
+								}
+								requested_factories = 2
+								efficiency = 40
+								industrial_manufacturer = mio:CRO_djuro_djakovic_tank_manufacturer
+							}
+						}
+						else = {
+							add_equipment_production = {
+								equipment = {
+									type = MBT_3
+									creator = CRO
+									version_name = "M-84A4 Snajper"
+								}
+								requested_factories = 2
+								efficiency = 40
+								industrial_manufacturer = mio:CRO_djuro_djakovic_tank_manufacturer
+							}
+						}
+						add_equipment_production = {
+							equipment = {
+								type = corvette_hull_2
+								creator = CRO
+								version_name = "Kralj Class"
+							}
+							name = "RTOP-12 Kralj Dmitar Zvonimir"
+							requested_factories = 1
+							amount = 1
+							progress = 0.555935377
+							industrial_manufacturer = mio:CRO_kraljevica_shipyard_naval_manufacturer
+						}
+						add_equipment_production = {
+							equipment = {
+								type = corvette_hull_2
+								creator = CRO
+								version_name = "Korčula Class"
+							}
+							name = "LM-51 Korčula"
+							requested_factories = 1
+							amount = 1
+							progress = 0
+							industrial_manufacturer = mio:CRO_brodarski_institut_naval_manufacturer
+						}
+					}
+				}
+			}
+		}
+	}
+}

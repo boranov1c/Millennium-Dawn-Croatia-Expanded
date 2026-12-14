@@ -1,0 +1,19 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = CRO }
+				CRO = { CRO_recruit_historical_naval_personnel = yes }
+			}
+		}
+	}
+	on_daily_CRO = {
+		effect = { CRO_recruit_historical_naval_personnel = yes }
+	}
+	on_unit_leader_promote_from_ranks_green = {
+		effect = { CRO_preserve_historical_naval_captain = yes }
+	}
+	on_unit_leader_promote_from_ranks_veteran = {
+		effect = { CRO_preserve_historical_naval_captain = yes }
+	}
+}

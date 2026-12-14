@@ -1,0 +1,42 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_Rijecka_Banka"
+		texturefile = "gfx/event_pictures/croatia/rijecka_banka.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Kornati"
+		texturefile = "gfx/event_pictures/croatia/kornati.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Refugee_Corridor"
+		texturefile = "gfx/event_pictures/croatia/refugee_corridor.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Agrokor"
+		texturefile = "gfx/event_pictures/croatia/agrokor.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Uljanik"
+		texturefile = "gfx/event_pictures/croatia/uljanik.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Sava_Floods"
+		texturefile = "gfx/event_pictures/croatia/sava_floods.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_INA_MOL"
+		texturefile = "gfx/event_pictures/croatia/ina_mol.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Hague_Indictment"
+		texturefile = "gfx/event_pictures/croatia/hague_indictment.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Piran_Bay"
+		texturefile = "gfx/event_pictures/croatia/piran_bay.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_Kornati_Response_Banner"
+		texturefile = "gfx/interface/decisions/croatia/kornati_response_picture.dds"
+	}
+}

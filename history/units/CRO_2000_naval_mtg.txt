@@ -1,0 +1,23 @@
+units = {
+	### Naval OOB ###
+	fleet = {
+		name = "Hrvatska Ratna Mornarica"
+		naval_base = 3924
+		task_force = {
+			name = "Hrvatska Ratna Mornarica"
+			location = 3924
+			ship = { name = "RTOP-11 Kralj Petar Krešimir IV" officer = { name = CRO_tonci_vidan portraits = { navy = { large = GFX_portrait_CRO_historical_fallback_tonci_vidan small = GFX_portrait_CRO_historical_fallback_tonci_vidan_small } } } definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_2 = { amount = 1 owner = CRO creator = CRO version_name = "Kralj Class" } } }
+			ship = { name = "RTOP-21 Šibenik" officer = { name = CRO_damir_dojkic portraits = { navy = { large = GFX_portrait_CRO_damir_dojkic small = GFX_portrait_CRO_damir_dojkic_small } } } definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Končar Class (RBS-15)" } } }
+			ship = { name = "OB-61 Novigrad" officer = { name = CRO_branko_svircic portraits = { navy = { large = GFX_portrait_CRO_historical_fallback_branko_svircic small = GFX_portrait_CRO_historical_fallback_branko_svircic_small } } } definition = patrol_boat start_experience_factor = 0.50 equipment = { patrol_boat_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Mirna Class" } } }
+			ship = { name = "OB-62 Šolta" officer = { name = CRO_mile_tomas portraits = { navy = { large = GFX_portrait_CRO_historical_fallback_mile_tomas small = GFX_portrait_CRO_historical_fallback_mile_tomas_small } } } definition = patrol_boat start_experience_factor = 0.50 equipment = { patrol_boat_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Mirna Class" } } }
+			ship = { name = "OB-63 Cavtat" officer = { name = CRO_antun_flegar portraits = { navy = { large = GFX_portrait_CRO_antun_flegar small = GFX_portrait_CRO_antun_flegar_small } } } definition = patrol_boat start_experience_factor = 0.50 equipment = { patrol_boat_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Mirna Class" } } }
+			ship = { name = "OB-64 Hrvatska Kostajnica" officer = { name = CRO_davor_valdec portraits = { navy = { large = GFX_portrait_CRO_historical_fallback_davor_valdec small = GFX_portrait_CRO_historical_fallback_davor_valdec_small } } } definition = patrol_boat start_experience_factor = 0.50 equipment = { patrol_boat_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Mirna Class" } } }
+			ship = { name = "DBM-81 Cetina" officer = { name = CRO_darko_malecic portraits = { navy = { large = GFX_portrait_CRO_darko_malecic small = GFX_portrait_CRO_darko_malecic_small } } } definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_2 = { amount = 1 owner = CRO creator = CRO version_name = "Cetina Class" } } }
+			ship = { name = "DBM-82 Krka" officer = { name = CRO_jerko_bosnjak portraits = { navy = { large = GFX_portrait_CRO_historical_fallback_jerko_bosnjak small = GFX_portrait_CRO_historical_fallback_jerko_bosnjak_small } } } definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_2 = { amount = 1 owner = CRO creator = CRO version_name = "Cetina Class" } } }
+			ship = { name = "DSM-110" definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "DSM-110" } } }
+			ship = { name = "DTM-219" definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "DTM-219" } } }
+			ship = { name = "TB-51 Vukovar" definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_1 = { amount = 1 owner = CRO creator = CRO version_name = "Shershen Class" } } }
+			ship = { name = "OBM-41 Dubrovnik" definition = corvette start_experience_factor = 0.50 equipment = { corvette_hull_1 = { amount = 1 owner = CRO creator = SOV version_name = "Osa I Class" } } }
+		}
+	}
+}

@@ -1,0 +1,15 @@
+on_actions = {
+	on_daily_CRO = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					CRO_ai_nationalist_path = yes
+					has_war = yes
+				}
+				clr_country_flag = CRO_regional_war_recovery
+				set_country_flag = { flag = CRO_regional_war_recovery days = 120 value = 1 }
+			}
+		}
+	}
+}

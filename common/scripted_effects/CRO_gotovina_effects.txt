@@ -1,0 +1,65 @@
+CRO_begin_gotovina_case = {
+	clr_country_flag = CRO_gotovina_case_resolved
+	set_country_flag = CRO_gotovina_case_active
+	if = {
+		limit = {
+			has_character = CRO_ante_gotovina
+			CRO_ante_gotovina = { is_unit_leader = yes }
+		}
+		CRO_ante_gotovina = { remove_unit_leader_role = yes }
+	}
+}
+
+CRO_close_gotovina_case = {
+	clr_country_flag = CRO_gotovina_case_active
+	clr_country_flag = CRO_gotovina_return_campaign_in_progress
+	clr_country_flag = CRO_gotovina_defence_campaign_ready
+	clr_country_flag = CRO_gotovina_appeal_pending
+	set_country_flag = CRO_gotovina_case_resolved
+}
+
+CRO_finish_gotovina_return_campaign = {
+	if = {
+		limit = {
+			has_country_flag = CRO_gotovina_case_active
+			has_country_flag = CRO_gotovina_return_campaign_in_progress
+		}
+		clr_country_flag = CRO_gotovina_return_campaign_in_progress
+		set_country_flag = CRO_gotovina_defence_campaign_ready
+	}
+}
+
+CRO_finish_gotovina_appeal = {
+	if = {
+		limit = {
+			has_country_flag = CRO_gotovina_case_active
+			has_country_flag = CRO_gotovina_appeal_pending
+		}
+		CRO_close_gotovina_case = yes
+		CRO_restore_gotovina_command = yes
+		CRO_grant_gotovina_homecoming_spirit = yes
+		news_event = { id = CRO_political.13 }
+	}
+}
+
+CRO_grant_gotovina_homecoming_spirit = {
+	add_timed_idea = { idea = CRO_victorious_homecoming days = 365 }
+}
+
+CRO_restore_gotovina_command = {
+	if = {
+		limit = {
+			has_character = CRO_ante_gotovina
+			CRO_ante_gotovina = { is_unit_leader = no }
+		}
+		add_corps_commander_role = {
+			character = CRO_ante_gotovina
+			traits = { infantry_officer organizer commando infantry_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+}

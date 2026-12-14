@@ -1,0 +1,19 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_fighter_procurement_picture"
+		texturefile = "gfx/interface/decisions/croatia/fighter_procurement.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_naval_procurement_picture"
+		texturefile = "gfx/interface/decisions/croatia/naval_procurement.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_desctext_krsko"
+		texturefile = "gfx/interface/decisions/croatia/krsko_power_plant.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_krsko_event"
+		texturefile = "gfx/event_pictures/croatia/krsko_event.dds"
+	}
+}

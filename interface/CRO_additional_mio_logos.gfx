@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_mio_torpedo_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/torpedo_logo.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_mio_brodarski_logo"
+		texturefile = "gfx/interface/military_industrial_organization/CRO/brodarski_logo.dds"
+	}
+}

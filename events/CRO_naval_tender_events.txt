@@ -1,0 +1,260 @@
+add_namespace = CRO_naval_tender
+
+country_event = {
+	id = CRO_naval_tender.1
+	title = CRO_naval_tender.1.t
+	desc = CRO_naval_tender.1.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = ITA
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_minerva_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.1 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_minerva_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.2
+	title = CRO_naval_tender.2.t
+	desc = CRO_naval_tender.2.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = GER
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_braunschweig_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.2 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_braunschweig_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.3
+	title = CRO_naval_tender.3.t
+	desc = CRO_naval_tender.3.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = FRA
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_estienne_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.3 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_estienne_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.4
+	title = CRO_naval_tender.4.t
+	desc = CRO_naval_tender.4.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = ENG
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_bungtomo_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.4 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_bungtomo_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.5
+	title = CRO_naval_tender.5.t
+	desc = CRO_naval_tender.5.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = SWE
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_goteborg_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.5 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_goteborg_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.6
+	title = CRO_naval_tender.6.t
+	desc = CRO_naval_tender.6.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = FIN
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_hamina_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.6 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_hamina_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_naval_tender.7
+	title = CRO_naval_tender.7.t
+	desc = CRO_naval_tender.7.d
+	picture = GFX_corvette
+	is_triggered_only = yes
+	trigger = {
+		tag = TUR
+		NOT = { has_war_with = FROM }
+		FROM = {
+			has_completed_focus = CRO_the_next_adriatic_corvette
+			NOT = { has_country_flag = CRO_naval_contract_awarded }
+			NOT = { has_country_flag = CRO_kilic_offer }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.submit
+		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		log = "[GetDateText]: [This.GetName]: CRO_naval_tender.7 CRO_fighter_tender.submit executed"
+		if = {
+			limit = {
+				NOT = { has_war_with = FROM }
+				FROM = { NOT = { has_country_flag = CRO_naval_contract_awarded } }
+			}
+			FROM = { set_country_flag = CRO_kilic_offer }
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+		}
+	}
+	option = {
+		name = CRO_fighter_tender.decline
+		ai_chance = { base = 20 }
+	}
+}

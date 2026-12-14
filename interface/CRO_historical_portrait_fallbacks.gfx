@@ -1,0 +1,58 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_ivica_krizmanic"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_ivica_krizmanic_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_tonci_vidan"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_tonci_vidan_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_branko_svircic"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_branko_svircic_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_mile_tomas"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_mile_tomas_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_davor_valdec"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_davor_valdec_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_jerko_bosnjak"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_jerko_bosnjak_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_stjepan_korda"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CRO_historical_fallback_stjepan_korda_small"
+		texturefile = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+	}
+}

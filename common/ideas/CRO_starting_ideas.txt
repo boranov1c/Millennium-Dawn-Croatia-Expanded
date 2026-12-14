@@ -1,0 +1,47 @@
+ideas = {
+	country = {
+		CRO_death_of_tudman = {
+			picture = social_instability
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+
+		CRO_homeland_war_legacy = {
+			picture = CRO_spirit_homeland_war
+			allowed_civil_war = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.05
+				conscription = -0.005
+				training_time_factor = 0.10
+			}
+		}
+
+		CRO_long_way_home = {
+			picture = CRO_spirit_long_way_home
+			allowed_civil_war = { always = no }
+			modifier = {
+				custom_modifier_tooltip = CRO_long_way_home_productivity_tt
+			}
+		}
+
+		CRO_vatican_accords = {
+			picture = CRO_spirit_vatican_accords
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.05
+				bureaucracy_cost_multiplier_modifier = 0.05
+			}
+		}
+
+		CRO_hague_question = {
+			picture = CRO_spirit_hague_question
+			allowed_civil_war = { always = no }
+			modifier = {
+				trade_opinion_factor = -0.10
+				receiving_investment_cost_modifier = 0.15
+			}
+		}
+	}
+}

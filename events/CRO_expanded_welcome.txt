@@ -1,0 +1,14 @@
+add_namespace = CRO_expanded_welcome
+
+country_event = {
+	id = CRO_expanded_welcome.1
+	title = CRO_expanded_welcome.1.t
+	desc = CRO_expanded_welcome.1.d
+	picture = GFX_CRO_expanded_welcome
+	is_triggered_only = yes
+	trigger = { original_tag = CRO }
+
+	option = {
+		name = CRO_expanded_welcome.1.a
+	}
+}

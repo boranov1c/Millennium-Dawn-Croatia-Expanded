@@ -1,0 +1,26 @@
+CRO_gotovina_can_choose_response = {
+	custom_trigger_tooltip = {
+		tooltip = CRO_gotovina_case_open_tt
+		has_country_flag = CRO_gotovina_case_active
+	}
+	custom_trigger_tooltip = {
+		tooltip = CRO_gotovina_response_undecided_tt
+		NOT = { has_country_flag = CRO_gotovina_return_campaign_in_progress }
+		NOT = { has_country_flag = CRO_gotovina_defence_campaign_ready }
+	}
+}
+
+CRO_gotovina_appeal_ready = {
+	custom_trigger_tooltip = {
+		tooltip = CRO_gotovina_counsel_ready_tt
+		has_country_flag = CRO_gotovina_counsel_retained
+	}
+	custom_trigger_tooltip = {
+		tooltip = CRO_gotovina_artillery_ready_tt
+		has_country_flag = CRO_gotovina_artillery_reviewed
+	}
+	custom_trigger_tooltip = {
+		tooltip = CRO_gotovina_displacement_ready_tt
+		has_country_flag = CRO_gotovina_displacement_challenged
+	}
+}

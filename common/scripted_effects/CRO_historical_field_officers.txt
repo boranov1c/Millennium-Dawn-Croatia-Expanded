@@ -1,0 +1,270 @@
+CRO_apply_historical_field_officer_promotion = {
+	if = {
+		limit = { OWNER = { tag = CRO } }
+		if = {
+			limit = { FROM = { has_officer_name = CRO_milenko_filipovic } }
+			character = {
+				if = {
+					limit = {
+						OWNER = { has_character = CRO_milenko_filipovic }
+						NOT = { is_character = CRO_milenko_filipovic }
+					}
+					retire = yes
+				}
+				else = {
+					set_character_flag = CRO_milenko_filipovic_historical_field_officer
+					set_character_name = { name = CRO_milenko_filipovic }
+					set_portraits = {
+						army = {
+							large = "gfx/leaders/CRO/Milenko_Filipovic.dds"
+							small = "gfx/leaders/CRO/small/Milenko_Filipovic_small.dds"
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_vjeran_rozic } }
+			character = {
+				set_character_flag = CRO_vjeran_rozic_historical_field_officer
+				set_character_name = { name = CRO_vjeran_rozic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Vjeran_Rozic.dds"
+						small = "gfx/leaders/CRO/small/Vjeran_Rozic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_marko_leko } }
+			character = {
+				set_character_flag = CRO_marko_leko_historical_field_officer
+				set_character_name = { name = CRO_marko_leko }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Marko_Leko.dds"
+						small = "gfx/leaders/CRO/small/Marko_Leko_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_zvonimir_asanovic } }
+			character = {
+				set_character_flag = CRO_zvonimir_asanovic_historical_field_officer
+				set_character_name = { name = CRO_zvonimir_asanovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Zvonimir_Asanovic.dds"
+						small = "gfx/leaders/CRO/small/Zvonimir_Asanovic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = commando_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_ivan_kapular } }
+			character = {
+				set_character_flag = CRO_ivan_kapular_historical_field_officer
+				set_character_name = { name = CRO_ivan_kapular }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Ivan_Kapular.dds"
+						small = "gfx/leaders/CRO/small/Ivan_Kapular_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_branko_predragovic } }
+			character = {
+				set_character_flag = CRO_branko_predragovic_historical_field_officer
+				set_character_name = { name = CRO_branko_predragovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Branko_Predragovic.dds"
+						small = "gfx/leaders/CRO/small/Branko_Predragovic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+				add_unit_leader_trait = infantry_leader
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_miodrag_hecimovic } }
+			character = {
+				set_character_flag = CRO_miodrag_hecimovic_historical_field_officer
+				set_character_name = { name = CRO_miodrag_hecimovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Miodrag_Hecimovic.dds"
+						small = "gfx/leaders/CRO/small/Miodrag_Hecimovic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_ivan_matokovic } }
+			character = {
+				set_character_flag = CRO_ivan_matokovic_historical_field_officer
+				set_character_name = { name = CRO_ivan_matokovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/fallback_portraits/army.dds"
+						small = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_denis_dekovic } }
+			character = {
+				set_character_flag = CRO_denis_dekovic_historical_field_officer
+				set_character_name = { name = CRO_denis_dekovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Denis_Dekovic.dds"
+						small = "gfx/leaders/CRO/small/Denis_Dekovic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_jozo_marinovic } }
+			character = {
+				set_character_flag = CRO_jozo_marinovic_historical_field_officer
+				set_character_name = { name = CRO_jozo_marinovic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/fallback_portraits/army.dds"
+						small = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_stanislav_linic } }
+			character = {
+				set_character_flag = CRO_stanislav_linic_historical_field_officer
+				set_character_name = { name = CRO_stanislav_linic }
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/Stanislav_Linic.dds"
+						small = "gfx/leaders/CRO/small/Stanislav_Linic_small.dds"
+					}
+				}
+				remove_unit_leader_trait = armor_officer
+				remove_unit_leader_trait = armoured_cavalry_officer
+				remove_unit_leader_trait = engineer_officer
+				remove_unit_leader_trait = infantry_officer
+				remove_unit_leader_trait = marine_officer
+				remove_unit_leader_trait = commando_officer
+				remove_unit_leader_trait = air_cavalry_officer
+				remove_unit_leader_trait = artillery_officer
+				remove_unit_leader_trait = guerrilla_officer
+				add_unit_leader_trait = infantry_officer
+				add_unit_leader_trait = organizer
+			}
+		}
+		if = {
+			limit = { FROM = { has_officer_name = CRO_ivica_krizmanic } }
+			character = {
+				set_portraits = {
+					army = {
+						large = "gfx/leaders/CRO/fallback_portraits/army.dds"
+						small = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+					}
+				}
+			}
+		}
+	}
+}

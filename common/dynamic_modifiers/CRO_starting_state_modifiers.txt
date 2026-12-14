@@ -1,0 +1,8 @@
+CRO_displaced_families_state = {
+	icon = GFX_idea_CRO_spirit_long_way_home
+	enable = {
+		is_owned_by = CRO
+		CRO = { has_idea = CRO_long_way_home }
+	}
+	state_productivity_growth_modifier = -0.25
+}

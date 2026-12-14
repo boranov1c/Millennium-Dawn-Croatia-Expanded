@@ -1,0 +1,13 @@
+CRO_piran_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	allowed = { original_tag = CRO }
+	visible = {
+		OR = {
+			has_country_flag = CRO_piran_talks_started
+			has_completed_focus = CRO_resolve_the_piran_dispute
+			has_completed_focus = CRO_keep_the_adriatic_peace
+		}
+		NOT = { has_country_flag = CRO_piran_agreement_reached }
+		CRO_piran_negotiations_pending = no
+	}
+}

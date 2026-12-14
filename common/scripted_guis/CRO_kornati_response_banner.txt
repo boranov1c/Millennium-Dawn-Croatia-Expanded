@@ -1,0 +1,7 @@
+scripted_gui = {
+	CRO_kornati_response_banner = {
+		context_type = decision_category
+		window_name = "CRO_kornati_response_banner_window"
+		ai_enabled = { always = no }
+	}
+}

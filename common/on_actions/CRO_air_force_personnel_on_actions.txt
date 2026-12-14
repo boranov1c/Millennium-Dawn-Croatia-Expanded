@@ -1,0 +1,15 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = CRO }
+				CRO = {
+					CRO_recruit_historical_air_personnel = yes
+				}
+			}
+		}
+	}
+	on_daily_CRO = {
+		effect = { CRO_recruit_historical_air_personnel = yes }
+	}
+}

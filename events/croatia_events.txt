@@ -1,0 +1,365 @@
+add_namespace = CRO_political
+
+# Gotovina Indicted, Goes Into Hiding
+country_event = {
+	id = CRO_political.1
+	title = CRO_political.1.t
+	desc = {
+		trigger = { CRO_hague_stance_locked = no }
+		text = CRO_political.1.d
+	}
+	desc = {
+		trigger = { CRO_hague_stance_locked = yes CRO_hague_is_cooperating = yes }
+		text = CRO_political.1.d_locked_cooperation
+	}
+	desc = {
+		trigger = { CRO_hague_stance_locked = yes CRO_hague_is_refusing = yes }
+		text = CRO_political.1.d_locked_refusal
+	}
+	picture = GFX_CRO_Hague_Indictment
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = CRO
+		date > 2001.7.25
+		date < 2001.7.27
+		has_war = no
+		is_subject = no
+		NOT = { has_country_flag = CRO_hague_indictment_reported }
+		OR = {
+			has_idea = CRO_hague_question
+			CRO_hague_stance_locked = yes
+		}
+	}
+	immediate = { set_country_flag = CRO_hague_indictment_reported }
+
+	option = {
+		name = CRO_political.1.a
+		trigger = { CRO_hague_stance_locked = no }
+		log = "[GetDateText]: [This.GetName]: CRO_political.1.a executed"
+		remove_ideas = CRO_hague_question
+		add_political_power = -50
+		add_stability = -0.03
+		hidden_effect = {
+			set_country_flag = CRO_icty_cooperation
+			clr_country_flag = CRO_icty_refusal
+		}
+		ai_chance = {
+			base = 80
+			modifier = { factor = 0 CRO_ai_defers_western_accession = yes }
+			modifier = {
+				factor = 2
+				is_historical_focus_on = yes
+			}
+		}
+	}
+
+	option = {
+		name = CRO_political.1.b
+		trigger = { CRO_hague_stance_locked = no }
+		log = "[GetDateText]: [This.GetName]: CRO_political.1.b executed"
+		remove_ideas = CRO_hague_question
+		custom_effect_tooltip = CRO_hague_refusal_blocks_eu_tt
+		set_temp_variable = { modify_europeanism = -0.05 }
+		europeanism_change = yes
+		hidden_effect = {
+			set_country_flag = CRO_icty_refusal
+			clr_country_flag = CRO_icty_cooperation
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+				CRO_ai_defers_western_accession = no
+			}
+		}
+	}
+
+	option = {
+		name = CRO_political.1.stance_locked
+		trigger = { CRO_hague_stance_locked = yes }
+		ai_chance = { base = 100 }
+	}
+}
+
+country_event = {
+	id = CRO_political.2
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = CRO
+		OR = {
+			date > 2005.12.7
+			has_country_flag = CRO_gotovina_arrested
+		}
+		NOT = {
+			OR = {
+				has_country_flag = CRO_gotovina_case_active
+				has_country_flag = CRO_gotovina_case_resolved
+			}
+		}
+	}
+	immediate = {
+		CRO_begin_gotovina_case = yes
+		news_event = { id = CRO_political.11 }
+	}
+}
+
+news_event = {
+	id = CRO_political.11
+	title = CRO_political.11.t
+	desc = CRO_political.11.d
+	picture = GFX_CRO_gotovina_tenerife_arrest
+	is_triggered_only = yes
+	major = no
+	trigger = { original_tag = CRO }
+
+	option = { name = CRO_political.11.a }
+}
+
+country_event = {
+	id = CRO_political.12
+	title = CRO_political.12.t
+	desc = CRO_political.12.d
+	picture = GFX_CRO_gotovina_transfer_flight
+	is_triggered_only = yes
+
+	option = { name = CRO_political.12.a }
+}
+
+news_event = {
+	id = CRO_political.13
+	title = CRO_political.13.t
+	desc = CRO_political.13.d
+	picture = GFX_CRO_gotovina_homecoming
+	is_triggered_only = yes
+	major = no
+	trigger = { original_tag = CRO }
+
+	option = { name = CRO_political.13.a }
+}
+
+# Disabled legacy IDs still called by the Millennium Dawn yearly scheduler.
+country_event = {
+	id = CRO_political.3
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+}
+
+country_event = {
+	id = CRO_political.4
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+}
+
+# NATO accession ratification
+country_event = {
+	id = CRO_political.5
+	title = CRO_political.5.t_ratification
+	desc = CRO_political.5.d_ratification
+	picture = GFX_event_CRO_nato
+	is_triggered_only = yes
+
+	trigger = {
+		CRO_ai_defers_western_accession = no
+		original_tag = CRO
+		has_country_flag = NATO_Accession_Voting
+		NOT = { has_idea = NATO_member }
+		NOT = { has_country_flag = CRO_nato_ratification_reported }
+		has_war = no
+		is_subject = no
+	}
+
+	immediate = { set_country_flag = CRO_nato_ratification_reported }
+
+	option = {
+		name = CRO_political.5.a
+		log = "[GetDateText]: [This.GetName]: CRO_political.5.a executed"
+		add_opinion_modifier = { target = USA modifier = military_cooperation }
+		reverse_add_opinion_modifier = { target = USA modifier = military_cooperation }
+		ai_chance = { base = 30 }
+	}
+}
+
+# INA–MOL contract review
+country_event = {
+	id = CRO_political.6
+	title = CRO_political.6.t
+	desc = CRO_political.6.d_investigation
+	picture = GFX_CRO_INA_MOL
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = CRO
+		has_war = no
+		NOT = { has_country_flag = CRO_ina_mol_affair_reported }
+	}
+	immediate = { set_country_flag = CRO_ina_mol_affair_reported }
+
+	option = {
+		name = CRO_political.6.a
+		log = "[GetDateText]: [This.GetName]: CRO_political.6.a executed"
+		decrease_corruption = yes
+		add_political_power = -75
+		add_stability = 0.03
+		set_temp_variable = { party_index = 1 }
+		set_temp_variable = { party_popularity_increase = party_pop_array^1 }
+		clamp_temp_variable = { var = party_popularity_increase min = 0 max = 0.04 }
+		multiply_temp_variable = { party_popularity_increase = -1 }
+		change_relative_party_popularity = yes
+		ai_chance = {
+			base = 80
+			modifier = {
+				factor = 2
+				is_historical_focus_on = yes
+			}
+		}
+	}
+
+	option = {
+		name = CRO_political.6.b
+		log = "[GetDateText]: [This.GetName]: CRO_political.6.b executed"
+		add_stability = -0.04
+		set_temp_variable = { modify_europeanism = -0.10 }
+		europeanism_change = yes
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = CRO_political.14
+	title = CRO_slavonija_flood.t
+	desc = CRO_slavonija_flood.d
+	picture = GFX_CRO_Sava_Floods
+	is_triggered_only = yes
+	trigger = {
+		original_tag = CRO
+		1251 = { is_owned_by = ROOT }
+		NOT = { has_country_flag = CRO_slavonija_flood_reported }
+	}
+	immediate = { set_country_flag = CRO_slavonija_flood_reported }
+
+	option = {
+		name = CRO_slavonija_flood.a
+		log = "[GetDateText]: [This.GetName]: CRO_political.14 CRO_slavonija_flood.a executed"
+		if = {
+			limit = { 1251 = { is_owned_by = ROOT } }
+			set_temp_variable = { treasury_change = -0.65 }
+			modify_treasury_effect = yes
+			add_stability = 0.01
+			1251 = {
+				add_dynamic_modifier = { modifier = CRO_slavonija_flood_recovery days = 90 }
+			}
+		}
+		ai_chance = {
+			base = 80
+			modifier = {
+				factor = 0
+				check_variable = { treasury < 0.65 }
+			}
+		}
+	}
+
+	option = {
+		name = CRO_slavonija_flood.b
+		log = "[GetDateText]: [This.GetName]: CRO_political.14 CRO_slavonija_flood.b executed"
+		if = {
+			limit = { 1251 = { is_owned_by = ROOT } }
+			add_stability = -0.02
+			1251 = {
+				add_dynamic_modifier = { modifier = CRO_slavonija_flood_recovery days = 240 }
+			}
+		}
+		ai_chance = { base = 20 }
+	}
+}
+
+country_event = {
+	id = CRO_political.7
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+}
+
+country_event = {
+	id = CRO_political.8
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+}
+
+country_event = {
+	id = CRO_political.9
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+}
+
+# Herzeg-Bosnia declares independence (fired on HZG release)
+country_event = {
+	id = CRO_political.10
+	title = CRO_political.10.t
+	desc = CRO_political.10.d
+	picture = GFX_politics_protest
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = CRO
+		country_exists = HZG
+	}
+
+	option = {
+		name = CRO_political.10.a
+		log = "[GetDateText]: [This.GetName]: CRO_political.10.a executed"
+		add_opinion_modifier = { target = HZG modifier = declaration_of_friendship }
+		reverse_add_opinion_modifier = { target = HZG modifier = declaration_of_friendship }
+		add_threat = 3
+		ai_chance = {
+			base = 40
+			modifier = {
+				factor = 3
+				has_government = nationalist
+			}
+			modifier = {
+				factor = 0
+				has_government = democratic
+			}
+		}
+	}
+
+	option = {
+		name = CRO_political.10.b
+		log = "[GetDateText]: [This.GetName]: CRO_political.10.b executed"
+		add_opinion_modifier = { target = HZG modifier = ideological_alliance }
+		add_threat = 1
+		ai_chance = { base = 30 }
+	}
+
+	option = {
+		name = CRO_political.10.c
+		log = "[GetDateText]: [This.GetName]: CRO_political.10.c executed"
+		add_stability = 0.02
+		add_political_power = 25
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				has_government = democratic
+			}
+			modifier = {
+				factor = 0
+				has_government = nationalist
+			}
+		}
+	}
+}

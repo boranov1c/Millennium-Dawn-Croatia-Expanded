@@ -1,0 +1,20 @@
+add_namespace = CRO_january_2000
+
+country_event = {
+	id = CRO_january_2000.1
+	title = CRO_january_2000.1.t
+	desc = CRO_january_2000.1.d
+	picture = GFX_election_day
+	is_triggered_only = yes
+	option = { name = CRO_january_2000.1.a }
+}
+
+country_event = {
+	id = CRO_january_2000.3
+	title = CRO_january_2000.3.t
+	desc = CRO_january_2000.3.d
+	picture = GFX_election_day
+	is_triggered_only = yes
+	option = { name = CRO_january_2000.acknowledge }
+}
+

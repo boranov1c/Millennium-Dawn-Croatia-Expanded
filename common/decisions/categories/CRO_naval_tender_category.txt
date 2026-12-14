@@ -1,0 +1,9 @@
+CRO_naval_tender_category = {
+	icon = GFX_decision_generic_naval
+	picture = GFX_CRO_naval_procurement_picture
+	allowed = { original_tag = CRO }
+	visible = {
+		has_completed_focus = CRO_the_next_adriatic_corvette
+		NOT = { has_country_flag = CRO_naval_contract_awarded }
+	}
+}

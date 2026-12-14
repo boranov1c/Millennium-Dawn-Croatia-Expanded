@@ -1,0 +1,8 @@
+CRO_ai_campaign_category = {
+	allowed = { original_tag = CRO }
+	visible = {
+		CRO_independent_ai_context = yes
+		has_completed_focus = CRO_the_parliamentary_crisis
+	}
+	priority = 10000
+}

@@ -1,0 +1,43 @@
+opinion_modifiers = {
+	CRO_zagreb_trade_accord_opinion = {
+		trade = yes
+		value = 40
+		days = 1825
+	}
+	CRO_moscow_partnership_opinion = {
+		value = 35
+		days = 1095
+	}
+	CRO_border_protocol_opinion = {
+		value = 25
+		decay = 1
+	}
+	CRO_belgrade_detente = {
+		value = 25
+		days = 730
+	}
+	CRO_piran_border_agreement_opinion = {
+		value = 25
+		decay = 1
+	}
+	CRO_piran_dispute_tensions = {
+		value = -30
+		days = 365
+	}
+	CRO_yugoslav_cultural_exchanges = {
+		value = 20
+		days = 1095
+	}
+	CRO_federal_guarantees = {
+		value = 20
+		days = 1095
+	}
+	CRO_zagreb_development_agreement = {
+		value = 35
+		days = 720
+	}
+	CRO_federal_distrust = {
+		value = -15
+		decay = 0.1
+	}
+}

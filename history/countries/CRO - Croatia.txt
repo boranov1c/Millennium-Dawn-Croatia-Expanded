@@ -1,0 +1,2680 @@
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_ante_urlic
+		}
+	}
+	recruit_character = CRO_ante_urlic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_antonija_didovic
+		}
+	}
+	recruit_character = CRO_antonija_didovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_boris_grenko
+		}
+	}
+	recruit_character = CRO_boris_grenko
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_boris_seric
+		}
+	}
+	recruit_character = CRO_boris_seric
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_bozen_luksic
+		}
+	}
+	recruit_character = CRO_bozen_luksic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_danijel_borovic
+		}
+	}
+	recruit_character = CRO_danijel_borovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_darko_grdic
+		}
+	}
+	recruit_character = CRO_darko_grdic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_dragan_peric
+		}
+	}
+	recruit_character = CRO_dragan_peric
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_drazen_scuri
+		}
+	}
+	recruit_character = CRO_drazen_scuri
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_grgo_kero
+		}
+	}
+	recruit_character = CRO_grgo_kero
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_hidajet_cobo
+		}
+	}
+	recruit_character = CRO_hidajet_cobo
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_ivica_pavic
+		}
+	}
+	recruit_character = CRO_ivica_pavic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_ivica_tolic
+		}
+	}
+	recruit_character = CRO_ivica_tolic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_ivo_musulin
+		}
+	}
+	recruit_character = CRO_ivo_musulin
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_ivo_raffanelli
+		}
+	}
+	recruit_character = CRO_ivo_raffanelli
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_jaksa_miskovic
+		}
+	}
+	recruit_character = CRO_jaksa_miskovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_josip_stimac
+		}
+	}
+	recruit_character = CRO_josip_stimac
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_josip_stojkovic
+		}
+	}
+	recruit_character = CRO_josip_stojkovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_josip_zvirotic
+		}
+	}
+	recruit_character = CRO_josip_zvirotic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_karol_lucan
+		}
+	}
+	recruit_character = CRO_karol_lucan
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_marin_puh
+		}
+	}
+	recruit_character = CRO_marin_puh
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_mate_raos
+		}
+	}
+	recruit_character = CRO_mate_raos
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_mato_mikic
+		}
+	}
+	recruit_character = CRO_mato_mikic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_michael_krizanec
+		}
+	}
+	recruit_character = CRO_michael_krizanec
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_milan_blazevic
+		}
+	}
+	recruit_character = CRO_milan_blazevic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_milivoj_petkovic
+		}
+	}
+	recruit_character = CRO_milivoj_petkovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_miroslav_kovac
+		}
+	}
+	recruit_character = CRO_miroslav_kovac
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_neven_males
+		}
+	}
+	recruit_character = CRO_neven_males
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_neven_pejkovic
+		}
+	}
+	recruit_character = CRO_neven_pejkovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_pave_amulic
+		}
+	}
+	recruit_character = CRO_pave_amulic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_perica_turalija
+		}
+	}
+	recruit_character = CRO_perica_turalija
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_predgrag_stipanovic
+		}
+	}
+	recruit_character = CRO_predgrag_stipanovic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_robert_hranj
+		}
+	}
+	recruit_character = CRO_robert_hranj
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_stipe_mornar
+		}
+	}
+	recruit_character = CRO_stipe_mornar
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_stipe_skelin
+		}
+	}
+	recruit_character = CRO_stipe_skelin
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_stjepan_giljevic
+		}
+	}
+	recruit_character = CRO_stjepan_giljevic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_viktor_koprivnjak
+		}
+	}
+	recruit_character = CRO_viktor_koprivnjak
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_vjekoslav_perisa
+		}
+	}
+	recruit_character = CRO_vjekoslav_perisa
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_vlade_zoko
+		}
+	}
+	recruit_character = CRO_vlade_zoko
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_vlado_bagaric
+		}
+	}
+	recruit_character = CRO_vlado_bagaric
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_zdravko_kardum
+		}
+	}
+	recruit_character = CRO_zdravko_kardum
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_zeljko_jakus
+		}
+	}
+	recruit_character = CRO_zeljko_jakus
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_zeljko_ninic
+		}
+	}
+	recruit_character = CRO_zeljko_ninic
+}
+if = {
+	limit = {
+		NOT = {
+			has_character = CRO_zoran_medvidovic
+		}
+	}
+	recruit_character = CRO_zoran_medvidovic
+}
+
+capital = 126
+2000.1.1 = {
+	set_war_support = 0.35
+	set_grand_doctrine = combined_arms
+	if = {
+		limit = { has_dlc = "La Resistance" }
+		create_intelligence_agency = {
+			name = "Hrvatska Izvještajna Služba (HIS)"
+			icon = GFX_intelligence_agency_logo_cro
+		}
+		set_country_flag = MD_skip_treasury_cost
+		upgrade_intelligence_agency = upgrade_passive_defense
+		upgrade_intelligence_agency = upgrade_army_department
+		clr_country_flag = MD_skip_treasury_cost
+	}
+
+	set_cosmetic_tag = CRO
+	set_country_flag = dynamic_flag
+	set_country_flag = dynamic_rebel_flag
+	set_country_flag = is_getting_cdf_subsidies
+	add_to_array = { global.uncdf_recipients = THIS }
+	add_dynamic_modifier = { modifier = un_aid_subsidies_modifier }
+	add_dynamic_modifier = { modifier = CRO_gredelj_rail_industry }
+
+	complete_special_project = sp:sp_helicopter_project
+	complete_special_project = sp:sp_naval_vessel_project
+
+	set_technology = {
+		railway_system_01 = 1
+		railway_system_02 = 1
+		infantry_mass_assault = 1
+		early_guerilla_warfare = 1
+		night_vision_1 = 1
+		night_vision_2 = 1
+		infantry_weapons_1 = 1
+		infantry_weapons_2 = 1
+		infantry_weapons_3 = 1
+		infantry_weapons_4 = 1
+		support_weapons = 1
+		squad_automatic_weapon = 1
+		support_weapons2 = 1
+		special_forces_tech_1 = 1
+		util_vehicle_1 = 1
+		util_vehicle_2 = 1
+		util_vehicle_3 = 1
+		combat_eng_equipment = 1
+		cnc_equipment_1 = 1
+		cnc_equipment_2 = 1
+		Anti_tank_1 = 1
+		Anti_tank_2 = 1
+		AT_upgrade_1 = 1
+		body_armor_1 = 1
+		basic_computing = 1
+		integrated_circuit = 1
+		computing_1 = 1
+		microprocessors = 1
+		computing_2 = 1
+		computing_3 = 1
+		radar = 1
+		internet_1 = 1
+		internet_2 = 1
+		gprs = 1
+		fuel_silos = 1
+		genetics_1 = 1
+		fuel_refining = 1
+		fuel_refining2 = 1
+		energy_efficiency = 1
+		energy_efficiency2 = 1
+		early_renewables = 1
+		renewables = 1
+		electrification_1 = 1
+		construction1 = 1
+		stronghold_building_1 = 1
+		land_fort_building_1 = 1
+		construction2 = 1
+		excavation1 = 1
+		excavation2 = 1
+		corvette_hull_1 = 1
+		corvette_hull_2 = 1
+		frigate_hull_1 = 1
+		frigate_hull_2 = 1
+		attack_submarine_hull_1 = 1
+		attack_submarine_hull_2 = 1
+		tech_submarine_engineering_1 = 1
+		tech_naval_systems_engineering = 1
+		tech_power_systems_1 = 1
+		tech_diesel_power_systems_1 = 1
+		tech_combat_support_systems = 1
+		tech_fire_control_1 = 1
+		tech_combat_radar_1 = 1
+		tech_combat_sonar_1 = 1
+		tech_early_naval_weapon_systems = 1
+		tech_naval_weapon_systems = 1
+		tech_light_guns_1 = 1
+		tech_point_defense_chain_gun = 1
+		tech_point_defense_system_1 = 1
+		tech_point_defense_system_2 = 1
+		tech_turret_missiles_surface_1 = 1
+		tech_vls_surface_1 = 1
+		tech_torpedoes_1 = 1
+		tech_landing_craft_1 = 1
+		tandem_charge_warheads = 1
+		camouflage_1 = 1
+		tech_submarine_engineering_2 = 1
+		microchip_production_1 = 1
+		nanofibers_1 = 1
+		printing_1 = 1
+		nanofibers_2 = 1
+		printing_2 = 1
+		fuel_efficiency = 1
+		cnc_equipment_3 = 1
+		land_drone_equipment_type = 1
+		special_forces_tech_2 = 1
+		destroyer_hull_1 = 1
+		patrol_boat_hull_1_tech = 1
+		tech_turret_missiles_aa_1 = 1
+		tech_vls_aa_1 = 1
+	}
+
+	create_equipment_variant = {
+		allow_without_tech = yes
+		name = "Torpedo TK 130 T7"
+		type = util_vehicle_4
+		icon = "gfx/interface/technologies/CRO/LAND/Torpedo_TK130_T7.dds"
+		design_team = mio:CRO_torpedo_utility_vehicle_manufacturer
+		mark_older_equipment_obsolete = yes
+	}
+	set_technology = { util_vehicle_4 = 1 }
+
+	create_equipment_variant = {
+		allow_without_tech = yes
+		name = "HŽ 1141"
+		type = train_equipment_1
+		icon = "gfx/interface/technologies/CRO/TRAIN/HZ_1141.dds"
+		design_team = mio:CRO_koncar_locomotive_manufacturer
+		mark_older_equipment_obsolete = yes
+	}
+	set_technology = { railway_system_03 = 1 }
+
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		set_technology = {
+			air_defense = 1
+		}
+	}
+
+	if = {
+		limit = { NOT = { has_dlc = "La Resistance" } }
+		set_technology = {
+			decryption_1 = 1
+			encryption_1 = 1
+		}
+	}
+
+	USA = {
+		create_equipment_variant = {
+			name = "M101"
+			type = artillery_1
+			upgrades = {
+				L_arty_fire_control = 1
+				L_arty_reliability = 1
+			}
+			obsolete = yes
+			icon = "gfx/interface/technologies/USA/LAND/M101.dds"
+		}
+		create_equipment_variant = {
+			name = "M114"
+			type = artillery_1
+			upgrades = {
+				L_arty_fire_control = 3
+				L_arty_warhead = 3
+				L_arty_reliability = 3
+			}
+			obsolete = yes
+			icon = "gfx/interface/technologies/USA/LAND/M114.dds"
+		}
+	}
+
+	complete_special_project = sp:sp_armoured_vehicle_project
+	if = {
+		limit = { has_dlc = "No Step Back" }
+
+		SER = {
+			create_equipment_variant = {
+				type = Heavy_Anti_tank_1
+				name = "BOV M83 POLO"
+				allow_without_tech = yes
+			}
+			create_equipment_variant = {
+				name = "BOV-VP"
+				type = medium_tank_amphibious_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = afv_machine_gun_2
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = machine_gun_ammo_1
+					turret_type_slot = tank_base_tank_turret
+					suspension_type_slot = tank_wheeled_suspension_light
+					armor_type_slot = tank_steel_armor_gen2
+					engine_type_slot = tank_diesel_engine_gen2
+					special_type_slot_1 = afv_troop_capacity
+					special_type_slot_4 = tank_battlestation_2
+				}
+				upgrades = {
+					tank_nsb_armor_upgrade = 1
+				}
+				obsolete = yes
+				icon = "gfx/interface/technologies/SER/LAND/APC1.dds"
+			}
+			create_equipment_variant = {
+				name = "M-87 Orkan"
+				type = medium_tank_rocket_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = art_med_rocket_gen2
+					turret_type_slot = tank_no_turret
+					reload_type_slot = eight_missile_pack
+					ammunition_load_slot = artillery_heavy_ammo_2
+					suspension_type_slot = tank_wheeled_suspension_medium
+					armor_type_slot = empty
+					engine_type_slot = tank_diesel_engine_gen2
+					special_type_slot_4 = tank_battlestation_1
+				}
+				icon = "gfx/interface/technologies/SOV/LAND/9A52.dds"
+			}
+		}
+
+		SOV = {
+			create_equipment_variant = {
+				name = "AT-7 Metis"
+				type = Anti_tank_2
+				upgrades = {
+					L_AT_fire_control = 1
+				}
+				obsolete = yes
+			}
+		}
+
+
+		set_oob = "CRO_2000_nsb"
+
+		set_technology = {
+			mbt_tech_ops = 1
+			mbt_tech = 1
+			tank_ammo_1 = 1
+			defensive_systems = 1
+			nsb_gun_technology_1 = 1
+			nsb_artillery_ammo_1 = 1
+			nsb_special_ammo_1 = 1
+			nsb_special_ammo_2 = 1
+			nsb_special_ammo_3 = 1
+			nsb_AA_autocannon_1 = 1
+			nsb_SHORAD_missile_1 = 1
+			mbt_tech_1 = 1
+			mbt_tech_2 = 1
+			tank_ammo_2 = 1
+			nsb_gun_technology_2 = 1
+			nsb_artillery_ammo_2 = 1
+			nsb_artillery_ammo_3 = 1
+			tank_components_tech = 1
+			tank_components_tech_2 = 1
+			small_medium_gun_tech = 1
+			medium_gun_tech = 1
+			armor_tech = 1
+			armor_tech_2 = 1
+			era_tech = 1
+			diesel_engine_tech = 1
+			diesel_engine_tech_2 = 1
+			diesel_engine_tech_3 = 1
+			small_autocannon_tech = 1
+			nsb_artillery_1 = 1
+			nsb_artillery_2 = 1
+			nsb_arty_upgrade_1 = 1
+			nsb_Anti_Air_0 = 1
+			nsb_Anti_Air_1 = 1
+			helo_ops_tech = 1
+			nsb_attack_helicopter_tech_1 = 1
+			nsb_engine_tech_1 = 1
+			nsb_engine_tech_2 = 1
+			nsb_atgm_tech_1 = 1
+			nsb_atgm_tech_2 = 1
+			nsb_multiple_atgm_tech_1 = 1
+			nsb_heavy_atgm_tech_1 = 1
+			nsb_rocket_pods_tech_1 = 1
+			nsb_rocket_pods_tech_2 = 1
+			nsb_light_nose_gun_tech_1 = 1
+			nsb_defense_tech_1 = 1
+			nsb_transport_helicopter_1 = 1
+			nsb_transport_helicopter_2 = 1
+			nsb_AA_upgrade_1 = 1
+			diesel_engine_tech_4 = 1
+			medium_gun_tech_2 = 1
+			nsb_barrel_conversions = 1
+		}
+
+		create_equipment_variant = {
+			name = "Generic MLRS Hull"
+			type = medium_tank_rocket_chassis_0
+			icon = "gfx/interface/technologies/SOV/LAND/9P138.dds"
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_rocket_gen1
+				reload_type_slot = eight_missile_pack
+				ammunition_load_slot = artillery_light_ammo_1
+				turret_type_slot = tank_no_turret
+				suspension_type_slot = tank_wheeled_suspension_medium
+				engine_type_slot = afv_gasoline_engine_gen1
+				special_type_slot_4 = tank_battlestation_1
+			}
+		}
+		create_equipment_variant = {
+			name = "LOV RAK 24/128"
+			type = medium_tank_rocket_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_rocket_gen1
+				turret_type_slot = tank_no_turret
+				reload_type_slot = sixteen_missile_pack
+				ammunition_load_slot = artillery_light_ammo_1
+				suspension_type_slot = tank_wheeled_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_4 = tank_battlestation_1
+			}
+			icon = "gfx/interface/technologies/CRO/LAND/LOV_RAK_24_128.dds"
+			design_team = mio:CRO_torpedo_utility_vehicle_manufacturer
+			obsolete = yes
+			mark_older_equipment_obsolete = yes
+		}
+
+		SER = {
+			create_equipment_variant = {
+				name = "BVP M-80A"
+				type = medium_tank_flame_chassis_0
+				parent_version = 0
+				modules = {
+					main_armament_slot = small_autocannon
+					secondary_armament_slot = afv_coax_machine_gun_2
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = mixed_autocannon_ammo_2
+					turret_type_slot = tank_base_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension_light
+					armor_type_slot = tank_steel_armor_gen1
+					engine_type_slot = tank_diesel_engine_gen1
+					special_type_slot_4 = tank_battlestation_1
+					special_type_slot_1 = afv_troop_capacity
+					special_type_slot_2 = afv_atgm_gen1
+				}
+				upgrades = {
+					tank_nsb_armor_upgrade = 1
+				}
+				icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+				design_team = mio:SER_yugoimport_spdr_tank_manufacturer
+			}
+		}
+
+		SER = {
+			create_equipment_variant = {
+				name = "OT M-60P"
+				type = medium_tank_amphibious_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = afv_machine_gun
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = machine_gun_ammo_1
+					turret_type_slot = tank_no_turret
+					suspension_type_slot = tank_torsion_bar_suspension_light
+					armor_type_slot = tank_steel_armor_gen1
+					engine_type_slot = tank_diesel_engine_gen1
+					special_type_slot_1 = afv_troop_capacity
+					special_type_slot_4 = tank_battlestation_1
+				}
+				upgrades = {
+					tank_nsb_armor_upgrade = 2
+				}
+				icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+			}
+		}
+
+		SER = {
+			create_equipment_variant = {
+				name = "BOV-3 20/3"
+				type = medium_tank_aa_chassis_0
+				parent_version = 0
+				modules = {
+					main_armament_slot = spaa_autocannon_1
+					secondary_armament_slot = empty
+					reload_type_slot = automatic_loading
+					turret_type_slot = tank_base_tank_turret
+					ammunition_load_slot = mixed_autocannon_ammo_1
+					suspension_type_slot = tank_wheeled_suspension_light
+					armor_type_slot = tank_steel_armor_gen1
+					engine_type_slot = tank_diesel_engine_gen1
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty
+					special_type_slot_3 = empty
+					special_type_slot_4 = spaa_optical_guidance_gen1
+				}
+				icon = "gfx/interface/technologies/SER/LAND/SPA1.dds"
+			}
+		}
+
+		CRO = {
+			create_equipment_variant = {
+				name = "Generic 1st Generation Light Tank Hull"
+				type = medium_tank_destroyer_chassis_0
+				parent_version = 0
+				modules = {
+					main_armament_slot = afv_machine_gun
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = machine_gun_ammo_1
+					turret_type_slot = tank_no_turret
+					suspension_type_slot = tank_torsion_bar_suspension_light
+					armor_type_slot = tank_steel_armor_gen1
+					engine_type_slot = afv_gasoline_engine_gen1
+					special_type_slot_4 = tank_battlestation_1
+				}
+				obsolete = yes
+			}
+			create_equipment_variant = {
+				name = "Generic 2nd/3rd Generation Light Tank Hull"
+				type = medium_tank_destroyer_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = afv_machine_gun
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = machine_gun_ammo_1
+					turret_type_slot = tank_no_turret
+					suspension_type_slot = tank_torsion_bar_suspension_light
+					armor_type_slot = tank_steel_armor_gen1
+					engine_type_slot = afv_gasoline_engine_gen1
+					special_type_slot_4 = tank_battlestation_1
+				}
+				obsolete = yes
+			}
+			create_equipment_variant = {
+				name = "POV M-95 Cobra"
+				type = medium_tank_destroyer_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = afv_machine_gun_2
+					secondary_armament_slot = empty
+					reload_type_slot = automatic_loading
+					ammunition_load_slot = machine_gun_ammo_1
+					turret_type_slot = tank_base_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension_medium
+					armor_type_slot = tank_steel_armor_gen2
+					engine_type_slot = tank_diesel_engine_gen2
+					special_type_slot_1 = afv_atgm_gen1
+					special_type_slot_2 = empty
+					special_type_slot_3 = empty
+					special_type_slot_4 = tank_battlestation_2
+				}
+				icon = "gfx/interface/technologies/CRO/LAND/POV_M95_Cobra.dds"
+				model = "SOV_T72A_entity"
+				design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+				obsolete = yes
+				mark_older_equipment_obsolete = yes
+			}
+		}
+
+		CRO = {
+			create_equipment_variant = {
+				name = "M-92 Vulkan"
+				type = medium_tank_rocket_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = art_med_rocket_gen2
+					turret_type_slot = tank_no_turret
+					reload_type_slot = thirty_two_missile_pack
+					ammunition_load_slot = artillery_light_ammo_1
+					suspension_type_slot = tank_wheeled_suspension_medium
+					armor_type_slot = empty
+					engine_type_slot = tank_diesel_engine_gen2
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty
+					special_type_slot_3 = empty
+					special_type_slot_4 = tank_battlestation_1
+				}
+				icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+			}
+		}
+
+		CRO = {
+			create_equipment_variant = {
+				name = "M-96 Tajfun"
+				type = medium_tank_rocket_chassis_1
+				parent_version = 0
+				modules = {
+					main_armament_slot = art_med_rocket_gen2
+					turret_type_slot = tank_no_turret
+					reload_type_slot = thirty_two_missile_pack
+					ammunition_load_slot = artillery_light_ammo_1
+					suspension_type_slot = tank_wheeled_suspension_medium
+					armor_type_slot = empty
+					engine_type_slot = tank_diesel_engine_gen2
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty
+					special_type_slot_3 = empty
+					special_type_slot_4 = tank_battlestation_1
+				}
+				icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+				obsolete = yes
+			}
+		}
+
+		create_equipment_variant = {
+			name = "Generic APC Hull"
+			type = medium_tank_amphibious_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = afv_machine_gun
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = machine_gun_ammo_1
+				turret_type_slot = tank_no_turret
+				suspension_type_slot = tank_torsion_bar_suspension_medium
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = afv_gasoline_engine_gen1
+				special_type_slot_4 = tank_battlestation_1
+				special_type_slot_5 = afv_troop_capacity
+			}
+			obsolete = yes
+		}
+		create_equipment_variant = {
+			name = "LOV APC"
+			type = medium_tank_amphibious_chassis_1
+			parent_version = 1
+			modules = {
+				main_armament_slot = afv_machine_gun_2
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = machine_gun_ammo_1
+				turret_type_slot = tank_no_turret
+				suspension_type_slot = tank_wheeled_suspension_light
+				armor_type_slot = tank_steel_armor_gen2
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_1 = afv_troop_capacity
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 2
+			}
+			icon = "gfx/interface/technologies/CRO/LAND/APC1.dds"
+			design_team = mio:CRO_torpedo_utility_vehicle_manufacturer
+			mark_older_equipment_obsolete = yes
+		}
+
+		create_equipment_variant = {
+			name = "M-91 Vihor"
+			type = medium_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_cannon_2
+				secondary_armament_slot = afv_coax_machine_gun_2
+				turret_type_slot = tank_soviet_turret
+				ammunition_load_slot = mixed_main_ammo_2
+				suspension_type_slot = tank_torsion_bar_suspension_medium
+				armor_type_slot = tank_composite_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen3
+				reload_type_slot = automatic_loading
+				special_type_slot_1 = smoke_launchers
+				special_type_slot_2 = additional_mg
+				special_type_slot_4 = tank_battlestation_2
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 3
+			}
+			design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+			icon = "gfx/interface/technologies/CRO/LAND/M91_Vihor.dds"
+			obsolete = yes
+		}
+
+		create_equipment_variant = {
+			name = "M-84A4 Snajper"
+			type = medium_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_cannon
+				secondary_armament_slot = afv_coax_machine_gun_2
+				turret_type_slot = tank_soviet_turret
+				ammunition_load_slot = mixed_main_ammo_2
+				suspension_type_slot = tank_torsion_bar_suspension_medium
+				armor_type_slot = tank_composite_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen2
+				reload_type_slot = automatic_loading
+				special_type_slot_1 = smoke_launchers
+				special_type_slot_2 = additional_mg
+				special_type_slot_4 = tank_battlestation_2
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 3
+			}
+			design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+			icon = "gfx/interface/technologies/CRO/LAND/MBT2_1.dds"
+		}
+
+
+		create_equipment_variant = {
+			name = "Strijela-10CROA1"
+			type = medium_tank_aa_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = missile_launcher_system
+				reload_type_slot = four_missile_pack
+				turret_type_slot = tank_base_tank_turret
+				ammunition_load_slot = spaa_short_range_missiles_1
+				suspension_type_slot = tank_wheeled_suspension_medium
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_1 = empty
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+				special_type_slot_4 = spaa_off_vehicle_radar_gen2
+			}
+			upgrades = {
+				tank_nsb_fire_upgrade = 0
+			}
+			design_team = mio:CRO_koncar_manufacturer
+		}
+
+		else = {
+			create_equipment_variant = {
+				name = "Strijela-10CROA1"
+				type = SP_Anti_Air_1
+				allow_without_tech = yes
+				icon = "gfx/interface/technologies/CRO/LAND/SPA1.dds"
+				design_team = mio:CRO_koncar_manufacturer
+				mark_older_equipment_obsolete = yes
+			}
+			create_equipment_variant = {
+				name = "M-91 Vihor"
+				type = MBT_3
+				allow_without_tech = yes
+				obsolete = yes
+				icon = "gfx/interface/technologies/CRO/LAND/M91_Vihor.dds"
+				design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+			}
+
+			set_technology = {
+				MBT_3 = 1
+				Early_APC = 1
+				APC_2 = 1
+				IFV_1 = 1
+				tech_arty_0 = 1
+				tech_arty_1 = 1
+				arty_upgrade_1 = 1
+				SP_arty_1 = 1
+				Anti_Air_0 = 1
+				Anti_Air_1 = 1
+				SP_Anti_Air_1 = 1
+				transport_helicopter_1 = 1
+				transport_helicopter_2 = 1
+				attack_helicopter_1 = 1
+				AA_upgrade_1 = 1
+			}
+
+			SER = {
+				create_equipment_variant = {
+					name = "M-84"
+					type = MBT_2
+					obsolete = yes
+					icon = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+				}
+				create_equipment_variant = {
+					name = "BVP M-80A"
+					type = IFV_2
+					obsolete = yes
+					icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+				}
+				create_equipment_variant = {
+					name = "OT M-60P"
+					type = APC_1
+					obsolete = yes
+					icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+				}
+				create_equipment_variant = {
+					name = "BOV-VP"
+					type = APC_3
+					obsolete = yes
+					icon = "gfx/interface/technologies/SER/LAND/APC1.dds"
+				}
+				create_equipment_variant = {
+					name = "M-77"
+					type = SP_R_arty_1
+					icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+				}
+				create_equipment_variant = {
+					name = "M-87 Orkan"
+					type = SP_R_arty_1
+					icon = "gfx/interface/technologies/SOV/LAND/9A52.dds"
+				}
+				create_equipment_variant = {
+					type = Heavy_Anti_tank_1
+					name = "BOV M83 POLO"
+					allow_without_tech = yes
+				}
+				create_equipment_variant = {
+					name = "M56"
+					type = artillery_1
+					upgrades = {
+						L_arty_warhead = 1
+					}
+					icon = "gfx/interface/technologies/SER/LAND/M56.dds"
+					obsolete = yes
+				}
+				create_equipment_variant = {
+					name = "M48"
+					type = artillery_1
+					icon = "gfx/interface/technologies/SER/LAND/M48.dds"
+					obsolete = yes
+				}
+				create_equipment_variant = {
+					name = "Zastava M55"
+					type = Anti_Air_0
+					upgrades = {
+						AA_fire_control = 1
+					}
+					icon = "gfx/interface/technologies/SER/LAND/M55.dds"
+					obsolete = yes
+				}
+			}
+			SER = {
+				create_equipment_variant = {
+					name = "BOV-3 20/3"
+					type = SP_Anti_Air_0
+					parent_version = 0
+					icon = "gfx/interface/technologies/SER/LAND/SPA1.dds"
+				}
+			}
+
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "OT M-60P"
+				type = APC_1
+				icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+				model = "SOV_MTLB_entity"
+				obsolete = yes
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { APC_1 = 1 }
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "LOV RAK 24/128"
+				type = SP_R_arty_0
+				icon = "gfx/interface/technologies/CRO/LAND/LOV_RAK_24_128.dds"
+				design_team = mio:CRO_torpedo_utility_vehicle_manufacturer
+				obsolete = yes
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { SP_R_arty_0 = 1 }
+
+			CRO = {
+				create_equipment_variant = {
+					allow_without_tech = yes
+					name = "M-92 Vulkan"
+					type = SP_R_arty_1
+					parent_version = 0
+					icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+					mark_older_equipment_obsolete = yes
+				}
+				set_technology = { SP_R_arty_1 = 1 }
+			}
+
+			CRO = {
+				create_equipment_variant = {
+					name = "M-96 Tajfun"
+					type = SP_R_arty_1
+					parent_version = 0
+					icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+					obsolete = yes
+				}
+			}
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "LOV APC"
+				type = APC_3
+				icon = "gfx/interface/technologies/CRO/LAND/APC1.dds"
+				design_team = mio:CRO_torpedo_utility_vehicle_manufacturer
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { APC_3 = 1 }
+			SOV = {
+				create_equipment_variant = {
+					name = "T-55A"
+					type = MBT_1
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/LAND/T-55A.dds"
+					model = "SOV_T55A_entity"
+				}
+				create_equipment_variant = {
+					name = "T-72A"
+					type = MBT_2
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/LAND/T-72A.dds"
+					model = "SOV_T72A_entity"
+				}
+				create_equipment_variant = {
+					name = "Mi-24D"
+					type = attack_helicopter_1
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/HELI/Mi-24D.dds"
+					model = "SOV_attack_helo_bat_entity"
+				}
+				create_equipment_variant = {
+					name = "Mi-24V"
+					type = attack_helicopter_1
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/HELI/Mi-24V.dds"
+					model = "SOV_attack_helo_bat_entity"
+				}
+				create_equipment_variant = {
+					name = "AKM"
+					type = infantry_weapons_1
+					upgrades = {
+						inf_eq_heavy_weapons = 2
+						inf_eq_mortars = 1
+					}
+				}
+				create_equipment_variant = {
+					name = "9K32M Strela-2M"
+					type = Anti_Air_0
+					upgrades = {
+						AA_fire_control = 2
+					}
+					icon = "gfx/interface/technologies/SOV/INF/9K32M.dds"
+					design_team = mio:SOV_kbm_kolomna_materiel_manufacturer
+				}
+				create_equipment_variant = {
+					name = "9K11 Malyutka"
+					type = Anti_tank_1
+					upgrades = {
+						L_AT_fire_control = 1
+						L_AT_warhead = 1
+						L_AT_Reliability = 0
+					}
+					icon = "gfx/interface/technologies/SOV/INF/9M14.dds"
+					obsolete = yes
+					design_team = mio:SOV_kbm_kolomna_materiel_manufacturer
+				}
+				create_equipment_variant = {
+					name = "9K111 Fagot"
+					type = Anti_tank_2
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/INF/9K111.dds"
+				}
+				create_equipment_variant = {
+					name = "M-30"
+					type = artillery_1
+					upgrades = {
+						L_arty_fire_control = 1
+						L_arty_warhead = 1
+						L_arty_reliability = 1
+					}
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/INF/M-30.dds"
+				}
+				create_equipment_variant = {
+					name = "M-46"
+					type = artillery_1
+					upgrades = {
+						L_arty_fire_control = 4
+						L_arty_warhead = 5
+						L_arty_reliability = 2
+					}
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/INF/M-46.dds"
+				}
+				create_equipment_variant = {
+					name = "D-20"
+					type = artillery_1
+					upgrades = {
+						L_arty_fire_control = 4
+						L_arty_warhead = 3
+						L_arty_reliability = 5
+					}
+					icon = "gfx/interface/technologies/SOV/INF/D-20.dds"
+					obsolete = yes
+				}
+				create_equipment_variant = {
+					name = "D-30"
+					type = artillery_1
+					upgrades = {
+						L_arty_fire_control = 5
+						L_arty_warhead = 1
+						L_arty_reliability = 5
+					}
+					obsolete = yes
+				}
+			}
+			ROM = {
+				create_equipment_variant = {
+					name = "APR-40"
+					type = SP_R_arty_0
+					obsolete = yes
+					icon = "gfx/interface/technologies/ROM/LAND/SPR1.dds"
+				}
+			}
+
+			set_oob = "CRO_2000_nonnsb"
+		}
+	}
+
+	if = {
+		limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "CRO_2000_bba"
+
+		set_technology = {
+			early_airframe_designs = 1
+			early_weapons = 1
+		}
+		else = {
+			set_technology = {
+				early_fighter = 1
+			}
+
+			SOV = {
+				create_equipment_variant = {
+					name = "MiG-21bis"
+					type = MR_Fighter1
+					obsolete = yes
+					model = "SOV_small_plane_airframe_1_entity"
+					icon = "gfx/interface/technologies/SOV/AIR/MiG-21Bis.dds"
+				}
+				create_equipment_variant = {
+					name = "An-2"
+					type = transport_plane1
+					obsolete = yes
+					icon = "gfx/interface/technologies/SOV/AIR/an2.dds"
+				}
+			}
+			SWI = {
+				set_technology = {
+					L_Strike_fighter2 = 1
+				}
+				create_equipment_variant = {
+					name = "Pilatus PC-9"
+					type = L_Strike_fighter2
+					icon = "gfx/interface/technologies/USA/AIR/PC7.dds"
+				}
+			}
+			SER = {
+				create_equipment_variant = {
+					name = "G-2 Galeb"
+					type = L_Strike_fighter1
+					icon = "gfx/interface/technologies/SER/AIR/G_2.dds"
+					obsolete = yes
+				}
+			}
+			UKR = {
+				create_equipment_variant = {
+					name = "An-32V"
+					type = transport_plane1
+					obsolete = yes
+					icon = "gfx/interface/technologies/UKR/AIR/C1_An32.dds"
+					model = "CHI_medium_plane_air_transport_airframe_1_entity"
+				}
+			}
+			set_air_oob = "CRO_2000_nonbba"
+		}
+	}
+	SER = {
+		create_equipment_variant = {
+			name = "Končar Class (RBS-15)"
+			type = corvette_hull_1
+			parent_version = 0
+			modules = {
+				fixed_ship_engine_slot = module_light_surface_diesel_power_1
+				fixed_ship_fire_control_system_slot = module_analog_fire_control
+				fixed_ship_radar_slot = module_radar_2
+				fixed_ship_auxillary_slot = empty
+				fixed_ship_battery_slot = module_76mm_gun_1
+				front_1_custom_slot = module_ciws_2
+				rear_1_custom_slot = module_naval_missile_mount_quad
+				fixed_ship_missile_ammo_slot = module_naval_ammo_anti_ship_1
+			}
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Cetina Class"
+		name_group = CRO_LANDING_SHIPS_HISTORICAL
+		design_team = mio:CRO_brodosplit_manufacturer
+		type = corvette_hull_2
+		parent_version = 0
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_radar_slot = module_radar_1
+			fixed_ship_battery_slot = module_chain_gun
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_auxillary_slot = module_minelaying
+			fixed_ship_missile_ammo_slot = empty
+			front_1_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+		icon = "gfx/interface/technologies/POL/NAV/LST2.dds"
+	}
+
+
+	SER = {
+		create_equipment_variant = {
+			name = "DSM-110"
+			type = corvette_hull_1
+			parent_version = 0
+			obsolete = yes
+			modules = {
+				fixed_ship_engine_slot = module_light_surface_diesel_power_1
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = module_radar_1
+				fixed_ship_auxillary_slot = module_minelaying
+				fixed_ship_battery_slot = module_chain_gun
+				front_1_custom_slot = empty
+				rear_1_custom_slot = empty
+				fixed_ship_missile_ammo_slot = empty
+			}
+		}
+	}
+
+	SER = {
+		create_equipment_variant = {
+			name = "DTM-219"
+			type = corvette_hull_1
+			parent_version = 0
+			obsolete = yes
+			modules = {
+				fixed_ship_engine_slot = module_light_surface_diesel_power_1
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = module_radar_1
+				fixed_ship_auxillary_slot = module_minelaying
+				fixed_ship_battery_slot = module_chain_gun
+				front_1_custom_slot = empty
+				rear_1_custom_slot = empty
+				fixed_ship_missile_ammo_slot = empty
+			}
+		}
+	}
+
+	SER = {
+		create_equipment_variant = {
+			name = "Shershen Class"
+			type = corvette_hull_1
+			parent_version = 0
+			obsolete = yes
+			modules = {
+				fixed_ship_engine_slot = module_light_surface_diesel_power_1
+				fixed_ship_fire_control_system_slot = module_analog_fire_control
+				fixed_ship_radar_slot = module_radar_1
+				fixed_ship_auxillary_slot = module_anti_ship_torpedoes_1
+				fixed_ship_battery_slot = module_ciws_1
+				front_1_custom_slot = module_ciws_1
+				rear_1_custom_slot = empty
+				fixed_ship_missile_ammo_slot = empty
+			}
+		}
+	}
+
+	SOV = {
+		create_equipment_variant = {
+			name = "Osa I Class"
+			type = corvette_hull_1
+			parent_version = 0
+			obsolete = yes
+			modules = {
+				fixed_ship_engine_slot = module_light_surface_diesel_power_1
+				fixed_ship_fire_control_system_slot = module_analog_fire_control
+				fixed_ship_radar_slot = module_radar_1
+				fixed_ship_auxillary_slot = module_minelaying
+				fixed_ship_battery_slot = module_ciws_1
+				front_1_custom_slot = module_ciws_1
+				rear_1_custom_slot = empty
+				fixed_ship_missile_ammo_slot = empty
+			}
+		}
+	}
+
+	set_naval_oob = "CRO_2000_naval_mtg"
+
+	### Kralj Class
+	create_equipment_variant = {
+		name = "Kralj Class"
+		name_group = CRO_CORVETTE_HISTORICAL
+		design_team = mio:CRO_kraljevica_shipyard_naval_manufacturer
+		type = corvette_hull_2
+		parent_version = 0 #Current Version: 1
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_fire_control_system_slot = module_analog_fire_control
+			fixed_ship_radar_slot = module_radar_2
+			fixed_ship_auxillary_slot = empty
+			fixed_ship_battery_slot = module_76mm_gun_1
+			front_1_custom_slot = module_ciws_2
+			rear_1_custom_slot = module_naval_missile_mount_quad
+			fixed_ship_missile_ammo_slot = module_naval_ammo_anti_ship_1
+		}
+		role_icon_index = 3
+	}
+
+	set_technology = {
+		cro_mirna_historical_access = 1
+	}
+
+	create_equipment_variant = {
+		name = "Končar Class (RBS-15)"
+		name_group = CRO_CORVETTE_HISTORICAL
+		design_team = mio:CRO_kraljevica_shipyard_naval_manufacturer
+		type = corvette_hull_1
+		parent_version = 0
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_fire_control_system_slot = module_analog_fire_control
+			fixed_ship_radar_slot = module_radar_2
+			fixed_ship_auxillary_slot = empty
+			fixed_ship_battery_slot = module_76mm_gun_1
+			front_1_custom_slot = module_ciws_2
+			rear_1_custom_slot = module_naval_missile_mount_quad
+			fixed_ship_missile_ammo_slot = module_naval_ammo_anti_ship_1
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Mirna Class"
+		name_group = CRO_PATROL_BOATS
+		design_team = mio:CRO_kraljevica_shipyard_naval_manufacturer
+		type = patrol_boat_hull_1
+		parent_version = 0
+		mark_older_equipment_obsolete = yes
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_radar_slot = module_radar_1
+			fixed_ship_battery_slot = cro_mirna_40mm_20mm_battery
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_missile_ammo_slot = empty
+		}
+		icon = "gfx/interface/technologies/USA/NAV/Cyclone.dds"
+	}
+
+	create_equipment_variant = {
+		name = "DSM-110"
+		name_group = CRO_LANDING_RAFTS_HISTORICAL
+		type = corvette_hull_1
+		parent_version = 0
+		obsolete = yes
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = module_radar_1
+			fixed_ship_auxillary_slot = module_minelaying
+			fixed_ship_battery_slot = module_chain_gun
+			front_1_custom_slot = empty
+			rear_1_custom_slot = empty
+			fixed_ship_missile_ammo_slot = empty
+		}
+		icon = "gfx/interface/technologies/POL/NAV/LST2.dds"
+	}
+
+	create_equipment_variant = {
+		name = "DTM-219"
+		name_group = CRO_TANK_LANDING_SHIPS_HISTORICAL
+		type = corvette_hull_1
+		parent_version = 0
+		obsolete = yes
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = module_radar_1
+			fixed_ship_auxillary_slot = module_minelaying
+			fixed_ship_battery_slot = module_chain_gun
+			front_1_custom_slot = empty
+			rear_1_custom_slot = empty
+			fixed_ship_missile_ammo_slot = empty
+		}
+		icon = "gfx/interface/technologies/POL/NAV/LST2.dds"
+	}
+
+	create_equipment_variant = {
+		name = "Shershen Class"
+		name_group = CRO_TORPEDO_BOATS_HISTORICAL
+		design_team = mio:CRO_kraljevica_shipyard_naval_manufacturer
+		type = corvette_hull_1
+		parent_version = 0
+		obsolete = yes
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_fire_control_system_slot = module_analog_fire_control
+			fixed_ship_radar_slot = module_radar_1
+			fixed_ship_auxillary_slot = module_anti_ship_torpedoes_1
+			fixed_ship_battery_slot = module_ciws_1
+			front_1_custom_slot = module_ciws_1
+			rear_1_custom_slot = empty
+			fixed_ship_missile_ammo_slot = empty
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Korčula Class"
+		name_group = CRO_MINEHUNTERS_HISTORICAL
+		design_team = mio:CRO_brodarski_institut_naval_manufacturer
+		type = corvette_hull_2
+		parent_version = 0
+		modules = {
+			fixed_ship_engine_slot = module_light_surface_diesel_power_1
+			fixed_ship_radar_slot = module_sonar_1
+			fixed_ship_battery_slot = module_chain_gun
+			fixed_ship_auxillary_slot = module_mineclearing
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_missile_ammo_slot = empty
+			front_1_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+		icon = "gfx/interface/technologies/ENG/NAV/Hunt.dds"
+		role_icon_index = 6
+	}
+
+	add_ideas = {
+		CRO_death_of_tudman
+		CRO_homeland_war_legacy
+		CRO_unresolved_enterprise_ownership
+		CRO_long_way_home
+		CRO_vatican_accords
+		CRO_hague_question
+
+		partially_nationalized_healthcare
+		partial_environmental_protections
+		extensive_maintenance
+		us_dollar
+		strong_regulations
+
+		stable_growth
+		corruption_level_06
+		small_medium_business_owners
+		landowners
+		industrial_conglomerates
+		bureau_03
+		defence_04
+		police_03
+		edu_03
+		health_05
+		social_03
+		draft_army
+		volunteer_women
+		officer_military_school
+		christian
+		western_country
+		medium_far_right_movement
+		no_currency_backing
+	}
+
+	#Influence system
+	init_influence = yes
+	set_variable = { domestic_influence_amount = 64 }
+	add_to_array = { influence_array = GER.id }
+	add_to_array = { influence_array_val = 11 }
+	add_to_array = { influence_array = ITA.id }
+	add_to_array = { influence_array_val = 9 }
+	add_to_array = { influence_array = USA.id }
+	add_to_array = { influence_array_val = 8 }
+	add_to_array = { influence_array = AUS.id }
+	add_to_array = { influence_array_val = 4 }
+	add_to_array = { influence_array = SOV.id }
+	add_to_array = { influence_array_val = 2 }
+	add_to_array = { influence_array = FRA.id }
+	add_to_array = { influence_array_val = 2 }
+	sort_influence = yes
+
+	set_variable = { small_medium_business_owners = 75 }
+	set_variable = { landowners_opinion = 60 }
+	set_variable = { industrial_conglomerates_opinion = 60 }
+
+	set_variable = { var = debt value = 27.355 }
+	set_variable = { var = int_investments value = 0.5 }
+	set_variable = { var = treasury value = 5 }
+	set_variable = { inflation_rate_var = 0.04019 }
+	set_variable = { cb_policy_rate = 3 }
+	set_variable = { var = corporate_tax_rate value = 14 }
+	set_variable = { var = population_tax_rate value = 18 }
+	set_variable = { gdp_per_capita = 18.331 }
+	set_variable = { mio_catalog_tokens = 2 }
+	set_variable = { currency_strength = 0.75 }
+	set_variable = { overall_productivity = 683 }
+
+	set_popularities = {
+		democratic = 80.9
+		communism = 0.0
+		fascism = 0.0
+		neutrality = 16.3
+		nationalist = 2.8
+	}
+	set_politics = {
+		ruling_party = democratic
+		last_election = "1995.10.29"
+		election_frequency = 51
+		elections_allowed = yes
+	}
+
+	start_politics_input = yes
+
+	set_variable = { party_pop_array^1 = 0.313 } #conservatism
+	set_variable = { party_pop_array^2 = 0.197 } #liberalism
+	set_variable = { party_pop_array^3 = 0.299 } #socialism
+	set_variable = { party_pop_array^14 = 0.007 } #Neutral_conservatism
+	set_variable = { party_pop_array^17 = 0.156 } #Neutral_green
+	set_variable = { party_pop_array^20 = 0.028 } #Nat_Populism
+	set_variable = { ruling_party = 1 }
+	set_country_flag = CRO_january_2000_active
+	set_country_flag = CRO_january_2000_pending_handover
+	set_country_flag = CRO_january_2000_election_guard
+	set_country_flag = generic_election_killswitch
+	startup_politics = yes
+
+	CRO_create_matesa_profile = yes
+	set_variable = { term_limit = 2 }
+	set_variable = { current_term = 1 }
+
+	recruit_character = CRO_davor_domazet_loso
+	recruit_character = CRO_damir_krsticevic
+	recruit_character = CRO_ante_gotovina
+	recruit_character = CRO_petar_stipetic
+	recruit_character = CRO_mirko_sundov
+	recruit_character = CRO_drago_lovric
+	recruit_character = CRO_josip_lucic
+	recruit_character = CRO_slavko_baric
+	if = {
+		limit = { NOT = { has_character = CRO_imra_agotic } }
+		recruit_character = CRO_imra_agotic
+	}
+	recruit_character = CRO_marijan_marekovic
+	recruit_character = CRO_milenko_filipovic
+	recruit_character = CRO_franjo_feldi
+	recruit_character = CRO_vid_stipetic
+	if = {
+		limit = { NOT = { has_character = CRO_josip_culetic } }
+		recruit_character = CRO_josip_culetic
+	}
+	recruit_character = CRO_drago_matanovic
+	recruit_character = CRO_jozo_milicevic
+	recruit_character = CRO_davorin_kajic
+	recruit_character = CRO_mate_lausic
+	recruit_character = CRO_mladen_kruljac
+	recruit_character = CRO_mile_cuk
+	recruit_character = CRO_zvonimir_skender
+	recruit_character = CRO_kresimir_kaspar
+
+	# Starting relations
+	add_opinion_modifier = { target = SER modifier = CRO_postwar_tensions }
+	reverse_add_opinion_modifier = { target = SER modifier = CRO_postwar_tensions }
+	add_opinion_modifier = { target = BOS modifier = CRO_federation_cooperation }
+	reverse_add_opinion_modifier = { target = BOS modifier = CRO_federation_cooperation }
+	add_opinion_modifier = { target = SLV modifier = CRO_regional_cooperation }
+	reverse_add_opinion_modifier = { target = SLV modifier = CRO_regional_cooperation }
+	add_opinion_modifier = { target = MNT modifier = CRO_regional_cooperation }
+	reverse_add_opinion_modifier = { target = MNT modifier = CRO_regional_cooperation }
+	add_opinion_modifier = { target = HUN modifier = CRO_hungarian_friendship }
+	reverse_add_opinion_modifier = { target = HUN modifier = CRO_hungarian_friendship }
+	add_opinion_modifier = { target = GER modifier = CRO_german_partnership }
+	reverse_add_opinion_modifier = { target = GER modifier = CRO_german_partnership }
+	add_opinion_modifier = { target = ITA modifier = CRO_economic_partnership }
+	reverse_add_opinion_modifier = { target = ITA modifier = CRO_economic_partnership }
+	add_opinion_modifier = { target = AUS modifier = CRO_economic_partnership }
+	reverse_add_opinion_modifier = { target = AUS modifier = CRO_economic_partnership }
+	add_opinion_modifier = { target = USA modifier = CRO_us_diplomatic_engagement }
+	reverse_add_opinion_modifier = { target = USA modifier = CRO_us_conditional_cooperation }
+
+	add_opinion_modifier = { target = SAU modifier = Arabian_Peninsula_West_Economical_Relations }
+	reverse_add_opinion_modifier = { target = SAU modifier = Arabian_Peninsula_West_Economical_Relations }
+	add_opinion_modifier = { target = UAE modifier = Arabian_Peninsula_West_Economical_Relations }
+	reverse_add_opinion_modifier = { target = UAE modifier = Arabian_Peninsula_West_Economical_Relations }
+	add_opinion_modifier = { target = QAT modifier = Arabian_Peninsula_West_Economical_Relations }
+	reverse_add_opinion_modifier = { target = QAT modifier = Arabian_Peninsula_West_Economical_Relations }
+	add_opinion_modifier = { target = OMA modifier = Arabian_Peninsula_West_Economical_Relations }
+	reverse_add_opinion_modifier = { target = OMA modifier = Arabian_Peninsula_West_Economical_Relations }
+	add_opinion_modifier = { target = CUB modifier = sanctions }
+	add_relation_modifier = { target = USA modifier = USA_World_Economical_Relations }
+	add_relation_modifier = { target = SOV modifier = SOV_World_Economical_Relations }
+	add_relation_modifier = { target = CHI modifier = CHI_World_Economical_Relations }
+	add_relation_modifier = { target = FRA modifier = FRA_World_Economical_Relations }
+	add_relation_modifier = { target = GER modifier = GER_World_Economical_Relations }
+	add_relation_modifier = { target = ENG modifier = ENG_World_Economical_Relations }
+	add_relation_modifier = { target = SPR modifier = SPR_World_Economical_Relations }
+	add_relation_modifier = { target = ITA modifier = ITA_World_Economical_Relations }
+	add_relation_modifier = { target = UKR modifier = UKR_world_economical_relations }
+	add_relation_modifier = { target = ISR modifier = ISR_World_Economical_Relations }
+	add_opinion_modifier = { target = TTP modifier = AlQaida_Are_Terrorists }
+	add_opinion_modifier = { target = TTP modifier = AlQaida_Are_Terrorists_Trade }
+	add_opinion_modifier = { target = TAL modifier = Taliban_Are_Terrorists }
+	add_opinion_modifier = { target = TAL modifier = Taliban_Are_Terrorists_Trade }
+	reverse_add_opinion_modifier = { target = SOV modifier = RUS_OIL }
+	if = {
+		limit = { has_dlc = "No Step Back" }
+		create_equipment_variant = {
+			name = "BVP M-80A"
+			type = medium_tank_flame_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = small_autocannon
+				secondary_armament_slot = afv_coax_machine_gun_2
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = mixed_autocannon_ammo_2
+				turret_type_slot = tank_base_tank_turret
+				suspension_type_slot = tank_torsion_bar_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_4 = tank_battlestation_1
+				special_type_slot_1 = afv_troop_capacity
+				special_type_slot_2 = afv_atgm_gen1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+			model = "SOV_BMP1_entity"
+		}
+
+		create_equipment_variant = {
+			name = "OT M-60P"
+			type = medium_tank_amphibious_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = afv_machine_gun
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = machine_gun_ammo_1
+				turret_type_slot = tank_no_turret
+				suspension_type_slot = tank_torsion_bar_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_1 = afv_troop_capacity
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 2
+			}
+			icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+			model = "SOV_MTLB_entity"
+			obsolete = yes
+		}
+
+		create_equipment_variant = {
+			name = "BOV-3 20/3"
+			obsolete = yes
+			type = medium_tank_aa_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = spaa_autocannon_1
+				secondary_armament_slot = empty
+				reload_type_slot = automatic_loading
+				turret_type_slot = tank_base_tank_turret
+				ammunition_load_slot = mixed_autocannon_ammo_1
+				suspension_type_slot = tank_wheeled_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_1 = empty
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+				special_type_slot_4 = spaa_optical_guidance_gen1
+			}
+			icon = "gfx/interface/technologies/SER/LAND/SPA1.dds"
+			model = "USA_SP_AA_Bat_entity"
+		}
+
+		create_equipment_variant = {
+			name = "BOV-VP"
+			type = medium_tank_amphibious_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = afv_machine_gun_2
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = machine_gun_ammo_1
+				turret_type_slot = tank_base_tank_turret
+				suspension_type_slot = tank_wheeled_suspension_light
+				armor_type_slot = tank_steel_armor_gen2
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_1 = afv_troop_capacity
+				special_type_slot_4 = tank_battlestation_2
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/SER/LAND/APC1.dds"
+			model = "btr80_vehicle_entity"
+		}
+
+		create_equipment_variant = {
+			name = "M-84"
+			type = medium_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_cannon
+				secondary_armament_slot = afv_coax_machine_gun_2
+				ammunition_load_slot = mixed_main_ammo_1
+				turret_type_slot = tank_soviet_turret
+				suspension_type_slot = tank_torsion_bar_suspension_medium
+				armor_type_slot = tank_composite_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen2
+				reload_type_slot = automatic_loading
+				special_type_slot_1 = smoke_launchers
+				special_type_slot_2 = additional_mg
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+			model = "SOV_MD_medium_armor_entity"
+			obsolete = yes
+			design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+		}
+
+		create_equipment_variant = {
+			name = "M-77"
+			type = medium_tank_rocket_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_rocket_gen2
+				turret_type_slot = tank_base_tank_turret
+				reload_type_slot = thirty_two_missile_pack
+				ammunition_load_slot = artillery_medium_ammo_2
+				suspension_type_slot = tank_wheeled_suspension_medium
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_1 = fire_ammo_2
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_fire_upgrade = 2
+			}
+			icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+			obsolete = yes
+		}
+
+		create_equipment_variant = {
+			name = "M-87 Orkan"
+			type = medium_tank_rocket_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_rocket_gen2
+				turret_type_slot = tank_no_turret
+				reload_type_slot = eight_missile_pack
+				ammunition_load_slot = artillery_heavy_ammo_2
+				suspension_type_slot = tank_wheeled_suspension_medium
+				armor_type_slot = empty
+				engine_type_slot = tank_diesel_engine_gen2
+				special_type_slot_4 = tank_battlestation_1
+			}
+			icon = "gfx/interface/technologies/SOV/LAND/9A52.dds"
+		}
+
+		create_equipment_variant = {
+			type = Heavy_Anti_tank_1
+			name = "BOV M-83 POLO"
+			allow_without_tech = yes
+			icon = "gfx/interface/technologies/SER/LAND/HAT1.dds"
+			mark_older_equipment_obsolete = yes
+		}
+		set_technology = { Heavy_Anti_tank_1 = 1 }
+
+		create_equipment_variant = {
+			name = "2S1 Gvozdika"
+			type = medium_tank_artillery_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_gun_gen1
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = artillery_light_ammo_1
+				turret_type_slot = tank_base_tank_turret
+				suspension_type_slot = tank_torsion_bar_suspension_light
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_1 = empty
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_fire_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/SOV/LAND/2S1.dds"
+			model = "CRO_2S1_Gvozdika_entity"
+		}
+
+		create_equipment_variant = {
+			name = "T-55A"
+			type = medium_tank_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_medium_cannon
+				secondary_armament_slot = afv_coax_machine_gun_2
+				ammunition_load_slot = mixed_main_ammo_1
+				turret_type_slot = tank_soviet_turret
+				suspension_type_slot = tank_torsion_bar_suspension_medium
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				reload_type_slot = manual_loading
+				special_type_slot_1 = empty
+				special_type_slot_2 = additional_mg
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/SOV/LAND/T-55A.dds"
+			model = "SOV_T55A_entity"
+			obsolete = yes
+		}
+
+		else = {
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "BVP M-80A"
+				type = IFV_2
+				icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+				model = "SOV_BMP1_entity"
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { IFV_2 = 1 }
+
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "BOV-3 20/3"
+				obsolete = yes
+				type = SP_Anti_Air_0
+				parent_version = 0
+				icon = "gfx/interface/technologies/SER/LAND/SPA1.dds"
+				model = "USA_SP_AA_Bat_entity"
+			}
+			set_technology = { SP_Anti_Air_0 = 1 }
+
+			create_equipment_variant = {
+				name = "BOV-VP"
+				type = APC_3
+				icon = "gfx/interface/technologies/SER/LAND/APC1.dds"
+				model = "btr80_vehicle_entity"
+			}
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "M-84"
+				type = MBT_2
+				icon = "gfx/interface/technologies/SER/LAND/MBT2.dds"
+				model = "SOV_MD_medium_armor_entity"
+				obsolete = yes
+				design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+			}
+			set_technology = { MBT_2 = 1 }
+
+			create_equipment_variant = {
+				name = "M-77"
+				type = SP_R_arty_1
+				icon = "gfx/interface/technologies/SER/LAND/SPR2.dds"
+				obsolete = yes
+			}
+
+			create_equipment_variant = {
+				name = "M-87 Orkan"
+				type = SP_R_arty_1
+				icon = "gfx/interface/technologies/SOV/LAND/9A52.dds"
+			}
+
+			create_equipment_variant = {
+				type = Heavy_Anti_tank_1
+				name = "BOV M-83 POLO"
+				obsolete = yes
+				allow_without_tech = yes
+				icon = "gfx/interface/technologies/SER/LAND/HAT1.dds"
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { Heavy_Anti_tank_1 = 1 }
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "2S1 Gvozdika"
+				obsolete = yes
+				type = SP_arty_0
+				upgrades = {
+					SP_arty_fire_control = 1
+					SP_arty_warhead = 1
+				}
+				icon = "gfx/interface/technologies/SOV/LAND/2S1.dds"
+				model = "CRO_2S1_Gvozdika_entity"
+				mark_older_equipment_obsolete = yes
+			}
+			set_technology = { SP_arty_0 = 1 }
+
+			create_equipment_variant = {
+				allow_without_tech = yes
+				name = "T-55A"
+				type = MBT_1
+				icon = "gfx/interface/technologies/SOV/LAND/T-55A.dds"
+				model = "SOV_T55A_entity"
+				obsolete = yes
+			}
+			set_technology = { MBT_1 = 1 }
+
+			CRO = {
+				create_equipment_variant = {
+					allow_without_tech = yes
+					name = "POV M-95 Cobra"
+					type = Heavy_Anti_tank_2
+					parent_version = 0
+					icon = "gfx/interface/technologies/CRO/LAND/POV_M95_Cobra.dds"
+					model = "SOV_T72A_entity"
+					design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+					obsolete = yes
+					mark_older_equipment_obsolete = yes
+				}
+				set_technology = { Heavy_Anti_tank_2 = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { has_dlc = "No Step Back" }
+		create_equipment_variant = {
+			name = "BVP M-80"
+			type = medium_tank_flame_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = small_autocannon
+				secondary_armament_slot = afv_coax_machine_gun_2
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = mixed_autocannon_ammo_2
+				turret_type_slot = tank_base_tank_turret
+				suspension_type_slot = tank_torsion_bar_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_2 = afv_atgm_gen1
+				special_type_slot_4 = tank_battlestation_1
+				special_type_slot_1 = afv_troop_capacity
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 1
+			}
+			obsolete = yes
+			icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+			model = "SOV_BMP1_entity"
+		}
+		else = {
+			create_equipment_variant = {
+				name = "BVP M-80"
+				type = IFV_2
+				icon = "gfx/interface/technologies/SER/LAND/IFV1.dds"
+				model = "SOV_BMP1_entity"
+				obsolete = yes
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_dlc = "No Step Back" } }
+		create_equipment_variant = {
+			name = "M-84A4 Snajper"
+			type = MBT_3
+			icon = "gfx/interface/technologies/CRO/LAND/MBT2_1.dds"
+			model = "SOV_MD_medium_armor_entity"
+			design_team = mio:CRO_djuro_djakovic_tank_manufacturer
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			has_dlc = "No Step Back"
+		}
+		create_equipment_variant = {
+			name = "M-63 Plamen"
+			type = medium_tank_rocket_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = art_med_rocket_gen1
+				turret_type_slot = tank_base_tank_turret
+				reload_type_slot = thirty_two_missile_pack
+				ammunition_load_slot = artillery_medium_ammo_1
+				suspension_type_slot = tank_wheeled_suspension_medium
+				engine_type_slot = afv_gasoline_engine_gen2
+				special_type_slot_1 = empty
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_fire_upgrade = 2
+			}
+			icon = "gfx/interface/technologies/SER/LAND/SPR1.dds"
+			obsolete = yes
+		}
+		create_equipment_variant = {
+			name = "M-60PB"
+			type = medium_tank_amphibious_chassis_1
+			parent_version = 2
+			modules = {
+				main_armament_slot = afv_machine_gun
+				reload_type_slot = automatic_loading
+				ammunition_load_slot = machine_gun_ammo_1
+				turret_type_slot = tank_base_tank_turret
+				suspension_type_slot = tank_torsion_bar_suspension_light
+				armor_type_slot = tank_steel_armor_gen1
+				engine_type_slot = tank_diesel_engine_gen1
+				special_type_slot_1 = afv_troop_capacity
+				special_type_slot_4 = tank_battlestation_1
+			}
+			upgrades = {
+				tank_nsb_armor_upgrade = 2
+			}
+			obsolete = yes
+			icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+		}
+	}
+	if = {
+		limit = { NOT = { has_dlc = "No Step Back" } }
+		create_equipment_variant = {
+			name = "M-63 Plamen"
+			type = SP_R_arty_0
+			parent_version = 0
+			upgrades = {
+				SP_arty_warhead = 2
+			}
+			icon = "gfx/interface/technologies/SER/LAND/SPR1.dds"
+			obsolete = yes
+		}
+		create_equipment_variant = {
+			name = "M-60PB"
+			type = APC_1
+			parent_version = 0
+			obsolete = yes
+			icon = "gfx/interface/technologies/SER/LAND/APC1_M60.dds"
+		}
+	}
+}
+
+
+if = {
+	limit = {
+		NOT = {
+			date < 2007.3.19
+		}
+	}
+	set_country_flag = CRO_ante_urlic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2007.3.19
+			}
+		}
+	}
+	CRO_ante_urlic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2006.1.31
+			}
+		}
+	}
+	CRO_antonija_didovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+	}
+	set_country_flag = CRO_boris_grenko_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2020.3.16
+		}
+	}
+	set_country_flag = CRO_boris_seric_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2002.12.31
+			}
+		}
+	}
+	CRO_bozen_luksic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+		date < 2004.1.1
+	}
+	set_country_flag = CRO_danijel_borovic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.11.1
+		}
+	}
+	set_country_flag = CRO_darko_grdic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_dragan_peric = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+		date < 2016.2.18
+	}
+	set_country_flag = CRO_drazen_scuri_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2005.12.31
+			}
+		}
+	}
+	CRO_grgo_kero = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_hidajet_cobo = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_ivica_pavic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_ivica_tolic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2006.12.31
+			}
+		}
+	}
+	CRO_ivo_musulin = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+	}
+	set_country_flag = CRO_ivo_raffanelli_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_ivo_raffanelli = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2004.4.30
+			}
+		}
+	}
+	CRO_jaksa_miskovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+		date < 2002.12.31
+	}
+	set_country_flag = CRO_josip_stimac_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2001.1.1
+			}
+		}
+	}
+	CRO_josip_stojkovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2001.1.1
+		}
+	}
+	set_country_flag = CRO_josip_zvirotic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2012.7.1
+		}
+	}
+	set_country_flag = CRO_karol_lucan_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+	}
+	set_country_flag = CRO_marin_puh_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+	}
+	set_country_flag = CRO_mate_raos_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2008.1.1
+		}
+		date < 2019.11.26
+	}
+	set_country_flag = CRO_mato_mikic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2009.7.1
+		}
+	}
+	set_country_flag = CRO_michael_krizanec_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_milan_blazevic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2002.1.1
+			}
+		}
+	}
+	CRO_milivoj_petkovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2007.3.1
+		}
+		date < 2018.1.1
+	}
+	set_country_flag = CRO_miroslav_kovac_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2014.12.31
+			}
+		}
+	}
+	CRO_neven_males = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_neven_pejkovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2005.12.31
+			}
+		}
+	}
+	CRO_pave_amulic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2014.9.5
+		}
+	}
+	set_country_flag = CRO_perica_turalija_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+	}
+	set_country_flag = CRO_predgrag_stipanovic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_predgrag_stipanovic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2012.11.5
+		}
+	}
+	set_country_flag = CRO_robert_hranj_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2012.11.5
+			}
+		}
+	}
+	CRO_robert_hranj = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2004.12.31
+			}
+		}
+	}
+	CRO_stipe_mornar = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2007.11.30
+			}
+		}
+	}
+	CRO_stipe_skelin = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2005.12.31
+			}
+		}
+	}
+	CRO_stjepan_giljevic = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+		date < 2007.3.28
+	}
+	set_country_flag = CRO_viktor_koprivnjak_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2002.12.31
+			}
+		}
+	}
+	CRO_vjekoslav_perisa = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_vlade_zoko = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2000.1.1
+		}
+		date < 2011.5.2
+	}
+	set_country_flag = CRO_vlado_bagaric_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2002.12.31
+		}
+	}
+	set_country_flag = CRO_zdravko_kardum_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2002.12.31
+			}
+		}
+	}
+	CRO_zdravko_kardum = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_zeljko_jakus = {
+		remove_unit_leader_role = yes
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			date < 2012.5.1
+		}
+	}
+	set_country_flag = CRO_zeljko_ninic_personnel_unlocked
+}
+if = {
+	limit = {
+		NOT = {
+			NOT = {
+				date < 2000.1.1
+			}
+		}
+	}
+	CRO_zoran_medvidovic = {
+		remove_unit_leader_role = yes
+	}
+}

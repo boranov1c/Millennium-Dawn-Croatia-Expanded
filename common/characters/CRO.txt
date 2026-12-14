@@ -1,0 +1,931 @@
+characters = {
+	CRO_josip_lucic = {
+		name = "Josip Lucić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Josip_Lucic_small.dds"
+				large = "gfx/leaders/CRO/Josip_Lucic.dds"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = josip_lucic
+			ledger = army
+			traits = { army_chief_drill_2 }
+			visible = { OR = { AND = { NOT = { date < 2003.1.16 } date < 2011.3.1 } has_idea = josip_lucic } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2003.1.16 } date < 2011.3.1 } has_idea = josip_lucic } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_slavko_baric = {
+		name = "Slavko Barić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Slavko_Baric_small.dds"
+				large = "gfx/leaders/CRO/Slavko_Baric.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = slavko_baric
+			ledger = army
+			traits = { army_chief_drill_1 }
+			visible = { OR = { AND = { NOT = { date < 2003.1.1 } date < 2018.1.1 } has_idea = slavko_baric } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2003.1.1 } date < 2018.1.1 } has_idea = slavko_baric } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_boris_seric = {
+		name = "Boris Šerić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Boris_Seric_small.dds"
+				large = "gfx/leaders/CRO/Boris_Seric.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = boris_seric
+			traits = {
+				army_chief_drill_1
+			}
+			visible = {
+				NOT = {
+					date < 2020.3.16
+				}
+				has_country_flag = CRO_boris_seric_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2020.3.16
+					}
+					has_country_flag = CRO_boris_seric_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_mirko_sundov = {
+		name = "Mirko Šundov"
+		portraits = {
+			civilian = { large = "gfx/leaders/CRO/Mirko_Sundov_civilian.dds" }
+			army = {
+				small = "gfx/leaders/CRO/small/Mirko_Sundov_small.dds"
+				large = "gfx/leaders/CRO/Mirko_Sundov.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = mirko_sundov
+			ledger = army
+			traits = { army_chief_organizational_1 }
+			visible = { OR = { AND = { NOT = { date < 2016.3.1 } date < 2020.3.1 } has_idea = mirko_sundov } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2016.3.1 } date < 2020.3.1 } has_idea = mirko_sundov } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_vid_stipetic = {
+		name = "Vid Stipetić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Vid_Stipetic_small.dds"
+				large = "gfx/leaders/CRO/Vid_Stipetic.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = vid_stipetic
+			traits = {
+				navy_chief_maneuver_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	CRO_zdravko_kardum = {
+		name = "Zdravko Kardum"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Zdravko_Kardum_small.dds"
+				large = "gfx/leaders/CRO/Zdravko_Kardum.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = zdravko_kardum
+			traits = {
+				navy_chief_maneuver_1
+			}
+			visible = {
+				NOT = {
+					date < 2002.12.31
+				}
+				has_country_flag = CRO_zdravko_kardum_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2002.12.31
+					}
+					has_country_flag = CRO_zdravko_kardum_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_ante_urlic = {
+		name = "Ante Urlić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Ante_Urlic_small.dds"
+				large = "gfx/leaders/CRO/Ante_Urlic.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ante_urlic
+			traits = {
+				navy_chief_maneuver_1
+			}
+			visible = {
+				NOT = {
+					date < 2007.3.19
+				}
+				has_country_flag = CRO_ante_urlic_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2007.3.19
+					}
+					has_country_flag = CRO_ante_urlic_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_robert_hranj = {
+		name = "Robert Hranj"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Robert_Hranj_small.dds"
+				large = "gfx/leaders/CRO/Robert_Hranj.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = robert_hranj
+			traits = {
+				navy_chief_maneuver_2
+			}
+			visible = {
+				NOT = {
+					date < 2012.11.5
+				}
+				has_country_flag = CRO_robert_hranj_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2012.11.5
+					}
+					has_country_flag = CRO_robert_hranj_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_predgrag_stipanovic = {
+		name = "Predrag Stipanović"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Predrag_Stipanovic_small.dds"
+				large = "gfx/leaders/CRO/Predrag_Stipanovic.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = predgrag_stipanovic
+			traits = {
+				navy_chief_maneuver_1
+			}
+			visible = {
+				NOT = {
+					date < 2015.1.31
+				}
+				has_country_flag = CRO_predgrag_stipanovic_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2015.1.31
+					}
+					has_country_flag = CRO_predgrag_stipanovic_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_ivo_raffanelli = {
+		name = "Ivo Raffanelli"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Ivo_Raffanelli_small.dds"
+				large = "gfx/leaders/CRO/Ivo_Raffanelli.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ivo_raffanelli
+			traits = {
+				navy_chief_reform_2
+			}
+			visible = {
+				NOT = {
+					date < 2017.12.18
+				}
+				has_country_flag = CRO_ivo_raffanelli_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2017.12.18
+					}
+					has_country_flag = CRO_ivo_raffanelli_personnel_unlocked
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_josip_culetic = {
+		name = "Josip Čuletić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Josip_Culetic_small.dds"
+				large = "gfx/leaders/CRO/Josip_Culetic.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = josip_culetic
+			traits = {
+				air_force_multiplier_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_josip_stimac = {
+		name = "Josip Štimac"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Josip_Stimac_small.dds"
+				large = "gfx/leaders/CRO/Josip_Stimac.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = josip_stimac
+			traits = {
+				air_air_combat_training_1
+			}
+			visible = { NOT = { date < 2001.2.5 } has_country_flag = CRO_josip_stimac_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2001.2.5 } has_country_flag = CRO_josip_stimac_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_viktor_koprivnjak = {
+		name = "Viktor Koprivnjak"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Viktor_Koprivnjak_small.dds"
+				large = "gfx/leaders/CRO/Viktor_Koprivnjak.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = viktor_koprivnjak
+			traits = {
+				air_force_multiplier_2
+			}
+			visible = { NOT = { date < 2002.12.31 } has_country_flag = CRO_viktor_koprivnjak_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2002.12.31 } has_country_flag = CRO_viktor_koprivnjak_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_vlado_bagaric = {
+		name = "Vlado Bagarić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Vlado_Bagaric_small.dds"
+				large = "gfx/leaders/CRO/Vlado_Bagaric.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = vlado_bagaric
+			traits = {
+				air_pilot_training_1
+			}
+			visible = { NOT = { date < 2007.3.28 } has_country_flag = CRO_vlado_bagaric_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2007.3.28 } has_country_flag = CRO_vlado_bagaric_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_drazen_scuri = {
+		name = "Dražen Ščuri"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Drazen_Scuri_small.dds"
+				large = "gfx/leaders/CRO/Drazen_Scuri.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = drazen_scuri
+			traits = {
+				air_chief_reform_2
+			}
+			visible = { NOT = { date < 2011.5.2 } has_country_flag = CRO_drazen_scuri_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2011.5.2 } has_country_flag = CRO_drazen_scuri_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_miroslav_kovac = {
+		name = "Miroslav Kovač"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Miroslav_Kovac_small.dds"
+				large = "gfx/leaders/CRO/Miroslav_Kovac.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = miroslav_kovac
+			traits = {
+				air_air_combat_training_1
+			}
+			visible = { NOT = { date < 2016.2.18 } has_country_flag = CRO_miroslav_kovac_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2016.2.18 } has_country_flag = CRO_miroslav_kovac_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_mato_mikic = {
+		name = "Mato Mikić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Mato_Mikic_small.dds"
+				large = "gfx/leaders/CRO/Mato_Mikic.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = mato_mikic
+			traits = {
+				air_pilot_training_1
+			}
+			visible = { NOT = { date < 2018.1.1 } has_country_flag = CRO_mato_mikic_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2018.1.1 } has_country_flag = CRO_mato_mikic_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_michael_krizanec = {
+		name = "Michael Križanec"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Michael_Krizanec_small.dds"
+				large = "gfx/leaders/CRO/Michael_Krizanec.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = michael_krizanec
+			traits = {
+				air_chief_night_operations_1
+			}
+			visible = { NOT = { date < 2019.11.26 } has_country_flag = CRO_michael_krizanec_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2019.11.26 } has_country_flag = CRO_michael_krizanec_personnel_unlocked } }
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	CRO_petar_stipetic = {
+		name = "Petar Stipetić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Petar_Stipetic_small.dds"
+				large = "gfx/leaders/CRO/Petar_Stipetic.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = petar_stipetic
+			traits = { army_chief_planning_2 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_drago_lovric = {
+		name = "Drago Lovrić"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Drago_Lovric_small.dds"
+				large = "gfx/leaders/CRO/Drago_Lovric.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = drago_lovric
+			ledger = army
+			traits = { army_chief_organizational_1 }
+			visible = { OR = { AND = { NOT = { date < 2011.3.1 } date < 2016.3.1 } has_idea = drago_lovric } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2011.3.1 } date < 2016.3.1 } has_idea = drago_lovric } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_perica_turalija = {
+		name = "Perica Turalija"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Perica_Turalija_small.dds"
+				large = "gfx/leaders/CRO/Perica_Turalija.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = perica_turalija
+			ledger = army
+			traits = { army_commando_1 }
+			visible = { NOT = { date < 2015.1.1 } has_country_flag = CRO_perica_turalija_personnel_unlocked }
+			available = { hidden_trigger = { NOT = { date < 2015.1.1 } has_country_flag = CRO_perica_turalija_personnel_unlocked } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_dominik_ban = {
+		name = "Dominik Ban"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Dominik_Ban_small.dds"
+				large = "gfx/leaders/CRO/Dominik_Ban.dds"
+			}
+		}
+	}
+	CRO_drago_matanovic = {
+		name = "Drago Matanović"
+		portraits = {
+			army = {
+				small = "gfx/leaders/CRO/small/Drago_Matanovic_small.dds"
+				large = "gfx/leaders/CRO/Drago_Matanovic.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = drago_matanovic
+			ledger = army
+			traits = { army_chief_drill_1 }
+			visible = { NOT = { date < 2016.4.15 } }
+			available = { hidden_trigger = { NOT = { date < 2016.4.15 } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_davor_domazet_loso = {
+		name = "Davor Domazet Lošo"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Davor_Domazet_Loso.dds"
+				small = "gfx/leaders/CRO/small/Davor_Domazet_Loso_small.dds"
+			}
+			civilian = { large = "gfx/leaders/CRO/admiral_davor_domazet_loso.dds" }
+		}
+		advisor = {
+			slot = high_command
+			idea_token = davor_domazet_loso
+			ledger = army
+			traits = { army_chief_organizational_2 }
+			visible = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2000.10.1 } has_idea = davor_domazet_loso } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2000.10.1 } has_idea = davor_domazet_loso } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_damir_krsticevic = {
+		name = "Damir Krstičević"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Damir_Krsticevic.dds"
+				small = "gfx/leaders/CRO/small/Damir_Krsticevic_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_ante_gotovina = {
+		name = "Ante Gotovina"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Ante_Gotovina.dds"
+				small = "gfx/leaders/CRO/small/Ante_Gotovina_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer commando infantry_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_imra_agotic = {
+		name = "Imra Agotić"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Imra_Agotic.dds"
+				small = "gfx/leaders/CRO/small/Imra_Agotic_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = imra_agotic
+			ledger = air
+			traits = { air_high_command_interception_1 }
+			visible = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2003.1.1 } has_idea = imra_agotic } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2003.1.1 } has_idea = imra_agotic } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_marijan_marekovic = {
+		name = "Marijan Mareković"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Marijan_Marekovic.dds"
+				small = "gfx/leaders/CRO/small/Marijan_Marekovic_small.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = marijan_marekovic
+			traits = { army_chief_organizational_1 }
+			visible = { NOT = { date < 2002.12.27 } }
+			available = { hidden_trigger = { NOT = { date < 2002.12.27 } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_milenko_filipovic = {
+		name = "Milenko Filipović"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Milenko_Filipovic.dds"
+				small = "gfx/leaders/CRO/small/Milenko_Filipovic_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { commando_officer commando }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	CRO_franjo_feldi = {
+		name = "Franjo Feldi"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Franjo_Feldi.dds"
+				small = "gfx/leaders/CRO/small/Franjo_Feldi_small.dds"
+			}
+		}
+	}
+	CRO_jozo_milicevic = {
+		name = "Jozo Miličević"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Jozo_Milicevic.dds"
+				small = "gfx/leaders/CRO/small/Jozo_Milicevic_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_davorin_kajic = {
+		name = "Davorin Kajić"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/fallback_portraits/navy.dds"
+				small = "gfx/leaders/CRO/fallback_portraits/navy_small.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = davorin_kajic
+			ledger = navy
+			traits = { navy_chief_reform_1 }
+			visible = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2003.1.1 } has_idea = davorin_kajic } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2003.1.1 } has_idea = davorin_kajic } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_mate_lausic = {
+		name = "Mate Laušić"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Mate_Lausic.dds"
+				small = "gfx/leaders/CRO/small/Mate_Lausic_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = mate_lausic
+			ledger = army
+			traits = { army_chief_organizational_2 }
+			visible = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2002.12.30 } has_idea = mate_lausic } }
+			available = { hidden_trigger = { OR = { AND = { NOT = { date < 2000.1.1 } date < 2002.12.30 } has_idea = mate_lausic } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_mladen_kruljac = {
+		name = "Mladen Kruljac"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Mladen_Kruljac.dds"
+				small = "gfx/leaders/CRO/small/Mladen_Kruljac_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = mladen_kruljac
+			traits = { army_chief_organizational_1 }
+			visible = { NOT = { date < 2007.4.1 } }
+			available = { hidden_trigger = { NOT = { date < 2007.4.1 } } }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	CRO_mile_cuk = {
+		name = "Mile Ćuk"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/fallback_portraits/army.dds"
+				small = "gfx/leaders/CRO/fallback_portraits/army_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { commando_officer organizer commando }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	CRO_zvonimir_skender = {
+		name = "Zvonimir Skender"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Zvonimir_Skender.dds"
+				small = "gfx/leaders/CRO/small/Zvonimir_Skender_small.dds"
+			}
+		}
+	}
+	CRO_josip_stojkovic = {
+		name = "Josip Stojković"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Josip_Stojkovic.dds"
+				small = "gfx/leaders/CRO/small/Josip_Stojkovic_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer infantry_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	CRO_milivoj_petkovic = {
+		name = "Milivoj Petković"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Milivoj_Petkovic.dds"
+				small = "gfx/leaders/CRO/small/Milivoj_Petkovic_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	CRO_darko_grdic = {
+		name = "Darko Grdić"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Darko_Grdic.dds"
+				small = "gfx/leaders/CRO/small/Darko_Grdic_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = darko_grdic
+			ledger = army
+			traits = {
+				army_chief_organizational_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+			visible = {
+				NOT = {
+					date < 2012.7.12
+				}
+				has_country_flag = CRO_darko_grdic_personnel_unlocked
+			}
+			available = {
+				hidden_trigger = {
+					NOT = {
+						date < 2012.7.12
+					}
+					has_country_flag = CRO_darko_grdic_personnel_unlocked
+				}
+			}
+		}
+	}
+	CRO_kresimir_kaspar = {
+		name = "Krešimir Kašpar"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Kresimir_Kaspar.dds"
+				small = "gfx/leaders/CRO/small/Kresimir_Kaspar_small.dds"
+			}
+		}
+	}
+	CRO_josip_zvirotic = {
+		name = "Josip Zvirotić"
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRO/Josip_Zvirotic.dds"
+				small = "gfx/leaders/CRO/small/Josip_Zvirotic_small.dds"
+			}
+		}
+	}
+}

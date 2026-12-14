@@ -1,0 +1,446 @@
+CRO_HISTORICAL_plan = {
+	allowed = { original_tag = CRO }
+	name = "Croatian Recovery and Western Integration"
+	desc = "Consolidate parliamentary democracy, rebuild after the war, and pursue NATO and EU membership."
+
+	enable = {
+		CRO_historical_ai_context = yes
+		CRO_ai_historical_path = yes
+		NOT = { has_completed_focus = CRO_the_parliamentary_crisis }
+	}
+	abort = { CRO_historical_ai_context = no }
+
+	ai_national_focuses = {
+		CRO_the_end_of_the_tudman_era
+		CRO_a_cabinet_on_borrowed_time
+		CRO_the_price_of_privatization
+		CRO_what_the_war_left_behind
+		CRO_the_third_of_january
+		CRO_democracy_holds
+		CRO_a_republic_on_new_terms
+		CRO_renew_diplomatic_ties
+		CRO_cooperate_with_the_hague
+		CRO_define_croatias_foreign_policy
+		CRO_look_to_the_west
+		CRO_rebuild_the_economy
+		CRO_survey_the_war_damage
+		CRO_the_balkan_question
+		CRO_defuse_the_powder_keg
+		CRO_affirm_the_dayton_accords
+		CRO_attract_western_investment
+		CRO_prepare_for_nato_accession
+		CRO_the_zagreb_summit
+		CRO_join_the_world_trade_organization
+		CRO_the_road_to_brussels
+		CRO_adopt_nato_military_standards
+		CRO_clear_the_minefields
+		CRO_rebuild_the_hinterland
+		CRO_a_way_home
+		CRO_slavonian_rail_links
+		CRO_reopen_knins_bolt_works
+		CRO_reconnect_the_counties
+		CRO_the_privatization_files
+		CRO_settle_disputed_sales
+		CRO_auction_state_holdings
+		CRO_who_owns_what
+		CRO_invest_in_recovery
+		CRO_the_dalmatina_motorway
+		CRO_legacy_of_the_homeland_war
+		CRO_the_croatian_army
+		CRO_professional_army
+		CRO_petar_zrinski_officer_school
+		CRO_the_lessons_of_oluja
+		CRO_expand_hs_produkt
+		CRO_develop_the_vhs_rifles
+		CRO_expand_duro_dakovic
+		CRO_standardize_defence_contracts
+		CRO_dok_ing_engineering_vehicles
+		CRO_streamline_production
+		CRO_the_croatian_air_force
+		CRO_expand_ztc
+		CRO_overhaul_the_mig_21_fleet
+		CRO_national_radar_network
+		CRO_layered_air_defence
+		CRO_the_croatian_navy
+		CRO_expand_split_naval_base
+		CRO_adriatic_readiness_exercises
+	}
+
+	focus_factors = {
+		CRO_amend_the_election_law = 5
+		CRO_socijaldemokratska_partija_hrvatske = 5
+		CRO_follow_the_money = 5
+		CRO_protect_judicial_independence = 5
+		CRO_give_uskok_teeth = 5
+		CRO_publish_public_contracts = 5
+		CRO_safeguard_the_rule_of_law = 5
+		CRO_the_parliamentary_crisis = 0
+		CRO_protect_our_generals = 0
+		CRO_look_to_the_east = 0
+		CRO_maintain_regional_neutrality = 0
+		CRO_defend_croatias_interests = 0
+		CRO_resolve_the_piran_dispute = 0
+		CRO_retain_the_territorial_reserve = 0
+		CRO_the_state_under_arms = 0
+	}
+
+	weight = { factor = 1.0 }
+}
+
+CRO_SOVEREIGN_plan = {
+	allowed = { original_tag = CRO }
+	name = "Sovereign Croatia"
+	desc = "Preserve parliamentary democracy, refuse Hague cooperation, and build an independent defence."
+
+	enable = {
+		CRO_historical_ai_context = yes
+		CRO_ai_sovereign_path = yes
+		NOT = {
+			OR = {
+				has_completed_focus = CRO_the_parliamentary_crisis
+				has_completed_focus = CRO_look_to_the_west
+			}
+		}
+	}
+	abort = { CRO_historical_ai_context = no }
+
+	ai_national_focuses = {
+		CRO_the_end_of_the_tudman_era
+		CRO_a_cabinet_on_borrowed_time
+		CRO_the_price_of_privatization
+		CRO_what_the_war_left_behind
+		CRO_the_third_of_january
+		CRO_democracy_holds
+		CRO_a_republic_on_new_terms
+		CRO_renew_diplomatic_ties
+		CRO_protect_our_generals
+		CRO_define_croatias_foreign_policy
+		CRO_the_balkan_question
+		CRO_maintain_regional_neutrality
+		CRO_rebuild_the_economy
+		CRO_survey_the_war_damage
+		CRO_clear_the_minefields
+		CRO_rebuild_the_hinterland
+		CRO_a_way_home
+		CRO_slavonian_rail_links
+		CRO_reopen_knins_bolt_works
+		CRO_reconnect_the_counties
+		CRO_the_privatization_files
+		CRO_prosecute_asset_stripping
+		CRO_recover_and_reinvest
+		CRO_who_owns_what
+		CRO_invest_in_recovery
+		CRO_legacy_of_the_homeland_war
+		CRO_the_croatian_army
+		CRO_retain_the_territorial_reserve
+		CRO_strengthen_the_reserves
+		CRO_the_lessons_of_oluja
+		CRO_expand_hs_produkt
+		CRO_develop_the_vhs_rifles
+		CRO_expand_duro_dakovic
+		CRO_develop_the_m_95_degman
+		CRO_standardize_defence_contracts
+		CRO_dok_ing_engineering_vehicles
+		CRO_streamline_production
+		CRO_the_croatian_air_force
+		CRO_national_radar_network
+		CRO_layered_air_defence
+		CRO_the_croatian_navy
+		CRO_expand_split_naval_base
+		CRO_adriatic_readiness_exercises
+		CRO_build_the_fleet_at_home
+		CRO_develop_the_omis_class
+		CRO_join_the_world_trade_organization
+	}
+
+	focus_factors = {
+		CRO_amend_the_election_law = 5
+		CRO_the_parliamentary_crisis = 0
+		CRO_cooperate_with_the_hague = 0
+		CRO_look_to_the_west = 0
+		CRO_look_to_the_east = 0
+		CRO_prepare_for_nato_accession = 0
+		CRO_the_road_to_brussels = 0
+		CRO_defuse_the_powder_keg = 0
+		CRO_defend_croatias_interests = 0
+		CRO_professional_army = 0
+		CRO_the_state_under_arms = 0
+	}
+
+	weight = { factor = 1.0 }
+}
+
+CRO_NATIONALIST_plan = {
+	allowed = { original_tag = CRO }
+	name = "Nationalist Croatia"
+	desc = "Bring the nationalist opposition to power, rebuild the economy, mobilize the army, and press regional claims."
+
+	enable = {
+		CRO_independent_ai_context = yes
+		CRO_ai_nationalist_path = yes
+		NOT = {
+			OR = {
+				has_completed_focus = CRO_democracy_holds
+				has_completed_focus = CRO_the_forgotten_vote
+			}
+		}
+	}
+	abort = { CRO_independent_ai_context = no }
+
+	ai_national_focuses = {
+		CRO_the_end_of_the_tudman_era
+		CRO_a_cabinet_on_borrowed_time
+		CRO_the_price_of_privatization
+		CRO_what_the_war_left_behind
+		CRO_the_third_of_january
+		CRO_the_parliamentary_crisis
+		CRO_the_right_breaks_ranks
+		CRO_mobilize_the_veterans
+		CRO_recruit_hdz_defectors
+		CRO_win_over_slavonija
+		CRO_the_sovereignty_campaign
+		CRO_croatian_industry_first
+		CRO_civil_service_guarantees
+		CRO_draft_a_transition_budget
+		CRO_a_reckoning_in_the_sabor
+		CRO_zagreb_under_orders
+		CRO_counties_under_zagreb
+		CRO_emergency_cabinet_powers
+		CRO_coordinate_county_police
+		CRO_secure_fuel_supplies
+		CRO_sabor_budget_vote
+		CRO_equip_the_strategic_reserve
+		CRO_secure_the_cabinet
+		CRO_rebuild_the_economy
+		CRO_survey_the_war_damage
+		CRO_clear_the_minefields
+		CRO_rebuild_the_hinterland
+		CRO_a_way_home
+		CRO_slavonian_rail_links
+		CRO_reopen_knins_bolt_works
+		CRO_reconnect_the_counties
+		CRO_the_privatization_files
+		CRO_prosecute_asset_stripping
+		CRO_recover_and_reinvest
+		CRO_who_owns_what
+		CRO_invest_in_recovery
+		CRO_legacy_of_the_homeland_war
+		CRO_the_croatian_army
+		CRO_the_state_under_arms
+		CRO_expand_the_guards_brigades
+		CRO_the_lessons_of_oluja
+		CRO_expand_duro_dakovic
+		CRO_expand_hs_produkt
+		CRO_develop_the_vhs_rifles
+		CRO_standardize_defence_contracts
+		CRO_dok_ing_engineering_vehicles
+		CRO_streamline_production
+		CRO_armoured_tactics
+		CRO_the_croatian_air_force
+		CRO_national_radar_network
+		CRO_layered_air_defence
+		CRO_the_croatian_navy
+		CRO_expand_split_naval_base
+		CRO_adriatic_readiness_exercises
+		CRO_the_sarajevo_question
+		CRO_liberate_the_bosnian_croats
+		CRO_the_herzegovina_declaration
+		CRO_reopen_the_piran_dispute
+		CRO_an_ultimatum_to_ljubljana
+		CRO_ljubljana_settlement
+		CRO_remember_vukovar
+		CRO_mobilize_the_danube_front
+		CRO_the_belgrade_offensive
+	}
+
+	focus_factors = {
+		CRO_develop_the_m_95_degman = 5
+		CRO_retain_the_territorial_reserve = 0
+		CRO_professional_army = 0
+		CRO_democracy_holds = 0
+		CRO_the_forgotten_vote = 0
+		CRO_respect_bosnias_sovereignty = 0
+		CRO_keep_the_adriatic_peace = 0
+		CRO_respect_serbias_sovereignty = 0
+	}
+
+	weight = { factor = 1.0 }
+}
+
+CRO_SOCIALIST_plan = {
+	allowed = { original_tag = CRO }
+	name = "Independent Socialist Croatia"
+	desc = "Bring the socialist opposition to power and develop an independent worker-led economy."
+
+	enable = {
+		CRO_independent_ai_context = yes
+		CRO_ai_socialist_path = yes
+		NOT = {
+			OR = {
+				has_completed_focus = CRO_democracy_holds
+				has_completed_focus = CRO_the_right_breaks_ranks
+				has_completed_focus = CRO_proclaim_yugoslavia
+			}
+		}
+	}
+	abort = { CRO_independent_ai_context = no }
+
+	ai_national_focuses = {
+		CRO_the_end_of_the_tudman_era
+		CRO_a_cabinet_on_borrowed_time
+		CRO_the_price_of_privatization
+		CRO_what_the_war_left_behind
+		CRO_the_third_of_january
+		CRO_the_parliamentary_crisis
+		CRO_the_forgotten_vote
+		CRO_build_a_workers_front
+		CRO_rebuild_the_socialist_left
+		CRO_hrvatska_ljevica
+		CRO_organize_in_slavonija
+		CRO_name_the_profiteers
+		CRO_the_general_strike
+		CRO_form_a_workers_government
+		CRO_public_ownership_programme
+		CRO_restore_workers_councils
+		CRO_fund_veterans_benefits
+		CRO_guarantee_the_social_wage
+		CRO_socialist_constitution
+		CRO_croatias_socialist_road
+		CRO_equip_zagrebs_toolmakers
+		CRO_open_the_adriatic_markets
+		CRO_independent_socialist_croatia
+		CRO_rebuild_the_economy
+		CRO_survey_the_war_damage
+		CRO_clear_the_minefields
+		CRO_rebuild_the_hinterland
+		CRO_a_way_home
+		CRO_slavonian_rail_links
+		CRO_reopen_knins_bolt_works
+		CRO_reconnect_the_counties
+		CRO_the_privatization_files
+		CRO_prosecute_asset_stripping
+		CRO_recover_and_reinvest
+		CRO_who_owns_what
+		CRO_invest_in_recovery
+		CRO_legacy_of_the_homeland_war
+		CRO_the_croatian_army
+		CRO_retain_the_territorial_reserve
+		CRO_strengthen_the_reserves
+		CRO_the_lessons_of_oluja
+		CRO_expand_hs_produkt
+		CRO_develop_the_vhs_rifles
+		CRO_expand_duro_dakovic
+		CRO_standardize_defence_contracts
+		CRO_dok_ing_engineering_vehicles
+		CRO_streamline_production
+		CRO_the_croatian_air_force
+		CRO_national_radar_network
+		CRO_layered_air_defence
+		CRO_the_croatian_navy
+		CRO_expand_split_naval_base
+		CRO_adriatic_readiness_exercises
+		CRO_build_the_fleet_at_home
+		CRO_develop_the_omis_class
+	}
+
+	focus_factors = {
+		CRO_democracy_holds = 0
+		CRO_the_right_breaks_ranks = 0
+		CRO_zagreb_initiative = 0
+	}
+
+	weight = { factor = 1.0 }
+}
+
+CRO_FEDERATION_plan = {
+	allowed = { original_tag = CRO }
+	name = "Restore Yugoslavia"
+	desc = "Create a workers' government and seek a new Yugoslav federation through negotiated ratification."
+
+	enable = {
+		CRO_independent_ai_context = yes
+		CRO_ai_federation_path = yes
+		NOT = {
+			OR = {
+				has_completed_focus = CRO_democracy_holds
+				has_completed_focus = CRO_the_right_breaks_ranks
+				has_completed_focus = CRO_croatias_socialist_road
+			}
+		}
+	}
+	abort = { CRO_independent_ai_context = no }
+
+	ai_national_focuses = {
+		CRO_the_end_of_the_tudman_era
+		CRO_a_cabinet_on_borrowed_time
+		CRO_the_price_of_privatization
+		CRO_what_the_war_left_behind
+		CRO_the_third_of_january
+		CRO_the_parliamentary_crisis
+		CRO_the_forgotten_vote
+		CRO_build_a_workers_front
+		CRO_rebuild_the_socialist_left
+		CRO_hrvatska_ljevica
+		CRO_organize_in_slavonija
+		CRO_name_the_profiteers
+		CRO_the_general_strike
+		CRO_form_a_workers_government
+		CRO_public_ownership_programme
+		CRO_restore_workers_councils
+		CRO_fund_veterans_benefits
+		CRO_guarantee_the_social_wage
+		CRO_socialist_constitution
+		CRO_zagreb_initiative
+		CRO_renew_yugoslav_exchanges
+		CRO_take_control_of_hrt
+		CRO_zagreb_conference
+		CRO_ratify_the_zagreb_charter
+		CRO_rewrite_the_homeland_war
+		CRO_placate_the_veterans
+		CRO_negotiate_the_federal_terms
+		CRO_revisit_the_1991_referendum
+		CRO_seek_federal_ratification
+		CRO_rebuild_the_economy
+		CRO_survey_the_war_damage
+		CRO_clear_the_minefields
+		CRO_rebuild_the_hinterland
+		CRO_a_way_home
+		CRO_slavonian_rail_links
+		CRO_reopen_knins_bolt_works
+		CRO_reconnect_the_counties
+		CRO_the_privatization_files
+		CRO_prosecute_asset_stripping
+		CRO_recover_and_reinvest
+		CRO_who_owns_what
+		CRO_invest_in_recovery
+		CRO_legacy_of_the_homeland_war
+		CRO_the_croatian_army
+		CRO_retain_the_territorial_reserve
+		CRO_strengthen_the_reserves
+		CRO_the_lessons_of_oluja
+		CRO_expand_hs_produkt
+		CRO_develop_the_vhs_rifles
+		CRO_expand_duro_dakovic
+		CRO_standardize_defence_contracts
+		CRO_dok_ing_engineering_vehicles
+		CRO_streamline_production
+		CRO_the_croatian_air_force
+		CRO_national_radar_network
+		CRO_layered_air_defence
+		CRO_the_croatian_navy
+		CRO_expand_split_naval_base
+		CRO_adriatic_readiness_exercises
+		CRO_build_the_fleet_at_home
+		CRO_develop_the_omis_class
+		CRO_proclaim_yugoslavia
+		CRO_seat_the_federal_assembly
+	}
+
+	focus_factors = {
+		CRO_democracy_holds = 0
+		CRO_the_right_breaks_ranks = 0
+		CRO_croatias_socialist_road = 0
+	}
+
+	weight = { factor = 1.0 }
+}

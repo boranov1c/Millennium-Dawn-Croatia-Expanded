@@ -1,0 +1,42 @@
+defined_text = {
+	name = GetCROZagrebStatus
+	text = {
+		trigger = { NOT = { CRO_zagreb_conference_eligible = yes } }
+		localization_key = CRO_zagreb_status_unavailable
+	}
+	text = {
+		trigger = { CRO_ratified_federal_partner = yes }
+		localization_key = CRO_zagreb_status_ratified
+	}
+	text = {
+		trigger = { has_country_flag = CRO_federal_terms_ratified has_war = yes }
+		localization_key = CRO_zagreb_status_ratified_at_war
+	}
+	text = {
+		trigger = { has_country_flag = CRO_federal_ratification_pending }
+		localization_key = CRO_zagreb_status_ratification_pending
+	}
+	text = {
+		trigger = { CRO_federal_ratification_eligible = yes CRO_ready_for_federal_union = yes }
+		localization_key = CRO_zagreb_status_ready
+	}
+	text = {
+		trigger = { CRO_zagreb_charter_partner = yes has_war = yes }
+		localization_key = CRO_zagreb_status_charter_at_war
+	}
+	text = {
+		trigger = { CRO_zagreb_charter_partner = yes }
+		localization_key = CRO_zagreb_status_charter
+	}
+	text = {
+		trigger = { has_country_flag = CRO_charter_invitation_pending }
+		localization_key = CRO_zagreb_status_invited
+	}
+	text = {
+		trigger = { has_country_flag = CRO_charter_invitation_cooldown }
+		localization_key = CRO_zagreb_status_declined
+	}
+	text = {
+		localization_key = CRO_zagreb_status_no_charter
+	}
+}

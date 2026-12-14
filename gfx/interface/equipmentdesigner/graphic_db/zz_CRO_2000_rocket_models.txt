@@ -1,0 +1,26 @@
+CRO = {
+	medium_tank_rocket_chassis_0 = {
+		pool = {
+			weight = 100
+			models = { "SOV_ural_entity" }
+		}
+	}
+	medium_tank_rocket_chassis_1 = {
+		pool = {
+			weight = 100
+			models = { "SOV_ural_entity" }
+		}
+	}
+	SP_R_arty_0 = {
+		pool = {
+			weight = 100
+			models = { "SOV_ural_entity" }
+		}
+	}
+	SP_R_arty_1 = {
+		pool = {
+			weight = 100
+			models = { "SOV_ural_entity" }
+		}
+	}
+}

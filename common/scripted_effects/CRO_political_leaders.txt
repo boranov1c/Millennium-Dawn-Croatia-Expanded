@@ -1,0 +1,850 @@
+set_leader_CRO = {
+	if = {
+		limit = { check_variable = { ruling_party = 1 } }
+		if = {
+			limit = {
+				has_country_flag = CRO_january_2000_pending_handover
+				NOT = { has_country_flag = CRO_january_2000_aborted }
+				date > 1999.12.31
+				date < 2000.1.28
+			}
+			CRO_create_matesa_profile = yes
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { date < 2000.4.30 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Vladimir Šeks"
+				picture = "gfx/leaders/CRO/vladimir_seks.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2000.4.30 } date < 2009.7.1 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivo Sanader"
+				picture = "gfx/leaders/CRO/ivo_sanader.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2009.7.1 } date < 2012.5.20 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Jadranka Kosor"
+				picture = "gfx/leaders/CRO/jadranka_kosor.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2012.5.20 } date < 2016.6.21 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Tomislav Karamarko"
+				picture = "gfx/leaders/CRO/tomislav_karamarko.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.6.21 } date < 2016.7.17 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Milijan Brkić"
+				picture = "gfx/leaders/CRO/milijan_brkic.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.7.17 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Andrej Plenković"
+				picture = "gfx/leaders/CRO/andrej_plenkovic_restyled.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { conservatism_leader = 6 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 2 } }
+		if = {
+			limit = { date < 2001.7.11 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Dražen Budiša"
+				picture = "gfx/leaders/CRO/drazen_budisa.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2001.7.11 } date < 2002.2.2 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Jozo Radoš"
+				picture = "gfx/leaders/CRO/jozo_rados.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2002.2.2 } date < 2003.12.17 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Dražen Budiša"
+				picture = "gfx/leaders/CRO/drazen_budisa.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2003.12.17 } date < 2006.2.11 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Čehok"
+				picture = "gfx/leaders/CRO/ivan_cehok.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2006.2.11 } date < 2009.11.15 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Đurđa Adlešić"
+				picture = "gfx/leaders/CRO/durda_adlesic.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2009.11.15 } date < 2019.11.16 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Darinko Kosor"
+				picture = "gfx/leaders/CRO/darinko_kosor.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 6 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2019.11.16 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Dario Hrebak"
+				picture = "gfx/leaders/CRO/dario_hrebak.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { liberalism_leader = 7 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 3 } }
+		if = {
+			limit = { date < 2007.4.11 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivica Račan"
+				picture = "gfx/leaders/CRO/ivica_racan.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2007.4.11 } date < 2007.6.2 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Željka Antunović"
+				picture = "gfx/leaders/CRO/zeljka_antunovic.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2007.6.2 } date < 2016.11.26 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Zoran Milanović"
+				picture = "gfx/leaders/CRO/zoran_milanovic.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.11.26 } date < 2020.7.6 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Davor Bernardić"
+				picture = "gfx/leaders/CRO/davor_bernardic.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2020.7.6 } date < 2020.10.3 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Zlatko Komadina"
+				picture = "gfx/leaders/CRO/zlatko_komadina.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2020.10.3 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Peđa Grbin"
+				picture = "gfx/leaders/CRO/peda_grbin.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { socialism_leader = 6 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 4 } }
+		if = {
+			limit = { date < 2004.4.6 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Stipe Šuvar"
+				picture = "gfx/leaders/CRO/stipe_suvar.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2004.4.6 } date < 2012.12.15 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Plješa"
+				picture = "gfx/leaders/CRO/ivan_pljesa.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2012.12.15 } date < 2016.12.2 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Vladimir Kapuralin"
+				picture = "gfx/leaders/CRO/vladimir_kapuralin.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.12.2 } date < 2021.6.26 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Vlado Bušić"
+				picture = "gfx/leaders/CRO/vlado_busic.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2021.6.26 } date < 2022.3.26 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Kristofor Štokić"
+				picture = "gfx/leaders/CRO/kristofor_stokic.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2022.3.26 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ranko Adorić"
+				picture = "gfx/leaders/CRO/ranko_adoric.dds"
+				ideology = communist_state
+				traits = { emerging_communist_state }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { communist_state_leader = 6 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 5 } }
+		if = {
+			limit = { NOT = { date < 2016.7.2 } check_variable = { anarchist_communism_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Lovrinović"
+				picture = "gfx/leaders/CRO/ivan_lovrinovic.dds"
+				ideology = anarchist_communism
+				traits = { emerging_anarchist_communism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { anarchist_communism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 6 } }
+		if = {
+			limit = { NOT = { date < 2014.8.31 } check_variable = { Conservative_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Vilibor Sinčić"
+				picture = "gfx/leaders/CRO/ivan_vilibor_sincic.dds"
+				ideology = Conservative
+				traits = { emerging_Conservative }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Conservative_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 14 } }
+		if = {
+			limit = { date < 2001.11.20 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Marko Veselica"
+				picture = "gfx/leaders/CRO/marko_veselica.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_conservatism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2001.11.20 } date < 2004.6.26 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Anto Kovačević"
+				picture = "gfx/leaders/CRO/anto_kovacevic.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_conservatism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2004.6.26 } date < 2007.1.1 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Petar Ćurlin"
+				picture = "gfx/leaders/CRO/petar_curlin.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_conservatism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 16 } }
+		if = {
+			limit = { NOT = { date < 2012.11.17 } date < 2025.11.8 check_variable = { Neutral_Libertarian_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Božo Petrov"
+				picture = "gfx/leaders/CRO/bozo_petrov.dds"
+				ideology = Neutral_Libertarian
+				traits = { neutrality_Neutral_Libertarian }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_Libertarian_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 17 } }
+		if = {
+			limit = { date < 2005.12.17 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Zlatko Tomčić"
+				picture = "gfx/leaders/CRO/zlatko_tomcic.dds"
+				ideology = Neutral_green
+				traits = { neutrality_Neutral_green }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_green_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2005.12.17 } date < 2012.1.28 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Josip Friščić"
+				picture = "gfx/leaders/CRO/josip_friscic.dds"
+				ideology = Neutral_green
+				traits = { neutrality_Neutral_green }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_green_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2012.1.28 } date < 2016.3.19 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Branko Hrg"
+				picture = "gfx/leaders/CRO/branko_hrg.dds"
+				ideology = Neutral_green
+				traits = { neutrality_Neutral_green }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_green_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.3.19 } date < 2025.12.20 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Krešo Beljak"
+				picture = "gfx/leaders/CRO/kreso_beljak.dds"
+				ideology = Neutral_green
+				traits = { neutrality_Neutral_green }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_green_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2025.12.20 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Darko Vuletić"
+				picture = "gfx/leaders/CRO/darko_vuletic.dds"
+				ideology = Neutral_green
+				traits = { neutrality_Neutral_green }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Neutral_green_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 18 } }
+		if = {
+			limit = { NOT = { date < 2015.3.28 } date < 2021.2.28 check_variable = { neutral_Social_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Milan Bandić"
+				picture = "gfx/leaders/CRO/milan_bandic.dds"
+				ideology = neutral_Social
+				traits = { neutrality_neutral_Social }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { neutral_Social_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 20 } }
+		if = {
+			limit = { date < 2009.11.7 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Anto Đapić"
+				picture = "gfx/leaders/CRO/anto_dapic.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Populism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2009.11.7 } date < 2017.2.25 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Daniel Srb"
+				picture = "gfx/leaders/CRO/daniel_srb.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Populism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2017.2.25 } date < 2020.12.5 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Karlo Starčević"
+				picture = "gfx/leaders/CRO/karlo_starcevic.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Populism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2020.12.5 } date < 2024.11.23 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Nikica Augustinović"
+				picture = "gfx/leaders/CRO/nikica_augustinovic.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Populism_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2024.11.23 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Marina Logarušić"
+				picture = "gfx/leaders/CRO/marina_logarusic.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Populism_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 21 } }
+		if = {
+			limit = { date < 2003.1.18 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Gabelica"
+				picture = "gfx/leaders/CRO/ivan_gabelica.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2003.1.18 } date < 2005.4.15 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Luka Podrug"
+				picture = "gfx/leaders/CRO/luka_podrug.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2005.4.15 } date < 2005.10.22 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Tadija Barun"
+				picture = "gfx/leaders/CRO/fallback_portraits/civilian.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 3 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2005.10.22 } date < 2016.2.15 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Josip Miljak"
+				picture = "gfx/leaders/CRO/josip_miljak.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 4 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.2.15 } date < 2016.6.11 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Frano Čirko"
+				picture = "gfx/leaders/CRO/frano_cirko.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 5 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.6.11 } date < 2016.10.1 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Ivan Pandža"
+				picture = "gfx/leaders/CRO/ivan_pandza.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 6 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.10.1 } date < 2023.2.4 }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Davor Trbuha"
+				picture = "gfx/leaders/CRO/davor_trbuha.dds"
+				ideology = Nat_Fascism
+				traits = { nationalist_Nat_Fascism }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Fascism_leader = 7 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 22 } }
+		if = {
+			limit = { date < 2016.3.1 check_variable = { Nat_Autocracy_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			if = {
+				limit = { has_country_leader = { character = CRO_davor_domazet_loso ruling_only = no } }
+				promote_character = CRO_davor_domazet_loso
+			}
+			else = {
+				add_country_leader_role = {
+					character = CRO_davor_domazet_loso
+					promote_leader = yes
+					country_leader = {
+						ideology = Nat_Autocracy
+						traits = { nationalist_Nat_Autocracy }
+					}
+				}
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Autocracy_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+		else_if = {
+			limit = { NOT = { date < 2016.3.1 } check_variable = { Nat_Autocracy_leader < 2 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			if = {
+				limit = { has_country_leader = { character = CRO_mirko_sundov ruling_only = no } }
+				promote_character = CRO_mirko_sundov
+			}
+			else = {
+				add_country_leader_role = {
+					character = CRO_mirko_sundov
+					promote_leader = yes
+					country_leader = {
+						ideology = Nat_Autocracy
+						traits = { nationalist_Nat_Autocracy }
+					}
+				}
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Nat_Autocracy_leader = 2 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { ruling_party = 23 } }
+		if = {
+			limit = { date < 2011.7.4 check_variable = { Monarchist_leader < 1 } }
+			hidden_effect = { CRO_preserve_military_political_identity = yes }
+			create_country_leader = {
+				name = "Otto Von Habsburg"
+				picture = "gfx/leaders/CRO/otona_habsburskog.dds"
+				ideology = Monarchist
+				traits = { nationalist_Monarchist }
+			}
+			if = {
+				limit = { NOT = { has_country_flag = do_not_retire } }
+				set_variable = { Monarchist_leader = 1 }
+			}
+			set_temp_variable = { b = 1 }
+		}
+	}
+}

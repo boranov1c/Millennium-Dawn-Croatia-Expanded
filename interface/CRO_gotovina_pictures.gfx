@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_gotovina_case_portrait"
+		texturefile = "gfx/interface/decisions/croatia/gotovina_case_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gotovina_tenerife_arrest"
+		texturefile = "gfx/event_pictures/croatia/gotovina_tenerife_arrest.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gotovina_transfer_flight"
+		texturefile = "gfx/event_pictures/croatia/gotovina_transfer_flight.dds"
+	}
+	spriteType = {
+		name = "GFX_CRO_gotovina_homecoming"
+		texturefile = "gfx/event_pictures/croatia/gotovina_homecoming.dds"
+	}
+}

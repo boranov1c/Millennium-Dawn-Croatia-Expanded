@@ -1,0 +1,227 @@
+add_namespace = CRO_focus_politics
+
+country_event = {
+	id = CRO_focus_politics.3
+	title = CRO_focus_politics.3.t
+	desc = CRO_focus_politics.3.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+	trigger = {
+		CRO_zagreb_conference_eligible = yes
+		NOT = { has_country_flag = CRO_zagreb_conference_accepted }
+		FROM = { CRO_federation_negotiations_open = yes }
+	}
+
+	option = {
+		name = CRO_focus_politics.3.a
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.3.a executed"
+		clr_country_flag = CRO_charter_invitation_pending
+		if = {
+			limit = {
+				CRO_zagreb_conference_eligible = yes
+				NOT = { has_country_flag = CRO_zagreb_conference_accepted }
+				FROM = { CRO_federation_negotiations_open = yes }
+			}
+			set_country_flag = CRO_zagreb_conference_accepted
+			set_temp_variable = { temp_yugo_nost_gain = 5 }
+			add_yugo_nostalgia_effect = yes
+			if = {
+				limit = { FROM = { has_completed_focus = CRO_negotiate_the_federal_terms } }
+				add_opinion_modifier = { target = CRO modifier = CRO_federal_guarantees }
+			}
+			if = {
+				limit = { FROM = { has_completed_focus = CRO_ratify_the_zagreb_charter } }
+				add_opinion_modifier = { target = CRO modifier = mutual_trade_agreement }
+				FROM = { add_opinion_modifier = { target = ROOT modifier = mutual_trade_agreement } }
+			}
+			FROM = { country_event = CRO_focus_politics.4 }
+		}
+		ai_chance = {
+			base = 55
+			modifier = { add = 30 has_opinion = { target = CRO value > 25 } }
+			modifier = { factor = 0.3 has_opinion = { target = CRO value < -20 } }
+		}
+	}
+	option = {
+		name = CRO_focus_politics.3.b
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.3.b executed"
+		clr_country_flag = CRO_charter_invitation_pending
+		if = {
+			limit = {
+				CRO_zagreb_conference_eligible = yes
+				NOT = { has_country_flag = CRO_zagreb_conference_accepted }
+				FROM = { CRO_federation_negotiations_open = yes }
+			}
+			set_country_flag = { flag = CRO_charter_invitation_cooldown days = 90 value = 1 }
+			add_opinion_modifier = { target = CRO modifier = CRO_federal_distrust }
+			FROM = { country_event = CRO_focus_politics.5 }
+		}
+		ai_chance = {
+			base = 45
+			modifier = { factor = 0 has_opinion = { target = CRO value > 44 } }
+		}
+	}
+}
+
+country_event = {
+	id = CRO_focus_politics.4
+	title = CRO_focus_politics.4.t
+	desc = CRO_focus_politics.4.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+
+	option = { name = CRO_focus_politics.acknowledge }
+}
+
+country_event = {
+	id = CRO_focus_politics.5
+	title = CRO_focus_politics.5.t
+	desc = CRO_focus_politics.5.d
+	picture = GFX_treaty_rejected
+	is_triggered_only = yes
+
+	option = { name = CRO_focus_politics.acknowledge }
+}
+
+country_event = {
+	id = CRO_focus_politics.6
+	title = CRO_focus_politics.6.t
+	desc = CRO_focus_politics.6.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+	trigger = {
+		CRO_federal_ratification_eligible = yes
+		NOT = { has_country_flag = CRO_federal_terms_ratified }
+		FROM = { CRO_federation_negotiations_open = yes }
+	}
+
+	option = {
+		name = CRO_focus_politics.6.a
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.6.a executed"
+		clr_country_flag = CRO_federal_ratification_pending
+		if = {
+			limit = {
+				CRO_federal_ratification_eligible = yes
+				NOT = { has_country_flag = CRO_federal_terms_ratified }
+				FROM = { CRO_federation_negotiations_open = yes }
+			}
+			set_country_flag = CRO_federal_terms_ratified
+			FROM = { country_event = CRO_focus_politics.7 }
+		}
+		ai_chance = {
+			base = 20
+			modifier = { add = 30 has_opinion = { target = CRO value > 50 } }
+			modifier = { add = 25 sender_influence_higher_30 = yes }
+			modifier = { add = 25 check_variable = { yugo_nostalgia > 74 } }
+			modifier = { factor = 0.2 has_opinion = { target = CRO value < 0 } }
+		}
+	}
+	option = {
+		name = CRO_focus_politics.6.b
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.6.b executed"
+		clr_country_flag = CRO_federal_ratification_pending
+		if = {
+			limit = {
+				CRO_federal_ratification_eligible = yes
+				NOT = { has_country_flag = CRO_federal_terms_ratified }
+				FROM = { CRO_federation_negotiations_open = yes }
+			}
+			set_country_flag = { flag = CRO_federal_ratification_cooldown days = 90 value = 1 }
+			add_opinion_modifier = { target = CRO modifier = CRO_federal_distrust }
+			if = {
+				limit = { NOT = { has_country_flag = CRO_ratification_refusal_recorded } }
+				set_country_flag = CRO_ratification_refusal_recorded
+				FROM = { add_stability = -0.01 }
+			}
+			FROM = { country_event = CRO_focus_politics.8 }
+		}
+		ai_chance = {
+			base = 65
+			modifier = { factor = 0 CRO_ready_for_federal_union = yes }
+		}
+	}
+}
+
+country_event = {
+	id = CRO_focus_politics.7
+	title = CRO_focus_politics.7.t
+	desc = CRO_focus_politics.7.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+	option = { name = CRO_focus_politics.acknowledge }
+}
+
+country_event = {
+	id = CRO_focus_politics.8
+	title = CRO_focus_politics.8.t
+	desc = CRO_focus_politics.8.d
+	picture = GFX_treaty_rejected
+	is_triggered_only = yes
+	option = { name = CRO_focus_politics.acknowledge }
+}
+
+country_event = {
+	id = CRO_focus_politics.9
+	title = CRO_focus_politics.9.t
+	desc = CRO_focus_politics.9.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+
+	trigger = {
+		is_subject = no
+		NOT = { has_war_with = FROM }
+		FROM = { has_elections = yes }
+	}
+
+	option = {
+		name = CRO_focus_politics.9.a
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.9.a executed"
+		if = {
+			limit = {
+				is_subject = no
+				NOT = { has_war_with = FROM }
+				FROM = { has_elections = yes }
+			}
+			add_opinion_modifier = { target = FROM modifier = CRO_zagreb_trade_accord_opinion }
+			FROM = {
+				add_opinion_modifier = { target = ROOT modifier = CRO_zagreb_trade_accord_opinion }
+				country_event = { id = CRO_focus_politics.10 }
+			}
+			set_country_flag = { flag = CRO_zagreb_trade_signatory days = 1825 value = 1 }
+		}
+		ai_chance = {
+			base = 75
+			modifier = { factor = 0 has_opinion = { target = FROM value < -25 } }
+		}
+	}
+
+	option = {
+		name = CRO_focus_politics.9.b
+		log = "[GetDateText]: [This.GetName]: CRO_focus_politics.9.b executed"
+		FROM = { country_event = { id = CRO_focus_politics.11 } }
+		ai_chance = {
+			base = 25
+			modifier = { factor = 0 has_opinion = { target = FROM value > 24 } }
+		}
+	}
+}
+
+country_event = {
+	id = CRO_focus_politics.10
+	title = CRO_focus_politics.10.t
+	desc = CRO_focus_politics.10.d
+	picture = GFX_treaty
+	is_triggered_only = yes
+
+	option = { name = CRO_focus_politics.acknowledge }
+}
+
+country_event = {
+	id = CRO_focus_politics.11
+	title = CRO_focus_politics.11.t
+	desc = CRO_focus_politics.11.d
+	picture = GFX_treaty_rejected
+	is_triggered_only = yes
+
+	option = { name = CRO_focus_politics.acknowledge }
+}

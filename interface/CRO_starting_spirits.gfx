@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_CRO_spirit_homeland_war"
+		texturefile = "gfx/interface/ideas/croatia/CRO_spirit_homeland_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CRO_spirit_scars_of_privatization"
+		texturefile = "gfx/interface/ideas/croatia/CRO_spirit_scars_of_privatization.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CRO_spirit_long_way_home"
+		texturefile = "gfx/interface/ideas/croatia/CRO_spirit_long_way_home.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CRO_spirit_vatican_accords"
+		texturefile = "gfx/interface/ideas/croatia/CRO_spirit_vatican_accords.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CRO_spirit_hague_question"
+		texturefile = "gfx/interface/ideas/croatia/CRO_spirit_hague_question.dds"
+	}
+}

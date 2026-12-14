@@ -1,0 +1,189 @@
+CRO_prepare_rafale_export = {
+	FRA = {
+		create_equipment_variant = {
+				name = "Rafale C"
+				allow_without_tech = yes
+				obsolete = yes
+				type = medium_plane_fighter_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_a2a_hardpoint_2
+					fixed_gun_slot = weap_multi_gun_3
+					engine_type_slot = engine_jet_double_3
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_delta_canard
+					special_slot_type_1 = spec_countermeasures_2
+					special_slot_type_2 = empty
+					special_slot_type_3 = spec_redundant_2
+					special_slot_type_4 = spec_tgp_2
+					fixed_auxiliary_weapon_slot_1 = weap_mp_med_hardpoint_1
+					fixed_auxiliary_weapon_slot_2 = weap_a2a_hardpoint_2
+				}
+				upgrades = {
+					plane_bba_radar_upgrade = 2
+					plane_bba_engine_upgrade = 2
+				}
+				model = "FRA_medium_plane_fighter_airframe_2_entity"
+			icon = "GFX_FRA_MR_Fighter4_medium"
+		}
+	}
+}
+
+CRO_prepare_gripen_export = {
+	SWE = {
+		create_equipment_variant = {
+			name = "JAS 39 Gripen A/B"
+			icon = "gfx/interface/technologies/SWE/AIR/JAS-39A.dds"
+			allow_without_tech = yes
+			obsolete = yes
+			type = small_plane_strike_airframe_2
+			modules = {
+				fixed_main_weapon_slot = weap_mp_med_hardpoint_2
+				fixed_gun_slot = weap_multi_gun_1
+				fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+				engine_type_slot = engine_light_single_3
+				avionics_type_slot = avionics_manned_3
+				wingform_type_slot = wing_delta_canard
+				special_slot_type_1 = spec_countermeasures_2
+				special_slot_type_2 = spec_tgp_2
+				special_slot_type_3 = spec_refuel_1
+			}
+			upgrades = {
+				plane_bba_radar_upgrade = 4
+				plane_bba_engine_upgrade = 1
+			}
+			model = "SWE_JAS39_entity"
+			design_team = mio:SWE_saab_ab_manufacturer
+		}
+	}
+}
+
+CRO_prepare_f16_export = {
+	USA = {
+		create_equipment_variant = {
+				name = "F-16C Blk 50/52"
+				allow_without_tech = yes
+				obsolete = yes
+				type = small_plane_strike_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_mp_med_hardpoint_2
+					fixed_gun_slot = weap_multi_gun_2
+					fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+					engine_type_slot = engine_light_single_3
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_delta
+					special_slot_type_1 = spec_countermeasures_2
+					special_slot_type_2 = spec_tgp_2
+					special_slot_type_3 = empty
+				}
+				upgrades = {
+					plane_bba_radar_upgrade = 4
+					plane_bba_engine_upgrade = 3
+				}
+			icon = "GFX_USA_gen_4_light_medium"
+				model = "USA_small_plane_airframe_2_entity"
+		}
+	}
+}
+
+CRO_prepare_typhoon_export = {
+	ENG = {
+		create_equipment_variant = {
+				name = "Typhoon Tranche 1"
+				allow_without_tech = yes
+				obsolete = yes
+				type = medium_plane_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_mp_med_hardpoint_1
+					fixed_gun_slot = weap_multi_gun_1
+					engine_type_slot = engine_jet_double_3
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_delta_canard
+					special_slot_type_1 = spec_countermeasures_2
+					special_slot_type_2 = empty
+					special_slot_type_3 = spec_tgp_2
+					fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+					fixed_auxiliary_weapon_slot_2 = weap_mp_light_hardpoint_2
+				}
+			icon = "GFX_ENG_AS_Fighter3_medium"
+				model = "ENG_medium_plane_airframe_2_entity"
+		}
+	}
+}
+
+CRO_prepare_sufa_export = {
+	ISR = {
+		create_equipment_variant = {
+				name = "F-16I Sufa"
+				allow_without_tech = yes
+				obsolete = yes
+				type = small_plane_strike_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_mp_med_hardpoint_2
+					fixed_gun_slot = weap_multi_gun_2
+					fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+					engine_type_slot = engine_light_single_3
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_delta
+					special_slot_type_1 = spec_countermeasures_2
+					special_slot_type_2 = spec_tgp_2
+					special_slot_type_3 = empty
+				}
+				upgrades = {
+					plane_bba_radar_upgrade = 4
+					plane_bba_engine_upgrade = 4
+				}
+			icon = "GFX_ISR_MR_Fighter3_medium"
+				model = "ISR_F16I_entity"
+		}
+	}
+}
+
+CRO_prepare_kf16_export = {
+	KOR = {
+		create_equipment_variant = {
+				name = "KF-16C Blk 50/52"
+				allow_without_tech = yes
+				obsolete = yes
+				type = small_plane_strike_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_mp_med_hardpoint_2
+					fixed_gun_slot = weap_multi_gun_2
+					fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+					engine_type_slot = engine_light_single_3
+					avionics_type_slot = avionics_manned_3
+					wingform_type_slot = wing_delta
+					special_slot_type_1 = spec_countermeasures_2
+					special_slot_type_2 = spec_tgp_2
+					special_slot_type_3 = empty
+				}
+				upgrades = {
+					plane_bba_radar_upgrade = 4
+					plane_bba_engine_upgrade = 3
+				}
+			icon = "GFX_KOR_gen_4_light_medium"
+				model = "KOR_small_plane_airframe_2_entity"
+		}
+	}
+}
+
+CRO_prepare_fulcrum_export = {
+	SOV = {
+		create_equipment_variant = {
+				name = "MiG-29S Fulcrum"
+				icon = "gfx/interface/technologies/SOV/AIR/MiG-29S.dds"
+				allow_without_tech = yes
+				obsolete = yes
+				type = small_plane_strike_airframe_2
+				modules = {
+					fixed_main_weapon_slot = weap_mp_light_hardpoint_2
+					fixed_gun_slot = weap_multi_gun_3
+					fixed_auxiliary_weapon_slot_1 = weap_a2a_hardpoint_2
+					engine_type_slot = engine_light_double_2
+					avionics_type_slot = avionics_manned_2
+					wingform_type_slot = wing_swept
+					special_slot_type_1 = spec_countermeasures_1
+				}
+				model = "SOV_small_plane_airframe_2_entity"
+		}
+	}
+}

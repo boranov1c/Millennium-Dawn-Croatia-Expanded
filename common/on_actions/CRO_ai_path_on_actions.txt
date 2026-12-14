@@ -1,0 +1,48 @@
+on_actions = {
+	on_weekly_CRO = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					CRO_can_run_socialist_campaign = yes
+					NOT = { has_political_power < 25 }
+				}
+				log = "[GetDateText]: [Root.GetName]: AI workers campaign"
+				add_political_power = -25
+				CRO_run_socialist_campaign = yes
+			}
+			else_if = {
+				limit = {
+					is_ai = yes
+					CRO_can_run_nationalist_campaign = yes
+					NOT = { has_political_power < 25 }
+				}
+				log = "[GetDateText]: [Root.GetName]: AI sovereignty campaign"
+				add_political_power = -25
+				CRO_run_nationalist_campaign = yes
+			}
+		}
+	}
+
+	on_startup = {
+		effect = {
+			CRO = {
+				if = {
+					limit = {
+						exists = yes
+						has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+						NOT = { has_country_flag = CRO_ai_random_path_selected }
+					}
+					set_country_flag = CRO_ai_random_path_selected
+					random_list = {
+						40 = { set_country_flag = CRO_ai_random_historical }
+						20 = { set_country_flag = CRO_ai_random_sovereign }
+						15 = { set_country_flag = CRO_ai_random_nationalist }
+						15 = { set_country_flag = CRO_ai_random_socialist }
+						10 = { set_country_flag = CRO_ai_random_federation }
+					}
+				}
+			}
+		}
+	}
+}

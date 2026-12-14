@@ -1,0 +1,227 @@
+CRO_zagreb_diplomacy_category = {
+
+	CRO_fund_zagreb_development_agreement = {
+		icon = GFX_decision_balkan_fed_button
+		target_array = global.yugo_members
+		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_trigger = {
+			FROM = {
+				CRO_zagreb_conference_eligible = yes
+			}
+			OR = {
+				FROM = { NOT = { has_country_flag = CRO_federal_terms_ratified } }
+				AND = {
+					is_ai = yes
+					CRO_ai_federation_path = yes
+					check_variable = { yugo_nostalgia < 65 }
+				}
+			}
+		}
+		visible = { has_completed_focus = CRO_zagreb_conference }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_development_treasury_tt
+				check_variable = { var = treasury value = 0.25 compare = greater_than_or_equals }
+			}
+			FROM = {
+				custom_trigger_tooltip = {
+					tooltip = CRO_development_cooldown_tt
+					NOT = { has_country_flag = CRO_zagreb_development_cooldown }
+				}
+			}
+		}
+		cost = 30
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_fund_zagreb_development_agreement"
+			set_temp_variable = { treasury_change = -0.25 }
+			modify_treasury_effect = yes
+			set_temp_variable = { influence_target = FROM }
+			set_temp_variable = { percent_change = 8 }
+			change_influence_percentage = yes
+			FROM = {
+				hidden_effect = { set_country_flag = { flag = CRO_zagreb_development_cooldown days = 180 value = 1 } }
+				remove_opinion_modifier = { target = CRO modifier = CRO_federal_distrust }
+				add_opinion_modifier = { target = CRO modifier = CRO_zagreb_development_agreement }
+				set_temp_variable = { temp_yugo_nost_gain = 12 }
+				add_yugo_nostalgia_effect = yes
+			}
+			set_temp_variable = { temp_yugo_nost_gain = 2 }
+			add_yugo_nostalgia_effect = yes
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 12
+				CRO_ai_federation_path = yes
+				NOT = { has_active_mission = bankruptcy_incoming_collapse }
+				OR = {
+					check_variable = { yugo_nostalgia < 65 }
+					FROM = { CRO_ready_for_federal_union = no }
+				}
+			}
+		}
+	}
+
+	CRO_retry_charter_invitation = {
+		icon = GFX_decision_balkan_fed_button
+		target_array = global.yugo_members
+		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_trigger = {
+			FROM = {
+				CRO_zagreb_conference_eligible = yes
+				NOT = { has_country_flag = CRO_zagreb_conference_accepted }
+			}
+		}
+		visible = { has_completed_focus = CRO_zagreb_conference }
+		available = {
+			FROM = {
+				custom_trigger_tooltip = {
+					tooltip = CRO_zagreb_awaiting_reply_tt
+					NOT = { has_country_flag = CRO_charter_invitation_pending }
+				}
+				custom_trigger_tooltip = {
+					tooltip = CRO_zagreb_retry_cooldown_tt
+					NOT = { has_country_flag = CRO_charter_invitation_cooldown }
+				}
+			}
+		}
+		cost = 35
+		days_remove = 1
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_retry_charter_invitation"
+			FROM = { CRO_send_charter_invitation = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				CRO_ai_federation_path = yes
+				NOT = { has_active_mission = bankruptcy_incoming_collapse }
+			}
+		}
+	}
+
+	CRO_retry_federal_ratification = {
+		icon = GFX_decision_balkan_fed_button
+		target_array = global.yugo_members
+		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_trigger = {
+			FROM = {
+				CRO_federal_ratification_eligible = yes
+				NOT = { has_country_flag = CRO_federal_terms_ratified }
+			}
+		}
+		visible = { has_completed_focus = CRO_seek_federal_ratification }
+		available = {
+			FROM = {
+				custom_trigger_tooltip = {
+					tooltip = CRO_zagreb_awaiting_reply_tt
+					NOT = { has_country_flag = CRO_federal_ratification_pending }
+				}
+				custom_trigger_tooltip = {
+					tooltip = CRO_zagreb_retry_cooldown_tt
+					NOT = { has_country_flag = CRO_federal_ratification_cooldown }
+				}
+			}
+		}
+		cost = 50
+		days_remove = 1
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_retry_federal_ratification"
+			FROM = { CRO_send_federal_ratification = yes }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				CRO_ai_federation_path = yes
+				NOT = { has_active_mission = bankruptcy_incoming_collapse }
+				FROM = {
+					OR = {
+						is_ai = no
+						CRO_ready_for_federal_union = yes
+					}
+				}
+			}
+		}
+	}
+}
+
+CRO_socialist_trade_category = {
+	CRO_adriatic_export_contracts = {
+		icon = GFX_decision_category_generic_foreign_policy
+		cost = 25
+		days_re_enable = 180
+		fire_only_once = no
+
+		available = {
+			owns_state = 127
+			controls_state = 127
+			custom_trigger_tooltip = {
+				tooltip = CRO_adriatic_contract_treasury_tt
+				check_variable = { var = treasury value = 0.5 compare = greater_than_or_equals }
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_adriatic_export_contracts"
+			set_temp_variable = { treasury_change = -0.5 }
+			modify_treasury_effect = yes
+			127 = {
+				set_temp_variable = { temp_productivity_change = 20 }
+				state_flat_productivity_change_effect = yes
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 5
+				CRO_ai_socialist_path = yes
+				has_completed_focus = CRO_independent_socialist_croatia
+				NOT = { has_active_mission = bankruptcy_incoming_collapse }
+			}
+		}
+	}
+
+	CRO_expand_kvarner_cooperative_yards = {
+		icon = GFX_decision_category_generic_foreign_policy
+		cost = 35
+		fire_only_once = yes
+		visible = { has_completed_focus = CRO_independent_socialist_croatia }
+
+		available = {
+			owns_state = 1252
+			controls_state = 1252
+			1252 = { free_building_slots = { building = dockyard size > 0 include_locked = yes } }
+			custom_trigger_tooltip = {
+				tooltip = CRO_kvarner_yards_treasury_tt
+				check_variable = { var = treasury value = 1 compare = greater_than_or_equals }
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision CRO_expand_kvarner_cooperative_yards"
+			set_temp_variable = { treasury_change = -1 }
+			modify_treasury_effect = yes
+			1252 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+				set_temp_variable = { temp_productivity_change = 20 }
+				state_flat_productivity_change_effect = yes
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 10
+				CRO_ai_socialist_path = yes
+				NOT = { has_active_mission = bankruptcy_incoming_collapse }
+			}
+		}
+	}
+}

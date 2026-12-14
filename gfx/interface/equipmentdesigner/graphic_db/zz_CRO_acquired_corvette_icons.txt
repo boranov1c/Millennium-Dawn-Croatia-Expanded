@@ -1,0 +1,23 @@
+CRO = {
+	cro_acquired_corvette_hull_2 = {
+		pool = {
+			icons = {
+				"gfx/interface/technologies/ITA/NAV/K2.dds"
+				"gfx/interface/technologies/FRA/NAV/K2.dds"
+				"gfx/interface/technologies/SWE/NAV/K3.dds"
+			}
+			models = { "corvette_entity" }
+		}
+	}
+	cro_acquired_corvette_hull_3 = {
+		pool = {
+			icons = {
+				"gfx/interface/technologies/FIN/NAV/CRV3.dds"
+				"gfx/interface/technologies/GER/NAV/K4.dds"
+				"gfx/interface/technologies/ENG/NAV/BungTomo.dds"
+				"gfx/interface/technologies/TUR/NAV/K3.dds"
+			}
+			models = { "corvette_entity" }
+		}
+	}
+}

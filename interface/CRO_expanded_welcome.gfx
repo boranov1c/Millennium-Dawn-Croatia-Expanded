@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CRO_expanded_welcome"
+		texturefile = "gfx/event_pictures/croatia/croatia_expanded_welcome.dds"
+	}
+}

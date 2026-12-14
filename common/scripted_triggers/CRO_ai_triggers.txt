@@ -1,0 +1,156 @@
+CRO_independent_ai_context = {
+	tag = CRO
+	is_subject = no
+	has_civil_war = no
+}
+
+CRO_socialist_campaign_unlocked = {
+	CRO_independent_ai_context = yes
+	OR = {
+		is_ai = no
+		CRO_ai_socialist_path = yes
+		CRO_ai_federation_path = yes
+	}
+	has_completed_focus = CRO_the_general_strike
+	has_completed_focus = CRO_name_the_profiteers
+	NOT = { has_completed_focus = CRO_form_a_workers_government }
+	NOT = { has_active_mission = CRO_socialist_campaign_countdown }
+}
+
+CRO_can_run_socialist_campaign = {
+	CRO_socialist_campaign_unlocked = yes
+	CRO_srp_in_power = no
+	check_variable = { party_pop_array^4 < 0.25 }
+	NOT = { has_country_flag = CRO_socialist_campaign_cooldown }
+}
+
+CRO_nationalist_campaign_unlocked = {
+	CRO_independent_ai_context = yes
+	OR = {
+		is_ai = no
+		CRO_ai_nationalist_path = yes
+	}
+	has_completed_focus = CRO_a_reckoning_in_the_sabor
+	NOT = { has_completed_focus = CRO_zagreb_under_orders }
+	NOT = { has_active_mission = CRO_nationalist_campaign_countdown }
+}
+
+CRO_can_run_nationalist_campaign = {
+	CRO_nationalist_campaign_unlocked = yes
+	CRO_hcsp_in_power = no
+	check_variable = { party_pop_array^21 < 0.20 }
+}
+
+CRO_historical_ai_context = {
+	CRO_independent_ai_context = yes
+	has_elections = yes
+}
+
+CRO_ai_historical_path = {
+	OR = {
+		has_game_rule = { rule = CRO_ai_behavior option = HISTORICAL }
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = NO_PATH }
+			is_historical_focus_on = yes
+		}
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+			has_country_flag = CRO_ai_random_historical
+		}
+	}
+}
+
+CRO_ai_sovereign_path = {
+	OR = {
+		has_game_rule = { rule = CRO_ai_behavior option = SOVEREIGN }
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+			OR = {
+				has_country_flag = CRO_ai_random_sovereign
+				has_country_flag = CRO_ai_random_eastern
+			}
+		}
+	}
+}
+
+CRO_ai_defers_western_accession = {
+	tag = CRO
+	is_ai = yes
+	CRO_ai_sovereign_path = yes
+}
+
+CRO_ai_nationalist_path = {
+	OR = {
+		has_game_rule = { rule = CRO_ai_behavior option = NATIONALIST }
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+			has_country_flag = CRO_ai_random_nationalist
+		}
+	}
+}
+
+CRO_ai_socialist_path = {
+	OR = {
+		has_game_rule = { rule = CRO_ai_behavior option = SOCIALIST }
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+			has_country_flag = CRO_ai_random_socialist
+		}
+	}
+}
+
+CRO_ai_federation_path = {
+	OR = {
+		has_game_rule = { rule = CRO_ai_behavior option = FEDERATION }
+		AND = {
+			has_game_rule = { rule = CRO_ai_behavior option = RANDOM_PATH }
+			has_country_flag = CRO_ai_random_federation
+		}
+	}
+}
+
+CRO_ai_western_diplomacy = {
+	CRO_historical_ai_context = yes
+	has_government = democratic
+	has_completed_focus = CRO_look_to_the_west
+}
+
+CRO_ai_nationalist_war_ready = {
+	CRO_independent_ai_context = yes
+	CRO_ai_nationalist_path = yes
+	CRO_hcsp_in_power = yes
+	has_completed_focus = CRO_invest_in_recovery
+	has_completed_focus = CRO_expand_the_guards_brigades
+	has_completed_focus = CRO_expand_duro_dakovic
+	has_war = no
+	num_divisions > 9
+	has_equipment = { infantry_weapons_type > 999 }
+	has_equipment = { cnc_equipment_type > 99 }
+	NOT = {
+		OR = {
+			has_country_flag = CRO_regional_war_recovery
+			has_active_mission = bankruptcy_incoming_collapse
+			check_variable = { treasury < 0 }
+		}
+	}
+}
+
+CRO_ai_regional_war_target = {
+	exists = yes
+	is_subject = no
+	NOT = {
+		OR = {
+			is_in_faction_with = CRO
+			has_non_aggression_pact_with = CRO
+			has_idea = NATO_member
+			any_other_country = {
+				is_major = yes
+				OR = {
+					is_in_faction_with = PREV
+					has_guaranteed = PREV
+				}
+			}
+		}
+	}
+}
+

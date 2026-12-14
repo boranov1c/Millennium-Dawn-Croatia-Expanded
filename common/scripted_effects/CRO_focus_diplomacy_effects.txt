@@ -1,0 +1,43 @@
+CRO_send_charter_invitation = {
+	set_country_flag = { flag = CRO_charter_invitation_pending days = 120 value = 1 }
+	country_event = { id = CRO_focus_politics.3 days = 1 }
+}
+
+CRO_send_federal_ratification = {
+	set_country_flag = { flag = CRO_federal_ratification_pending days = 120 value = 1 }
+	country_event = { id = CRO_focus_politics.6 days = 1 }
+}
+
+CRO_form_ratified_yugoslavia = {
+	set_cosmetic_tag = CRO_yugoslavia_restored
+	add_ideas = formed_yugoslavia
+	set_temp_variable = { special_formable_id = 104 }
+	commit_special_formable = yes
+	add_named_threat = { threat = 1.4 name = formed_yugoslavia }
+	custom_effect_tooltip = CRO_ratified_republics_join_tt
+	hidden_effect = {
+		set_global_flag = GLOBAL_yugoslavia_restored
+		remove_ideas = yugo_bloc_dominant
+		set_variable = { global.yugo_dominant = 0 }
+		every_country = {
+			limit = { CRO_ratified_federal_partner = yes }
+			every_owned_state = {
+				limit = { is_core_of = PREV }
+				add_core_of = CRO
+			}
+			ROOT = { annex_country = { target = PREV transfer_troops = yes } }
+		}
+		news_event = news.85
+	}
+}
+
+CRO_refresh_yugoslav_flag = {
+	if = {
+		limit = {
+			original_tag = CRO
+			has_idea = formed_yugoslavia
+			has_cosmetic_tag = yugoslavia_restored
+		}
+		set_cosmetic_tag = CRO_yugoslavia_restored
+	}
+}
