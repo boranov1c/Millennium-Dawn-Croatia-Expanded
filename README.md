@@ -39,4 +39,6 @@ Community suggestions, historical references and constructive feedback are welco
 - **Millennium Dawn Development Team** - Original mod
 - **Paradox Interactive** - Hearts of Iron IV
 
+AI tools assisted with development, particularly with some focus and research icons.
+
 This is an unofficial submod and is not affiliated with the Millennium Dawn development team or Paradox Interactive.
