@@ -1,44 +1,26 @@
 # Millennium Dawn: Croatia Expanded
 
-Croatia Expanded is a comprehensive submod for Millennium Dawn: A Modern Day Mod for Hearts of Iron IV, focused on expanding Croatia through historically accurate content and an immersive national experience.
+A full overhaul of Croatia’s 2000 campaign, with a new focus tree, a rebuilt starting scenario, and expanded politics, economy, diplomacy, and armed forces.
 
-## Features
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856362859)
 
-- Extensive Croatian national focus tree
-- Historical and alternative political paths
-- Historical events and national decisions
-- Reconstructed 2000 starting scenario
-- Historically accurate military formations and equipment
-- Expanded military commanders and political figures
-- Croatian military industrial organisations
-- Expanded research and technology
-- Economic and industrial development
-- Regional and international diplomacy
-- Custom portraits, equipment icons and localisation
+## What’s New
 
-## Development Status
+- 235 focuses covering the January 2000 handover, parliamentary governments, and alternate nationalist, socialist, and Yugoslav federation paths.
+- Four Croatian states with revised industry and infrastructure, plus new branches for reconstruction, privatisation, agriculture, and tourism.
+- Rebuilt armed forces with new starting formations, fleets, and air wings, revised stockpiles and research, historical officers, and modernisation paths for all three services. Includes 67 scripted characters and 13 military industrial organisations.
+- New historical events bring moments such as the Gotovina case, the Slavonija floods, and the Agrokor crisis into the campaign.
+- New decisions and mechanics cover Krško power sharing, Bay of Piran negotiations, opposition campaigns, and foreign procurement.
 
-The mod is currently in active development and is not yet available for public download.
+## Requirements
 
-Development progress, planned content and upcoming improvements can be followed through the official development roadmap.
+- Millennium Dawn: A Modern Day Mod 2.0.3 and HOI4 1.19.x.
+- For the best compatibility, start a new game with only Millennium Dawn and Croatia Expanded enabled. Other submods that change the map or the same country files may conflict.
 
-## Development Roadmap
+## Development and Feedback
 
-[View development roadmap](https://github.com/users/boranov1c/projects/1)
+Croatia Expanded is still in development, so you may encounter bugs. [Report a bug or suggest a change](https://github.com/boranov1c/Millennium-Dawn-Croatia-Expanded/issues).
 
-## Feedback
-
-Community suggestions, historical references and constructive feedback are welcome.
-
-- [Report a bug or suggest a feature](https://github.com/boranov1c/Millenium-Dawn-Croatia-Expanded/issues)
-- [Community discussions](https://github.com/boranov1c/Millenium-Dawn-Croatia-Expanded/discussions)
-
-## Credits
-
-- **boranov1c** - Creator and developer of Croatia Expanded
-- **Millennium Dawn Development Team** - Original mod
-- **Paradox Interactive** - Hearts of Iron IV
+Want to help make focus icons? [Get in touch on GitHub](https://github.com/boranov1c/Millennium-Dawn-Croatia-Expanded/discussions).
 
 AI tools assisted with development, particularly with some focus and research icons.
-
-This is an unofficial submod and is not affiliated with the Millennium Dawn development team or Paradox Interactive.
