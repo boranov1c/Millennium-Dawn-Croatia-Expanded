@@ -112,16 +112,16 @@ CRO_lock_conscription_three_years = {
 }
 CRO_run_socialist_campaign = {
 	set_temp_variable = { party_index = 4 }
-	set_temp_variable = { party_popularity_increase = 0.04 }
-	set_temp_variable = { temp_outlook_increase = 0.04 }
+	set_temp_variable = { party_popularity_increase = 0.08 }
+	set_temp_variable = { temp_outlook_increase = 0.08 }
 	change_relative_party_popularity = yes
 	hidden_effect = { activate_mission = CRO_socialist_campaign_countdown }
 }
 
 CRO_run_nationalist_campaign = {
 	set_temp_variable = { party_index = 21 }
-	set_temp_variable = { party_popularity_increase = 0.04 }
-	set_temp_variable = { temp_outlook_increase = 0.04 }
+	set_temp_variable = { party_popularity_increase = 0.08 }
+	set_temp_variable = { temp_outlook_increase = 0.08 }
 	change_relative_party_popularity = yes
 	hidden_effect = { activate_mission = CRO_nationalist_campaign_countdown }
 }
