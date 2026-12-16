@@ -3710,6 +3710,7 @@ focus_tree = {
 
 		cost = 5
 		prerequisite = { focus = CRO_socialist_constitution }
+		mutually_exclusive = { focus = CRO_croatias_socialist_road }
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
@@ -3953,7 +3954,6 @@ focus_tree = {
 
 		cost = 7
 		prerequisite = { focus = CRO_seek_federal_ratification }
-		mutually_exclusive = { focus = CRO_croatias_socialist_road }
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
@@ -3988,7 +3988,7 @@ focus_tree = {
 
 		cost = 5
 		prerequisite = { focus = CRO_socialist_constitution }
-		mutually_exclusive = { focus = CRO_proclaim_yugoslavia }
+		mutually_exclusive = { focus = CRO_zagreb_initiative }
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
@@ -7417,6 +7417,10 @@ focus_tree = {
 		available = {
 			country_exists = GER
 			NOT = { has_war_with = GER }
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				GER = { has_tech = mbt_tech_3 }
+			}
 		}
 
 		completion_reward = {

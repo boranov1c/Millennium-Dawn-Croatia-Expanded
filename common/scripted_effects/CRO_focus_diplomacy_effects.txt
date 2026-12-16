@@ -8,6 +8,25 @@ CRO_send_federal_ratification = {
 	country_event = { id = CRO_focus_politics.6 days = 1 }
 }
 
+CRO_apply_zagreb_development = {
+	ROOT = {
+		set_temp_variable = { treasury_change = -0.25 }
+		modify_treasury_effect = yes
+		set_temp_variable = { influence_target = PREV }
+		set_temp_variable = { percent_change = 8 }
+		change_influence_percentage = yes
+	}
+	hidden_effect = { set_country_flag = { flag = CRO_zagreb_development_cooldown days = 180 value = 1 } }
+	remove_opinion_modifier = { target = CRO modifier = CRO_federal_distrust }
+	add_opinion_modifier = { target = CRO modifier = CRO_zagreb_development_agreement }
+	set_temp_variable = { temp_yugo_nost_gain = 12 }
+	add_yugo_nostalgia_effect = yes
+	ROOT = {
+		set_temp_variable = { temp_yugo_nost_gain = 2 }
+		add_yugo_nostalgia_effect = yes
+	}
+}
+
 CRO_form_ratified_yugoslavia = {
 	set_cosmetic_tag = CRO_yugoslavia_restored
 	add_ideas = formed_yugoslavia

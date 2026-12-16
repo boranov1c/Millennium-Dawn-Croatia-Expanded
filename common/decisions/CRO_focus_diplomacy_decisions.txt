@@ -34,33 +34,9 @@ CRO_zagreb_diplomacy_category = {
 		fire_only_once = no
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_fund_zagreb_development_agreement"
-			set_temp_variable = { treasury_change = -0.25 }
-			modify_treasury_effect = yes
-			set_temp_variable = { influence_target = FROM }
-			set_temp_variable = { percent_change = 8 }
-			change_influence_percentage = yes
-			FROM = {
-				hidden_effect = { set_country_flag = { flag = CRO_zagreb_development_cooldown days = 180 value = 1 } }
-				remove_opinion_modifier = { target = CRO modifier = CRO_federal_distrust }
-				add_opinion_modifier = { target = CRO modifier = CRO_zagreb_development_agreement }
-				set_temp_variable = { temp_yugo_nost_gain = 12 }
-				add_yugo_nostalgia_effect = yes
-			}
-			set_temp_variable = { temp_yugo_nost_gain = 2 }
-			add_yugo_nostalgia_effect = yes
+			FROM = { CRO_apply_zagreb_development = yes }
 		}
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 12
-				CRO_ai_federation_path = yes
-				NOT = { has_active_mission = bankruptcy_incoming_collapse }
-				OR = {
-					check_variable = { yugo_nostalgia < 65 }
-					FROM = { CRO_ready_for_federal_union = no }
-				}
-			}
-		}
+		ai_will_do = { base = 0 }
 	}
 
 	CRO_retry_charter_invitation = {
@@ -93,14 +69,7 @@ CRO_zagreb_diplomacy_category = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_retry_charter_invitation"
 			FROM = { CRO_send_charter_invitation = yes }
 		}
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 15
-				CRO_ai_federation_path = yes
-				NOT = { has_active_mission = bankruptcy_incoming_collapse }
-			}
-		}
+		ai_will_do = { base = 0 }
 	}
 
 	CRO_retry_federal_ratification = {
@@ -133,20 +102,7 @@ CRO_zagreb_diplomacy_category = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_retry_federal_ratification"
 			FROM = { CRO_send_federal_ratification = yes }
 		}
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 20
-				CRO_ai_federation_path = yes
-				NOT = { has_active_mission = bankruptcy_incoming_collapse }
-				FROM = {
-					OR = {
-						is_ai = no
-						CRO_ready_for_federal_union = yes
-					}
-				}
-			}
-		}
+		ai_will_do = { base = 0 }
 	}
 }
 

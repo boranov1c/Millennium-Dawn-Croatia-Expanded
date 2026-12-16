@@ -9,7 +9,7 @@ CRO_krsko_category = {
 			SLV = { owns_state = 125 }
 		}
 	}
-	priority = 10001
+	priority = 10002
 }
 
 SLV_krsko_category = {
@@ -20,5 +20,5 @@ SLV_krsko_category = {
 		NOT = { CRO = { has_country_flag = CRO_krsko_sold } }
 	}
 	visible_when_empty = yes
-	priority = 10001
+	priority = 10002
 }

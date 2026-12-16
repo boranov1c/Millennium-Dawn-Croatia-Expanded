@@ -1,5 +1,6 @@
 CRO_zagreb_diplomacy_category = {
 	icon = GFX_decision_category_generic_foreign_policy
+	priority = 10001
 	allowed = { original_tag = CRO }
 	visible = {
 		has_completed_focus = CRO_zagreb_conference

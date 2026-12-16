@@ -24,6 +24,47 @@ on_actions = {
 		}
 	}
 
+	on_monthly_CRO = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					CRO_ai_federation_path = yes
+					CRO_federation_negotiations_open = yes
+					has_completed_focus = CRO_zagreb_conference
+					NOT = { has_active_mission = bankruptcy_incoming_collapse }
+				}
+				random_country = {
+					limit = {
+						CRO_zagreb_conference_eligible = yes
+						OR = {
+							CRO_ai_can_retry_zagreb_ratification = yes
+							CRO_ai_can_retry_zagreb_invitation = yes
+							CRO_ai_can_fund_zagreb_partner = yes
+						}
+					}
+					if = {
+						limit = { CRO_ai_can_retry_zagreb_ratification = yes }
+						log = "[GetDateText]: [Root.GetName]: AI decision CRO_retry_federal_ratification for [This.GetName]"
+						ROOT = { add_political_power = -50 }
+						CRO_send_federal_ratification = yes
+					}
+					else_if = {
+						limit = { CRO_ai_can_retry_zagreb_invitation = yes }
+						log = "[GetDateText]: [Root.GetName]: AI decision CRO_retry_charter_invitation for [This.GetName]"
+						ROOT = { add_political_power = -35 }
+						CRO_send_charter_invitation = yes
+					}
+					else = {
+						log = "[GetDateText]: [Root.GetName]: AI decision CRO_fund_zagreb_development_agreement for [This.GetName]"
+						ROOT = { add_political_power = -30 }
+						CRO_apply_zagreb_development = yes
+					}
+				}
+			}
+		}
+	}
+
 	on_startup = {
 		effect = {
 			CRO = {

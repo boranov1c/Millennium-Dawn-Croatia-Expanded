@@ -154,3 +154,48 @@ CRO_ai_regional_war_target = {
 	}
 }
 
+CRO_ai_can_fund_zagreb_partner = {
+	NOT = { has_country_flag = CRO_zagreb_development_cooldown }
+	ROOT = {
+		NOT = { has_political_power < 30 }
+		check_variable = { var = treasury value = 0.25 compare = greater_than_or_equals }
+	}
+	OR = {
+		ROOT = { check_variable = { yugo_nostalgia < 65 } }
+		AND = {
+			NOT = { has_country_flag = CRO_federal_terms_ratified }
+			CRO_ready_for_federal_union = no
+		}
+	}
+}
+
+CRO_ai_can_retry_zagreb_invitation = {
+	NOT = {
+		OR = {
+			has_country_flag = CRO_zagreb_conference_accepted
+			has_country_flag = CRO_charter_invitation_pending
+			has_country_flag = CRO_charter_invitation_cooldown
+		}
+	}
+	ROOT = { NOT = { has_political_power < 35 } }
+}
+
+CRO_ai_can_retry_zagreb_ratification = {
+	CRO_federal_ratification_eligible = yes
+	NOT = {
+		OR = {
+			has_country_flag = CRO_federal_terms_ratified
+			has_country_flag = CRO_federal_ratification_pending
+			has_country_flag = CRO_federal_ratification_cooldown
+		}
+	}
+	OR = {
+		is_ai = no
+		CRO_ready_for_federal_union = yes
+	}
+	ROOT = {
+		has_completed_focus = CRO_seek_federal_ratification
+		NOT = { has_political_power < 50 }
+	}
+}
+
