@@ -3,6 +3,15 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
+					has_completed_focus = CRO_proclaim_yugoslavia
+					has_idea = formed_yugoslavia
+					is_subject = no
+					has_war = no
+				}
+				CRO_integrate_ratified_partners = yes
+			}
+			if = {
+				limit = {
 					is_ai = yes
 					CRO_can_run_socialist_campaign = yes
 					NOT = { has_political_power < 25 }
@@ -30,7 +39,7 @@ on_actions = {
 				limit = {
 					is_ai = yes
 					CRO_ai_federation_path = yes
-					CRO_federation_negotiations_open = yes
+					CRO_federation_diplomacy_open = yes
 					has_completed_focus = CRO_zagreb_conference
 					NOT = { has_active_mission = bankruptcy_incoming_collapse }
 				}

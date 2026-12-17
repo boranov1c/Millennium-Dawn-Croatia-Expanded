@@ -4,7 +4,7 @@ CRO_zagreb_diplomacy_category = {
 	allowed = { original_tag = CRO }
 	visible = {
 		has_completed_focus = CRO_zagreb_conference
-		CRO_federation_negotiations_open = yes
+		CRO_federation_diplomacy_open = yes
 	}
 }
 

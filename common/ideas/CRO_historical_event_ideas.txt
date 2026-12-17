@@ -1,19 +1,19 @@
 ideas = {
 	country = {
 		CRO_bank_resolution = {
-			picture = generic_democratic_drift_bonus
+			picture = tur_balkan_central_bank
 			allowed_civil_war = { always = no }
 			modifier = { receiving_investment_cost_modifier = 0.15 }
 		}
 
 		CRO_kornati_fire_service_reforms = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_radio_concern
 			allowed_civil_war = { always = no }
 			modifier = { repair_speed_infrastructure_factor = 0.10 }
 		}
 
 		CRO_agrokor_supply_disruptions = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_economic_crisis
 			allowed_civil_war = { always = no }
 			modifier = { civilian_factories_productivity = -0.05 }
 		}

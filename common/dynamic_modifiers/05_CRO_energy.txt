@@ -5,7 +5,7 @@ CRO_krsko_electricity_import = {
 }
 
 CRO_krsko_electricity_export = {
-	icon = GFX_idea_nuclear_energy
+	icon = GFX_idea_electric_bulb
 	enable = {
 		country_exists = CRO
 		owns_state = 125

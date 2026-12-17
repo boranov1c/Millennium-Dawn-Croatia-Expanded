@@ -199,3 +199,11 @@ CRO_ai_can_retry_zagreb_ratification = {
 	}
 }
 
+CRO_kornati_ai_reforms_scripted = {
+	has_country_flag = CRO_kornati_safety_programme_started
+	check_variable = { CRO_kornati_reforms_remaining > 0 }
+	OR = {
+		has_country_flag = CRO_kornati_reforms_tracked
+		check_variable = { CRO_kornati_reforms_remaining = 3 }
+	}
+}

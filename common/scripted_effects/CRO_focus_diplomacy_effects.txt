@@ -38,16 +38,45 @@ CRO_form_ratified_yugoslavia = {
 		set_global_flag = GLOBAL_yugoslavia_restored
 		remove_ideas = yugo_bloc_dominant
 		set_variable = { global.yugo_dominant = 0 }
-		every_country = {
-			limit = { CRO_ratified_federal_partner = yes }
-			every_owned_state = {
-				limit = { is_core_of = PREV }
-				add_core_of = CRO
-			}
-			ROOT = { annex_country = { target = PREV transfer_troops = yes } }
-		}
+		CRO_integrate_ratified_partners = yes
 		news_event = news.85
 	}
+}
+
+CRO_integrate_ratified_partners = {
+	if = {
+		limit = { SER = { CRO_ratified_federal_partner = yes } }
+		every_country = {
+			limit = { CRO_serbian_federal_dependency = yes }
+			CRO_integrate_federal_partner = yes
+		}
+	}
+	every_country = {
+		limit = { CRO_ratified_federal_partner = yes }
+		CRO_integrate_federal_partner = yes
+	}
+}
+
+CRO_integrate_federal_partner = {
+	log = "[GetDateText]: [This.GetName]: Joins the Yugoslav federation"
+	every_owned_state = {
+		limit = {
+			OR = {
+				is_core_of = PREV
+				AND = {
+					PREV = { tag = SER }
+					OR = { is_core_of = MNT is_core_of = KOS }
+				}
+			}
+		}
+		add_core_of = CRO
+	}
+	CRO = { inherit_technology = PREV }
+	transfer_units_fraction = {
+		target = CRO
+		size = 1
+	}
+	CRO = { annex_country = { target = PREV transfer_troops = no } }
 }
 
 CRO_refresh_yugoslav_flag = {

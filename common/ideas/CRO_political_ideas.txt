@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		CRO_victorious_homecoming = {
-			picture = CRO_spirit_homeland_war
+			picture = volunteer_defenders
 			allowed_civil_war = { always = no }
 			modifier = {
 				stability_factor = 0.08
@@ -11,7 +11,7 @@ ideas = {
 		}
 
 		CRO_reform_commission = {
-			picture = generic_democratic_drift_bonus
+			picture = constitutional_changes
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -20,7 +20,7 @@ ideas = {
 		}
 
 		CRO_independent_judicial_appointments = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_political_support
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -29,7 +29,7 @@ ideas = {
 		}
 
 		CRO_anti_corruption_prosecutors = {
-			picture = generic_democratic_drift_bonus
+			picture = corruption_2
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -38,7 +38,7 @@ ideas = {
 		}
 
 		CRO_open_public_contracts = {
-			picture = generic_democratic_drift_bonus
+			picture = corruption_3
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -47,7 +47,7 @@ ideas = {
 		}
 
 		CRO_rule_of_law = {
-			picture = generic_democratic_drift_bonus
+			picture = corruption_1
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -57,7 +57,7 @@ ideas = {
 		}
 
 		CRO_ljubljana_commercial_links = {
-			picture = generic_democratic_drift_bonus
+			picture = arm_geo_trade_idea
 			allowed_civil_war = { always = no }
 			modifier = {
 				production_speed_offices_factor = 0.10
@@ -65,7 +65,7 @@ ideas = {
 		}
 
 		CRO_zagreb_trade_network = {
-			picture = generic_democratic_drift_bonus
+			picture = mercosur_trade
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -74,7 +74,7 @@ ideas = {
 		}
 
 		CRO_hague_diplomatic_scrutiny = {
-			picture = generic_democratic_drift_bonus
+			picture = international_treaty
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -85,7 +85,7 @@ ideas = {
 		}
 
 		CRO_professional_diplomatic_service = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_flexible_foreign_policy2
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -94,7 +94,7 @@ ideas = {
 		}
 
 		CRO_oecd_accession_standards = {
-			picture = generic_democratic_drift_bonus
+			picture = limited_exports
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -104,7 +104,7 @@ ideas = {
 		}
 
 		CRO_western_investment_network = {
-			picture = generic_democratic_drift_bonus
+			picture = free_trade
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -114,7 +114,7 @@ ideas = {
 		}
 
 		CRO_eastern_investment_network = {
-			picture = generic_democratic_drift_bonus
+			picture = blr_prorussian_economics_org
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -125,7 +125,7 @@ ideas = {
 		}
 
 		CRO_allied_interoperability = {
-			picture = generic_democratic_drift_bonus
+			picture = scandinavian_defense_union
 			allowed_civil_war = { always = no }
 			modifier = {
 				command_power_gain_mult = 0.10
@@ -134,7 +134,7 @@ ideas = {
 		}
 
 		CRO_chinese_trade_partnership = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_flexible_foreign_policy
 			allowed_civil_war = { always = no }
 			modifier = {
 				trade_opinion_factor = 0.10
@@ -143,7 +143,7 @@ ideas = {
 		}
 
 		CRO_joint_staff_training = {
-			picture = generic_democratic_drift_bonus
+			picture = signals_training_spirit
 			allowed_civil_war = { always = no }
 			cancel = {
 				OR = {
@@ -159,7 +159,7 @@ ideas = {
 		}
 
 		CRO_regional_neutrality = {
-			picture = generic_democratic_drift_bonus
+			picture = neutrality_idea
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -170,7 +170,7 @@ ideas = {
 		}
 
 		CRO_balkan_trade_cooperation = {
-			picture = generic_democratic_drift_bonus
+			picture = international_treaty2
 			allowed_civil_war = { always = no }
 			cancel = { has_elections = no }
 			modifier = {
@@ -179,7 +179,7 @@ ideas = {
 		}
 
 		CRO_adriatic_maritime_patrols = {
-			picture = generic_democratic_drift_bonus
+			picture = ast_naval_auxiliary_patrol
 			allowed_civil_war = { always = no }
 			modifier = {
 				naval_detection = 0.10
@@ -187,7 +187,7 @@ ideas = {
 		}
 
 		CRO_centralized_command = {
-			picture = defense
+			picture = constraining_hierarchy_spirit
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -198,7 +198,7 @@ ideas = {
 		}
 
 		CRO_public_enterprise_board = {
-			picture = defense_industry
+			picture = economy_housing
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_srp_in_power = yes } }
 			modifier = {
@@ -208,7 +208,7 @@ ideas = {
 		}
 
 		CRO_adriatic_merchant_trade = {
-			picture = defense_industry
+			picture = bul_bulgarian_shipping_chamber
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_srp_in_power = yes } }
 			modifier = {
@@ -218,7 +218,7 @@ ideas = {
 		}
 
 		CRO_independent_socialist_economy = {
-			picture = defense_industry
+			picture = blr_communist_economy
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_srp_in_power = yes } }
 			modifier = {
@@ -230,7 +230,7 @@ ideas = {
 		}
 
 		CRO_zagreb_trade_charter_idea = {
-			picture = generic_democratic_drift_bonus
+			picture = bul_economy_idea
 			allowed_civil_war = { always = no }
 			modifier = {
 				trade_opinion_factor = 0.15
@@ -239,7 +239,7 @@ ideas = {
 		}
 
 		CRO_worker_managed_enterprises = {
-			picture = defense_industry
+			picture = FIN_the_workers_state
 			allowed_civil_war = { always = no }
 			modifier = {
 				civilian_factories_productivity = 0.05
@@ -247,7 +247,7 @@ ideas = {
 		}
 
 		CRO_workplace_councils = {
-			picture = defense_industry
+			picture = unionist_movement
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 4 } } }
 			modifier = {
@@ -257,7 +257,7 @@ ideas = {
 		}
 
 		CRO_nationalist_governing_crisis = {
-			picture = defense
+			picture = rival_government
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -267,7 +267,7 @@ ideas = {
 		}
 
 		CRO_civil_service_settlement = {
-			picture = generic_democratic_drift_bonus
+			picture = disjointed_government
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -276,7 +276,7 @@ ideas = {
 		}
 
 		CRO_national_industrial_programme = {
-			picture = generic_democratic_drift_bonus
+			picture = bul_national_industry
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -286,7 +286,7 @@ ideas = {
 		}
 
 		CRO_transition_budget = {
-			picture = generic_democratic_drift_bonus
+			picture = generic_mild_economic_recovery
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -296,7 +296,7 @@ ideas = {
 		}
 
 		CRO_administration_by_coercion = {
-			picture = defense
+			picture = generic_secret_police
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -307,7 +307,7 @@ ideas = {
 		}
 
 		CRO_coordinated_policing = {
-			picture = defense
+			picture = blr_omon_politics
 			allowed_civil_war = { always = no }
 			modifier = {
 				police_cost_multiplier_modifier = -0.10
@@ -315,7 +315,7 @@ ideas = {
 		}
 
 		CRO_emergency_budget = {
-			picture = generic_democratic_drift_bonus
+			picture = low_economic_mobilisation
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -325,7 +325,7 @@ ideas = {
 		}
 
 		CRO_county_administration = {
-			picture = generic_democratic_drift_bonus
+			picture = regional_divides
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -334,7 +334,7 @@ ideas = {
 		}
 
 		CRO_defenders_of_vukovar = {
-			picture = defense
+			picture = national_defenders
 			allowed_civil_war = { always = no }
 			modifier = {
 				army_morale_factor = 0.10
@@ -343,7 +343,7 @@ ideas = {
 		}
 
 		CRO_danube_security_settlement = {
-			picture = defense
+			picture = intervention_local_security
 			allowed_civil_war = { always = no }
 			modifier = {
 				production_speed_rail_way_factor = 0.10
@@ -352,7 +352,7 @@ ideas = {
 		}
 
 		CRO_regional_diplomatic_backlash = {
-			picture = defense
+			picture = flexible_foreign_policy
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 21 } } }
 			modifier = {
@@ -362,7 +362,7 @@ ideas = {
 		}
 
 		CRO_hostility_to_socialist_return = {
-			picture = defense
+			picture = social_06
 			allowed_civil_war = { always = no }
 			modifier = {
 				stability_factor = -0.05
@@ -371,7 +371,7 @@ ideas = {
 		}
 
 		CRO_socialist_transition_strain = {
-			picture = defense_industry
+			picture = economic_nationalisation_SWI
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 4 } } }
 			modifier = {
@@ -382,7 +382,7 @@ ideas = {
 		}
 
 		CRO_union_organizing_network = {
-			picture = generic_democratic_drift_bonus
+			picture = FIN_finnish_federation_of_trade_unions_light
 			allowed_civil_war = { always = no }
 			modifier = {
 				political_power_factor = 0.10
@@ -390,7 +390,7 @@ ideas = {
 		}
 
 		CRO_general_strike_disruption = {
-			picture = defense_industry
+			picture = FIN_finnish_federation_of_trade_unions_heavy
 			allowed_civil_war = { always = no }
 			modifier = {
 				industrial_capacity_factory = -0.10
@@ -399,7 +399,7 @@ ideas = {
 		}
 
 		CRO_strike_transition_strain = {
-			picture = defense_industry
+			picture = por_iberian_workers_united
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { check_variable = { ruling_party = 4 } } }
 			modifier = {
@@ -420,7 +420,7 @@ ideas = {
 		}
 
 		CRO_local_health_service_support = {
-			picture = generic_democratic_drift_bonus
+			picture = health_care2
 			allowed_civil_war = { always = yes }
 			modifier = {
 				health_cost_multiplier_modifier = -0.12
@@ -428,7 +428,7 @@ ideas = {
 		}
 
 		CRO_open_public_appointments = {
-			picture = generic_democratic_drift_bonus
+			picture = party_of_progress
 			allowed_civil_war = { always = yes }
 			modifier = {
 				bureaucracy_cost_multiplier_modifier = -0.07
@@ -437,7 +437,7 @@ ideas = {
 		}
 
 		CRO_independent_public_broadcasting = {
-			picture = generic_democratic_drift_bonus
+			picture = SWE_radiotjanst
 			allowed_civil_war = { always = yes }
 			modifier = {
 				drift_defence_factor = 0.10
@@ -446,7 +446,7 @@ ideas = {
 		}
 
 		CRO_homeland_war_backlash = {
-			picture = defense
+			picture = volunteer_defenders2
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_srp_in_power = yes } }
 			modifier = {
@@ -457,7 +457,7 @@ ideas = {
 		}
 
 		CRO_homeland_war_backlash_eased = {
-			picture = defense
+			picture = volunteer_defenders3
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_srp_in_power = yes } }
 			modifier = {
@@ -467,7 +467,7 @@ ideas = {
 		}
 
 		CRO_federal_assembly_in_session = {
-			picture = generic_democratic_drift_bonus
+			picture = AFG_parliament_building
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { has_idea = formed_yugoslavia } }
 			modifier = {

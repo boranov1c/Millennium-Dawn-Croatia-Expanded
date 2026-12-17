@@ -19,6 +19,20 @@ on_actions = {
 		}
 	}
 
+	on_weekly_CRO = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					CRO_kornati_ai_reforms_scripted = yes
+				}
+				CRO_try_ai_kornati_reform = { REFORM = CRO_kornati_emergency_radios COST = 0.15 }
+				CRO_try_ai_kornati_reform = { REFORM = CRO_kornati_wildfire_training COST = 0.20 }
+				CRO_try_ai_kornati_reform = { REFORM = CRO_kornati_evacuation_plans COST = 0.25 }
+			}
+		}
+	}
+
 	on_daily_CRO = {
 		effect = {
 			if = {

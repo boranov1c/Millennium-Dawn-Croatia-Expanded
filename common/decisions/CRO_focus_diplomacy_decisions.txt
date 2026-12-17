@@ -3,7 +3,7 @@ CRO_zagreb_diplomacy_category = {
 	CRO_fund_zagreb_development_agreement = {
 		icon = GFX_decision_balkan_fed_button
 		target_array = global.yugo_members
-		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_root_trigger = { CRO_federation_diplomacy_open = yes }
 		target_trigger = {
 			FROM = {
 				CRO_zagreb_conference_eligible = yes
@@ -42,7 +42,7 @@ CRO_zagreb_diplomacy_category = {
 	CRO_retry_charter_invitation = {
 		icon = GFX_decision_balkan_fed_button
 		target_array = global.yugo_members
-		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_root_trigger = { CRO_federation_diplomacy_open = yes }
 		target_trigger = {
 			FROM = {
 				CRO_zagreb_conference_eligible = yes
@@ -75,7 +75,7 @@ CRO_zagreb_diplomacy_category = {
 	CRO_retry_federal_ratification = {
 		icon = GFX_decision_balkan_fed_button
 		target_array = global.yugo_members
-		target_root_trigger = { CRO_federation_negotiations_open = yes }
+		target_root_trigger = { CRO_federation_diplomacy_open = yes }
 		target_trigger = {
 			FROM = {
 				CRO_federal_ratification_eligible = yes

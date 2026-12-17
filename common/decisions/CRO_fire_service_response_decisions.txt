@@ -3,16 +3,15 @@ CRO_fire_service_response = {
 		icon = generic_political_discourse
 		cost = 10
 		fire_only_once = yes
+		visible = { NOT = { has_country_flag = CRO_kornati_emergency_radios_completed } }
+		available = { check_variable = { var = treasury value = 0.15 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_emergency_radios"
-			set_temp_variable = { treasury_change = -0.15 }
-			modify_treasury_effect = yes
-			add_stability = 0.01
-			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+			CRO_complete_kornati_reform = { REFORM = CRO_kornati_emergency_radios COST = 0.15 }
 		}
 		ai_will_do = {
-			base = 10
-			modifier = { factor = 0 check_variable = { treasury < 0.15 } }
+			base = 30
+			modifier = { factor = 0 CRO_kornati_ai_reforms_scripted = yes }
 		}
 	}
 
@@ -20,16 +19,15 @@ CRO_fire_service_response = {
 		icon = generic_political_discourse
 		cost = 10
 		fire_only_once = yes
+		visible = { NOT = { has_country_flag = CRO_kornati_wildfire_training_completed } }
+		available = { check_variable = { var = treasury value = 0.20 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_wildfire_training"
-			set_temp_variable = { treasury_change = -0.20 }
-			modify_treasury_effect = yes
-			add_stability = 0.01
-			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+			CRO_complete_kornati_reform = { REFORM = CRO_kornati_wildfire_training COST = 0.20 }
 		}
 		ai_will_do = {
-			base = 10
-			modifier = { factor = 0 check_variable = { treasury < 0.20 } }
+			base = 30
+			modifier = { factor = 0 CRO_kornati_ai_reforms_scripted = yes }
 		}
 	}
 
@@ -37,16 +35,15 @@ CRO_fire_service_response = {
 		icon = generic_political_discourse
 		cost = 10
 		fire_only_once = yes
+		visible = { NOT = { has_country_flag = CRO_kornati_evacuation_plans_completed } }
+		available = { check_variable = { var = treasury value = 0.25 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_evacuation_plans"
-			set_temp_variable = { treasury_change = -0.25 }
-			modify_treasury_effect = yes
-			add_stability = 0.01
-			hidden_effect = { subtract_from_variable = { CRO_kornati_reforms_remaining = 1 } }
+			CRO_complete_kornati_reform = { REFORM = CRO_kornati_evacuation_plans COST = 0.25 }
 		}
 		ai_will_do = {
-			base = 10
-			modifier = { factor = 0 check_variable = { treasury < 0.25 } }
+			base = 30
+			modifier = { factor = 0 CRO_kornati_ai_reforms_scripted = yes }
 		}
 	}
 }

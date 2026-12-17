@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		CRO_restructured_state_enterprises = {
-			picture = defense_industry
+			picture = bul_nationalized_industry
 			allowed_civil_war = { always = yes }
 			modifier = {
 				corporate_tax_income_multiplier_modifier = 0.06
@@ -10,7 +10,7 @@ ideas = {
 		}
 
 		CRO_export_credit_lines = {
-			picture = defense_industry
+			picture = international_bankers
 			allowed_civil_war = { always = yes }
 			modifier = {
 				receiving_investment_duration_modifier = -0.10
@@ -20,7 +20,7 @@ ideas = {
 		}
 
 		CRO_sdp_wage_agreement = {
-			picture = defense_industry
+			picture = trade
 			allowed_civil_war = { always = yes }
 			modifier = {
 				industrial_capacity_factory = 0.06
@@ -29,7 +29,7 @@ ideas = {
 		}
 
 		CRO_public_right_of_appeal = {
-			picture = generic_democratic_drift_bonus
+			picture = HKG_basic_law
 			allowed_civil_war = { always = yes }
 			modifier = {
 				bureaucracy_cost_multiplier_modifier = -0.06
@@ -38,7 +38,7 @@ ideas = {
 		}
 
 		CRO_sdp_parliamentary_programme = {
-			picture = generic_democratic_drift_bonus
+			picture = social_democracy
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_sdp_in_power = yes } }
 			modifier = {
@@ -51,7 +51,7 @@ ideas = {
 		}
 
 		CRO_hdz_parliamentary_programme = {
-			picture = defense_industry
+			picture = conservatism
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hdz_in_power = yes } }
 			modifier = {
@@ -64,7 +64,7 @@ ideas = {
 		}
 
 		CRO_hsls_parliamentary_programme = {
-			picture = generic_democratic_drift_bonus
+			picture = social_liberalism
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hsls_in_power = yes } }
 			modifier = {
@@ -77,7 +77,7 @@ ideas = {
 		}
 
 		CRO_hss_parliamentary_programme = {
-			picture = defense_industry
+			picture = farmers
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hss_in_power = yes } }
 			modifier = {
@@ -90,7 +90,7 @@ ideas = {
 		}
 
 		CRO_sdp_governing_mandate = {
-			picture = generic_democratic_drift_bonus
+			picture = worker_reforms
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_sdp_in_power = yes } }
 			modifier = {
@@ -100,7 +100,7 @@ ideas = {
 		}
 
 		CRO_hdz_governing_mandate = {
-			picture = defense_industry
+			picture = political_power_bonus
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hdz_in_power = yes } }
 			modifier = {
@@ -110,7 +110,7 @@ ideas = {
 		}
 
 		CRO_hsls_governing_mandate = {
-			picture = generic_democratic_drift_bonus
+			picture = market_liberalism
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hsls_in_power = yes } }
 			modifier = {
@@ -120,7 +120,7 @@ ideas = {
 		}
 
 		CRO_hss_governing_mandate = {
-			picture = defense_industry
+			picture = agrarian_economy_idea
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hss_in_power = yes } }
 			modifier = {
@@ -130,7 +130,7 @@ ideas = {
 		}
 
 		CRO_sdp_employment_standards = {
-			picture = defense_industry
+			picture = Labor_Reform
 			allowed_civil_war = { always = yes }
 			modifier = {
 				production_factory_efficiency_gain_factor = 0.05
@@ -139,7 +139,7 @@ ideas = {
 		}
 
 		CRO_sdp_job_transition_service = {
-			picture = generic_democratic_drift_bonus
+			picture = social_02
 			allowed_civil_war = { always = yes }
 			modifier = {
 				country_productivity_growth_modifier = 0.04
@@ -147,7 +147,7 @@ ideas = {
 		}
 
 		CRO_sdp_social_insurance_reform = {
-			picture = generic_democratic_drift_bonus
+			picture = social_04
 			allowed_civil_war = { always = yes }
 			modifier = {
 				social_cost_multiplier_modifier = -0.07
@@ -155,7 +155,7 @@ ideas = {
 		}
 
 		CRO_sdp_apprenticeship_network = {
-			picture = generic_democratic_drift_bonus
+			picture = edu_03
 			allowed_civil_war = { always = yes }
 			modifier = {
 				education_cost_multiplier_modifier = -0.08
@@ -164,7 +164,7 @@ ideas = {
 		}
 
 		CRO_hdz_industrial_investment_zones = {
-			picture = defense_industry
+			picture = construction
 			allowed_civil_war = { always = yes }
 			modifier = {
 				production_speed_industrial_complex_factor = 0.08
@@ -173,7 +173,7 @@ ideas = {
 		}
 
 		CRO_hdz_industrial_corridors = {
-			picture = defense_industry
+			picture = rails_troops
 			allowed_civil_war = { always = yes }
 			modifier = {
 				production_speed_infrastructure_factor = 0.10
@@ -182,7 +182,7 @@ ideas = {
 		}
 
 		CRO_hdz_civil_service_standards = {
-			picture = defense_industry
+			picture = social_03
 			allowed_civil_war = { always = yes }
 			modifier = {
 				bureaucracy_cost_multiplier_modifier = -0.06
@@ -190,7 +190,7 @@ ideas = {
 		}
 
 		CRO_hsls_public_records = {
-			picture = generic_democratic_drift_bonus
+			picture = internet_icon
 			allowed_civil_war = { always = yes }
 			modifier = {
 				tax_gain_multiplier_modifier = 0.04
@@ -198,7 +198,7 @@ ideas = {
 		}
 
 		CRO_hsls_one_stop_business_registration = {
-			picture = generic_democratic_drift_bonus
+			picture = license_production
 			allowed_civil_war = { always = yes }
 			modifier = {
 				production_speed_offices_factor = 0.08
@@ -207,7 +207,7 @@ ideas = {
 		}
 
 		CRO_hsls_small_business_tax_reform = {
-			picture = generic_democratic_drift_bonus
+			picture = RAJ_taxes
 			allowed_civil_war = { always = yes }
 			modifier = {
 				bureaucracy_cost_multiplier_modifier = -0.04
@@ -216,7 +216,7 @@ ideas = {
 		}
 
 		CRO_hsls_small_business_credit = {
-			picture = generic_democratic_drift_bonus
+			picture = economic_motivated_mining
 			allowed_civil_war = { always = yes }
 			modifier = {
 				production_speed_offices_factor = 0.08
@@ -225,7 +225,7 @@ ideas = {
 		}
 
 		CRO_hss_family_farm_investment = {
-			picture = defense_industry
+			picture = agricultural_investments_idea
 			allowed_civil_war = { always = yes }
 			modifier = {
 				agricolture_productivity_modifier = 0.10
@@ -234,7 +234,7 @@ ideas = {
 		}
 
 		CRO_hss_municipal_autonomy = {
-			picture = defense_industry
+			picture = regional_power
 			allowed_civil_war = { always = yes }
 			modifier = {
 				bureaucracy_cost_multiplier_modifier = -0.06
@@ -243,7 +243,7 @@ ideas = {
 		}
 
 		CRO_hss_rural_service_network = {
-			picture = defense_industry
+			picture = health_03
 			allowed_civil_war = { always = yes }
 			modifier = {
 				health_cost_multiplier_modifier = -0.07
@@ -252,7 +252,7 @@ ideas = {
 		}
 
 		CRO_hss_rural_cooperatives = {
-			picture = defense_industry
+			picture = gre_agricultural_communes2
 			allowed_civil_war = { always = yes }
 			modifier = {
 				agriculture_district_income_tax_modifier = 0.08
@@ -261,7 +261,7 @@ ideas = {
 		}
 
 		CRO_hss_municipal_finance = {
-			picture = defense_industry
+			picture = Road_tolls
 			allowed_civil_war = { always = yes }
 			modifier = {
 				infrastructure_tax_gain_multiplier_modifier = 0.06

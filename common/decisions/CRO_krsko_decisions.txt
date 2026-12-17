@@ -266,7 +266,14 @@ CRO_krsko_category = {
 				SLV = { country_event = { id = CRO_krsko.2 days = 7 } }
 			}
 		}
-		ai_will_do = { base = 0 }
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 4
+				check_variable = { treasury < 1 }
+				check_variable = { var = energy_balance value = CRO_krsko_dispatch_gw compare = greater_than_or_equals }
+			}
+		}
 	}
 
 	CRO_krsko_approach_successor = {

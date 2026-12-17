@@ -1,0 +1,26 @@
+CRO_complete_kornati_reform = {
+	set_temp_variable = { treasury_change = -$COST$ }
+	modify_treasury_effect = yes
+	add_stability = 0.01
+	hidden_effect = {
+		if = {
+			limit = { check_variable = { CRO_kornati_reforms_remaining = 3 } }
+			set_country_flag = CRO_kornati_reforms_tracked
+		}
+		set_country_flag = $REFORM$_completed
+		subtract_from_variable = { CRO_kornati_reforms_remaining = 1 }
+	}
+}
+
+CRO_try_ai_kornati_reform = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = $REFORM$_completed }
+			NOT = { has_political_power < 10 }
+			check_variable = { var = treasury value = $COST$ compare = greater_than_or_equals }
+		}
+		log = "[GetDateText]: [Root.GetName]: AI decision $REFORM$"
+		add_political_power = -10
+		CRO_complete_kornati_reform = { REFORM = $REFORM$ COST = $COST$ }
+	}
+}

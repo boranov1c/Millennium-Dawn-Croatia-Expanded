@@ -25,7 +25,7 @@ CRO_hague_is_cooperating = {
 
 CRO_zagreb_conference_eligible = {
 	exists = yes
-	OR = { tag = BOS tag = SER tag = SLV tag = MNT tag = FYR }
+	OR = { tag = BOS tag = SER tag = SLV tag = MNT tag = FYR tag = KOS }
 	is_subject = no
 	NOT = { has_war_with = CRO }
 }
@@ -46,6 +46,25 @@ CRO_federation_negotiations_open = {
 		tooltip = CRO_federation_not_abandoned_tt
 		NOT = { has_country_flag = CRO_federation_abandoned }
 	}
+}
+
+CRO_federation_diplomacy_open = {
+	OR = {
+		CRO_federation_negotiations_open = yes
+		AND = {
+			original_tag = CRO
+			has_completed_focus = CRO_proclaim_yugoslavia
+			has_idea = formed_yugoslavia
+			is_subject = no
+		}
+	}
+}
+
+CRO_serbian_federal_dependency = {
+	exists = yes
+	OR = { tag = MNT tag = KOS }
+	is_subject_of = SER
+	has_war = no
 }
 
 CRO_federal_ratification_eligible = {
@@ -81,6 +100,7 @@ CRO_two_charter_partners = {
 			SER = { CRO_zagreb_charter_partner = yes }
 			SLV = { CRO_zagreb_charter_partner = yes }
 			MNT = { CRO_zagreb_charter_partner = yes }
+			KOS = { CRO_zagreb_charter_partner = yes }
 			FYR = { CRO_zagreb_charter_partner = yes }
 		}
 	}
@@ -95,6 +115,7 @@ CRO_three_ratified_partners = {
 			SER = { CRO_ratified_federal_partner = yes }
 			SLV = { CRO_ratified_federal_partner = yes }
 			MNT = { CRO_ratified_federal_partner = yes }
+			KOS = { CRO_ratified_federal_partner = yes }
 			FYR = { CRO_ratified_federal_partner = yes }
 		}
 	}
