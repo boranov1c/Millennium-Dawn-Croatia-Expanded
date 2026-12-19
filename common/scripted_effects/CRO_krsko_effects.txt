@@ -99,14 +99,14 @@ CRO_krsko_refund_construction = {
 
 CRO_krsko_sell_share_to_slovenia = {
 	SLV = {
-		set_temp_variable = { treasury_change = -3 }
+		set_temp_variable = { treasury_change = -5 }
 		modify_treasury_effect = yes
 		if = {
 			limit = { has_active_mission = SLV_krsko_offer_cooldown }
 			remove_mission = SLV_krsko_offer_cooldown
 		}
 	}
-	set_temp_variable = { treasury_change = 3 }
+	set_temp_variable = { treasury_change = 5 }
 	modify_treasury_effect = yes
 	clr_country_flag = CRO_krsko_joint
 	clr_country_flag = CRO_krsko_negotiations

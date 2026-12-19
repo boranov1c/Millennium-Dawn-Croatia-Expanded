@@ -11,7 +11,7 @@ country_event = {
 	option = {
 		name = CRO_krsko_accept
 		trigger = {
-			check_variable = { var = treasury value = 3 compare = greater_than_or_equals }
+			check_variable = { var = treasury value = 5 compare = greater_than_or_equals }
 			CRO = {
 				CRO_krsko_can_negotiate = yes
 				has_country_flag = { flag = CRO_krsko_negotiations value = 2 }
@@ -216,7 +216,7 @@ country_event = {
 		trigger = {
 			CRO_krsko_can_negotiate = yes
 			has_country_flag = { flag = CRO_krsko_negotiations value = 11 }
-			SLV = { check_variable = { var = treasury value = 3 compare = greater_than_or_equals } }
+			SLV = { check_variable = { var = treasury value = 5 compare = greater_than_or_equals } }
 		}
 		ai_chance = {
 			base = 25

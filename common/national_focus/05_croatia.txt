@@ -3315,11 +3315,13 @@ focus_tree = {
 		available = {
 			country_exists = BOS
 			NOT = { has_war_with = BOS }
-			if = {
-				limit = { is_ai = yes CRO_ai_nationalist_path = yes }
-				CRO_ai_nationalist_war_ready = yes
-				BOS = { CRO_ai_regional_war_target = yes }
-				strength_ratio = { tag = BOS ratio > 1.25 }
+			hidden_trigger = {
+				if = {
+					limit = { is_ai = yes }
+					CRO_ai_nationalist_war_ready = yes
+					BOS = { CRO_ai_regional_war_target = yes }
+					strength_ratio = { tag = BOS ratio > 1.25 }
+				}
 			}
 		}
 
@@ -3334,7 +3336,7 @@ focus_tree = {
 				set_temp_variable = { wargoal_type = 2 }
 				add_threat_from_wargoal_effect = yes
 				if = {
-					limit = { is_ai = yes CRO_ai_nationalist_path = yes }
+					limit = { is_ai = yes }
 					if = {
 						limit = {
 							CRO_ai_nationalist_war_ready = yes
@@ -4258,11 +4260,13 @@ focus_tree = {
 
 		available = {
 			CRO_can_pressure_slovenia = yes
-			if = {
-				limit = { is_ai = yes CRO_ai_nationalist_path = yes }
-				CRO_ai_nationalist_war_ready = yes
-				SLV = { CRO_ai_regional_war_target = yes }
-				strength_ratio = { tag = SLV ratio > 1.25 }
+			hidden_trigger = {
+				if = {
+					limit = { is_ai = yes }
+					CRO_ai_nationalist_war_ready = yes
+					SLV = { CRO_ai_regional_war_target = yes }
+					strength_ratio = { tag = SLV ratio > 1.25 }
+				}
 			}
 		}
 
@@ -4277,7 +4281,7 @@ focus_tree = {
 				add_threat_from_wargoal_effect = yes
 				add_state_claim = 124
 				if = {
-					limit = { is_ai = yes CRO_ai_nationalist_path = yes }
+					limit = { is_ai = yes }
 					if = {
 						limit = {
 							CRO_ai_nationalist_war_ready = yes
@@ -4489,11 +4493,13 @@ focus_tree = {
 		available = {
 			country_exists = SER
 			NOT = { has_war_with = SER }
-			if = {
-				limit = { is_ai = yes CRO_ai_nationalist_path = yes }
-				CRO_ai_nationalist_war_ready = yes
-				SER = { CRO_ai_regional_war_target = yes }
-				strength_ratio = { tag = SER ratio > 1.5 }
+			hidden_trigger = {
+				if = {
+					limit = { is_ai = yes }
+					CRO_ai_nationalist_war_ready = yes
+					SER = { CRO_ai_regional_war_target = yes }
+					strength_ratio = { tag = SER ratio > 1.5 }
+				}
 			}
 		}
 
@@ -4515,7 +4521,7 @@ focus_tree = {
 				add_state_claim = 130
 				add_state_claim = 131
 				if = {
-					limit = { is_ai = yes CRO_ai_nationalist_path = yes }
+					limit = { is_ai = yes }
 					if = {
 						limit = {
 							CRO_ai_nationalist_war_ready = yes

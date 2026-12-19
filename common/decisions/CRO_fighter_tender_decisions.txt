@@ -123,9 +123,14 @@ CRO_fighter_tender_category = {
 		days_mission_timeout = 90
 		selectable_mission = no
 		allowed = { always = no }
-		available = { always = no }
+		available = { hidden_trigger = { always = no } }
 		activation = { always = no }
-		cancel_trigger = { has_country_flag = CRO_fighter_contract_awarded }
+		cancel_trigger = {
+			custom_trigger_tooltip = {
+				tooltip = CRO_fighter_contract_awarded_tt
+				has_country_flag = CRO_fighter_contract_awarded
+			}
+		}
 
 		timeout_effect = {
 			custom_effect_tooltip = CRO_procurement_requests_reopen_tt
@@ -138,7 +143,7 @@ CRO_fighter_tender_category = {
 		days_mission_timeout = 28
 		selectable_mission = no
 		allowed = { always = no }
-		available = { always = no }
+		available = { hidden_trigger = { always = no } }
 		activation = { always = no }
 
 		timeout_effect = {

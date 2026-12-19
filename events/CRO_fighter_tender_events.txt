@@ -17,7 +17,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.1 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -28,12 +33,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -54,7 +70,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.2 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -65,12 +86,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -91,7 +123,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.3 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -102,12 +139,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -128,7 +176,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.4 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -139,12 +192,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -165,7 +229,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.5 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -176,12 +245,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -202,7 +282,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.6 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -213,12 +298,23 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }
 
@@ -239,7 +335,12 @@ country_event = {
 	}
 	option = {
 		name = CRO_fighter_tender.submit
-		trigger = { NOT = { has_opinion = { target = FROM value < 25 } } }
+		trigger = {
+			OR = {
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < 25 } }
+			}
+		}
 		log = "[GetDateText]: [This.GetName]: CRO_fighter_tender.7 CRO_fighter_tender.submit executed"
 		if = {
 			limit = {
@@ -250,11 +351,22 @@ country_event = {
 		}
 		ai_chance = {
 			base = 80
-			modifier = { factor = 0 has_opinion = { target = FROM value < 25 } }
+			modifier = {
+				factor = 0.25
+				FROM = { has_idea = formed_yugoslavia }
+				has_opinion = { target = FROM value < -50 }
+			}
 		}
 	}
 	option = {
 		name = CRO_fighter_tender.decline
-		ai_chance = { base = 20 }
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				FROM = { has_idea = formed_yugoslavia }
+				NOT = { has_opinion = { target = FROM value < -25 } }
+			}
+		}
 	}
 }

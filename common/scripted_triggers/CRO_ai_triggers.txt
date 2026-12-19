@@ -119,9 +119,6 @@ CRO_ai_nationalist_war_ready = {
 	CRO_independent_ai_context = yes
 	CRO_ai_nationalist_path = yes
 	CRO_hcsp_in_power = yes
-	has_completed_focus = CRO_invest_in_recovery
-	has_completed_focus = CRO_expand_the_guards_brigades
-	has_completed_focus = CRO_expand_duro_dakovic
 	has_war = no
 	num_divisions > 9
 	has_equipment = { infantry_weapons_type > 999 }

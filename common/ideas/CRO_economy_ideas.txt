@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		CRO_reconstruction_bottlenecks = {
-			picture = industrial_destruction_spirit
+			picture = dpr_ruins
 			allowed_civil_war = { always = no }
 			modifier = {
 				production_speed_infrastructure_factor = -0.08

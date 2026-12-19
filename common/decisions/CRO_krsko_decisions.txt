@@ -253,7 +253,7 @@ CRO_krsko_category = {
 			}
 			custom_trigger_tooltip = {
 				tooltip = CRO_krsko_slovenian_funds_tt
-				SLV = { check_variable = { var = treasury value = 3 compare = greater_than_or_equals } }
+				SLV = { check_variable = { var = treasury value = 5 compare = greater_than_or_equals } }
 			}
 		}
 		complete_effect = {
@@ -328,7 +328,7 @@ SLV_krsko_category = {
 			}
 			custom_trigger_tooltip = {
 				tooltip = SLV_krsko_buy_funds_tt
-				check_variable = { var = treasury value = 3 compare = greater_than_or_equals }
+				check_variable = { var = treasury value = 5 compare = greater_than_or_equals }
 			}
 		}
 		complete_effect = {
@@ -349,7 +349,7 @@ SLV_krsko_category = {
 			modifier = {
 				factor = 0
 				OR = {
-					check_variable = { treasury < 6 }
+					check_variable = { treasury < 8 }
 					NOT = { check_variable = { energy_balance < 0 } }
 					has_active_mission = bankruptcy_incoming_collapse
 				}

@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		CRO_territorial_defence_reserve = {
-			picture = operational_reserve_spirit
+			picture = army_cons
 			allowed_civil_war = { always = no }
 			modifier = {
 				mobilization_speed = 0.10
@@ -20,7 +20,7 @@ ideas = {
 		}
 
 		CRO_armed_state_mobilization = {
-			picture = state_serves_the_military_spirit
+			picture = army_strengthened
 			allowed_civil_war = { always = no }
 			cancel = { NOT = { CRO_hcsp_in_power = yes } }
 			modifier = {
@@ -31,7 +31,7 @@ ideas = {
 		}
 
 		CRO_petar_zrinski_officer_training = {
-			picture = academy_scholarships_spirit
+			picture = officer_military_academy
 			allowed_civil_war = { always = no }
 			modifier = {
 				planning_speed = 0.10
@@ -57,7 +57,7 @@ ideas = {
 		}
 
 		CRO_offshore_escort_fleet = {
-			picture = fleet_defense_navy_spirit
+			picture = navy_strengthened
 			allowed_civil_war = { always = no }
 			modifier = {
 				naval_coordination = 0.10
@@ -65,7 +65,7 @@ ideas = {
 		}
 
 		CRO_fleet_support_training = {
-			picture = damage_control_training_spirit
+			picture = navy_bonus
 			allowed_civil_war = { always = no }
 			modifier = {
 				repair_speed_factor = 0.10
@@ -98,7 +98,7 @@ ideas = {
 		}
 
 		CRO_county_reserve_exercises = {
-			picture = reserve_officers_spirit
+			picture = officer_basic_training
 			allowed_civil_war = { always = no }
 			modifier = {
 				mobilization_speed = 0.08
@@ -107,7 +107,7 @@ ideas = {
 		}
 
 		CRO_guards_readiness = {
-			picture = tenacious_defense_spirit
+			picture = afg_defensive_military
 			allowed_civil_war = { always = no }
 			modifier = {
 				planning_speed = 0.08
@@ -125,7 +125,7 @@ ideas = {
 		}
 
 		CRO_slunj_combined_arms_training = {
-			picture = theatre_training_spirit
+			picture = SWE_ga_pa_tactics
 			allowed_civil_war = { always = no }
 			modifier = {
 				army_armor_attack_factor = 0.04
@@ -135,7 +135,7 @@ ideas = {
 		}
 
 		CRO_specialist_instructors = {
-			picture = inventive_leadership_spirit
+			picture = officer_advanced_training
 			allowed_civil_war = { always = no }
 			modifier = {
 				special_forces_cap = 0.03
@@ -144,7 +144,7 @@ ideas = {
 		}
 
 		CRO_guards_combined_arms = {
-			picture = all_arms_at_defense_army_spirit
+			picture = army_artillery_good
 			allowed_civil_war = { always = no }
 			modifier = {
 				army_armor_attack_factor = 0.05
@@ -211,7 +211,7 @@ ideas = {
 		}
 
 		CRO_zemunik_flight_school = {
-			picture = effective_training_programs_spirit
+			picture = air_war_plans_division
 			allowed_civil_war = { always = no }
 			modifier = {
 				air_training_xp_gain_factor = 0.10
@@ -264,7 +264,7 @@ ideas = {
 		}
 
 		CRO_cetina_amphibious_support = {
-			picture = ship_to_shore_navy_spirit
+			picture = AST_marines
 			allowed_civil_war = { always = no }
 			modifier = {
 				mines_planting_by_fleets_factor = 0.10
@@ -273,7 +273,7 @@ ideas = {
 		}
 
 		CRO_licensed_naval_construction = {
-			picture = naval_modernism_spirit
+			picture = naval_treaty
 			allowed_civil_war = { always = no }
 			modifier = {
 				industrial_capacity_dockyard = 0.08
@@ -292,7 +292,7 @@ ideas = {
 		}
 
 		CRO_mig21_life_extension = {
-			picture = naval_refit_yards_spirit
+			picture = air_support
 			allowed_civil_war = { always = no }
 			modifier = {
 				air_accidents_factor = -0.10
@@ -321,7 +321,7 @@ ideas = {
 		}
 
 		CRO_defence_supplier_network = {
-			picture = industry_liasons_spirit
+			picture = production_bonus
 			allowed_civil_war = { always = no }
 			modifier = {
 				production_speed_arms_factory_factor = 0.10
