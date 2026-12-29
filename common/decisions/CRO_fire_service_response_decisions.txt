@@ -7,7 +7,7 @@ CRO_fire_service_response = {
 		available = { check_variable = { var = treasury value = 0.15 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_emergency_radios"
-			CRO_complete_kornati_reform = { REFORM = CRO_kornati_emergency_radios COST = 0.15 }
+			CRO_complete_kornati_emergency_radios = yes
 		}
 		ai_will_do = {
 			base = 30
@@ -23,7 +23,7 @@ CRO_fire_service_response = {
 		available = { check_variable = { var = treasury value = 0.20 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_wildfire_training"
-			CRO_complete_kornati_reform = { REFORM = CRO_kornati_wildfire_training COST = 0.20 }
+			CRO_complete_kornati_wildfire_training = yes
 		}
 		ai_will_do = {
 			base = 30
@@ -39,7 +39,7 @@ CRO_fire_service_response = {
 		available = { check_variable = { var = treasury value = 0.25 compare = greater_than_or_equals } }
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision CRO_kornati_evacuation_plans"
-			CRO_complete_kornati_reform = { REFORM = CRO_kornati_evacuation_plans COST = 0.25 }
+			CRO_complete_kornati_evacuation_plans = yes
 		}
 		ai_will_do = {
 			base = 30

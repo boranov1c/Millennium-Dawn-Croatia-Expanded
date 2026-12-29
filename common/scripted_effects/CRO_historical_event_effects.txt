@@ -1,5 +1,4 @@
-CRO_complete_kornati_reform = {
-	set_temp_variable = { treasury_change = -$COST$ }
+CRO_finish_kornati_reform = {
 	modify_treasury_effect = yes
 	add_stability = 0.01
 	hidden_effect = {
@@ -7,20 +6,24 @@ CRO_complete_kornati_reform = {
 			limit = { check_variable = { CRO_kornati_reforms_remaining = 3 } }
 			set_country_flag = CRO_kornati_reforms_tracked
 		}
-		set_country_flag = $REFORM$_completed
 		subtract_from_variable = { CRO_kornati_reforms_remaining = 1 }
 	}
 }
 
-CRO_try_ai_kornati_reform = {
-	if = {
-		limit = {
-			NOT = { has_country_flag = $REFORM$_completed }
-			NOT = { has_political_power < 10 }
-			check_variable = { var = treasury value = $COST$ compare = greater_than_or_equals }
-		}
-		log = "[GetDateText]: [Root.GetName]: AI decision $REFORM$"
-		add_political_power = -10
-		CRO_complete_kornati_reform = { REFORM = $REFORM$ COST = $COST$ }
-	}
+CRO_complete_kornati_emergency_radios = {
+	set_temp_variable = { treasury_change = -0.15 }
+	CRO_finish_kornati_reform = yes
+	hidden_effect = { set_country_flag = CRO_kornati_emergency_radios_completed }
+}
+
+CRO_complete_kornati_wildfire_training = {
+	set_temp_variable = { treasury_change = -0.20 }
+	CRO_finish_kornati_reform = yes
+	hidden_effect = { set_country_flag = CRO_kornati_wildfire_training_completed }
+}
+
+CRO_complete_kornati_evacuation_plans = {
+	set_temp_variable = { treasury_change = -0.25 }
+	CRO_finish_kornati_reform = yes
+	hidden_effect = { set_country_flag = CRO_kornati_evacuation_plans_completed }
 }
