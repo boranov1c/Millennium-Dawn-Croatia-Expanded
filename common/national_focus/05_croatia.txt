@@ -4498,7 +4498,7 @@ focus_tree = {
 					limit = { is_ai = yes }
 					CRO_ai_nationalist_war_ready = yes
 					SER = { CRO_ai_regional_war_target = yes }
-					strength_ratio = { tag = SER ratio > 1.5 }
+					strength_ratio = { tag = SER ratio > 1.25 }
 				}
 			}
 		}
@@ -4526,7 +4526,7 @@ focus_tree = {
 						limit = {
 							CRO_ai_nationalist_war_ready = yes
 							SER = { CRO_ai_regional_war_target = yes }
-							strength_ratio = { tag = SER ratio > 1.5 }
+							strength_ratio = { tag = SER ratio > 1.25 }
 						}
 						declare_war_on = { target = SER type = puppet_wargoal_focus }
 					}

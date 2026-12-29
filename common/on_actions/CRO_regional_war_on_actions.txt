@@ -4,6 +4,20 @@ on_actions = {
 			if = {
 				limit = {
 					is_ai = yes
+					has_completed_focus = CRO_liberate_the_bosnian_croats
+					BOS = { is_subject_of = CRO }
+					1052 = {
+						is_owned_by = BOS
+						is_core_of = CRO
+						OR = { is_controlled_by = BOS is_controlled_by = CRO }
+					}
+				}
+				log = "[GetDateText]: [Root.GetName]: Incorporates Herzegovina after the Bosnian settlement"
+				1052 = { transfer_state_to = CRO }
+			}
+			if = {
+				limit = {
+					is_ai = yes
 					CRO_ai_nationalist_path = yes
 					has_war = yes
 				}
